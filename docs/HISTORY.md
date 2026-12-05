@@ -1,0 +1,116 @@
+# Project Change & Decision History — DIMANAI (Hackvidia Arkavidia 11.0)
+
+> **Fungsi Dokumen:** Mencatat jejak kronologis (*append-only changelog*) atas setiap penambahan, perubahan, pemindahan, atau penghapusan file/folder serta keputusan penting tim. Dokumen ini memastikan siapa pun anggota tim atau AI Agent (**Antigravity** maupun **Claude Code**) yang melanjutkan pekerjaan selalu memahami riwayat konteks secara utuh.
+
+---
+
+## Panduan Format Pencatatan (Wajib Diikuti)
+
+Setiap kali ada perubahan file/folder atau keputusan baru, tambahkan entri terbaru di bagian paling atas daftar kronologis (atau berurutan sesuai tanggal) dengan format:
+- **Tanggal & Waktu (WIB):** `YYYY-MM-DD HH:MM`
+- **Kategori:** `[INIT]` / `[FILE/FOLDER]` / `[KONSEP/KEPUTUSAN]` / `[DOKUMENTASI]`
+- **Perubahan File/Folder:** Daftar path file/folder yang ditambah (`+`), diubah (`~`), atau dihapus (`-`).
+- **Ringkasan & Alasan Objektif:** Penjelasan singkat apa yang dilakukan dan mengapa keputusan tersebut diambil.
+
+---
+
+## Log Riwayat Kronologis
+
+### [2026-12-05 14:08 WIB] — `[FILE/FOLDER]` Migrasi Bersih Repositori Git ke `https://github.com/ITHACKITS/ARAHIN.git`
+- **Perubahan File/Folder:**
+  - `~ AGENTS.md`, `docs/MEMORY.md`, `docs/HISTORY.md`
+  - Reset inisialisasi `.git` lokal secara bersih dan sinkronisasi penuh ke remote baru `https://github.com/ITHACKITS/ARAHIN.git` pada branch `main`.
+- **Ringkasan & Alasan Objektif:**
+  Memisahkan proyek dokumentasi dan rancangan **ARAHIN** untuk Hackvidia Arkavidia 11.0 dari repositori lama `DIMANAI` yang sudah dipakai pengembangan proyek aplikasi mobile terpisah, agar riwayat commit bersih dari sisa catatan kuliah maupun kode pra-sesi.
+
+---
+
+### [2026-12-05 14:04 WIB] — `[DOKUMENTASI]` & `[KONSEP/KEPUTUSAN]` Perbaikan Judul Opsi 1, Pembersihan Pleonasme, dan Pembaruan 3 Infografis ke Identitas ARAHIN
+- **Perubahan File/Folder:**
+  - `+ docs/assets/arahin-alur-dua-sisi.png`, `arahin-arsitektur-sistem.png`, `arahin-tampilan-layar-ar.png`
+  - `- docs/assets/dimanai-alur-dua-sisi.png`, `dimanai-arsitektur-sistem.png`, `dimanai-tampilan-layar-ar.png`
+  - `~ README.md`, `AGENTS.md`, `docs/PROJECT_CONCEPT.md`, `docs/MEMORY.md`, `docs/HISTORY.md`
+  - `~ docs/deliverables/LEAN_CANVAS.md`, `NamaTim_LeanCanvas.html`, `NamaTim_LeanCanvas.pdf`
+  - `~ docs/deliverables/PROPOSAL_HACKVIDIA.md`, `NamaTim_Proposal.html`, `NamaTim_Proposal.pdf`, `VIDEO_SCRIPT_AND_CHECKLIST.md`
+- **Ringkasan & Alasan Objektif:**
+  Menetapkan perbaikan judul **Opsi 1** yaitu **ARAHIN: Sistem Navigasi Indoor Berbasis Computer Vision, Voice AI, dan Augmented Reality Guna Memudahkan Pengunjung Menemukan Lokasi Tujuan**, membersihkan seluruh 23 frasa pleonasme *ruang indoor*, mengganti ketiga infografis lama DIMANAI menjadi versi ARAHIN Mobile-First Web, mengekspor ulang kedua PDF submisi, serta mencatat rencana pemisahan repositori GitHub baru khusus ARAHIN dari repositori lama yang berisi kode aplikasi mobile.
+
+---
+
+### [2026-12-05 13:55 WIB] — `[KONSEP/KEPUTUSAN]` & `[DOKUMENTASI]` Penetapan Identitas ARAHIN, Platform Mobile-First Web, 8 Desain Hi-Fi, Lean Canvas, & Proposal Hackvidia
+- **Perubahan File/Folder:**
+  - `+ docs/assets/ui-hifi/01-buka-tautan-lokasi.png` s.d. `08-mode-pendukung-jalur-keluar.png` & `arahin-galeri-8-layar.png`
+  - `+ docs/assets/wireframes/wireframe-01-alur-pengunjung.png` & `wireframe-02-pengelola-dan-darurat.png`
+  - `+ docs/deliverables/LEAN_CANVAS.md`, `NamaTim_LeanCanvas.html`, `NamaTim_LeanCanvas.pdf`
+  - `+ docs/deliverables/WIREFRAME_LOW_FI.md`
+  - `+ docs/deliverables/PROPOSAL_HACKVIDIA.md`, `NamaTim_Proposal.html`, `NamaTim_Proposal.pdf`
+  - `+ docs/deliverables/VIDEO_SCRIPT_AND_CHECKLIST.md`
+  - `~ docs/PROJECT_CONCEPT.md`, `README.md`, `AGENTS.md`, `CLAUDE.md`, `docs/MEMORY.md`, `docs/HISTORY.md`
+- **Keputusan Tim dan Alasan Objektif:**
+  1. Mengunci nama produk baru **ARAHIN** dengan judul resmi Opsi A: **ARAHIN: Sistem Navigasi Ruang Indoor Berbasis Computer Vision, Voice AI, dan Augmented Reality Guna Memudahkan Pengunjung Menemukan Lokasi Tujuan** agar 100 persen berfokus pada kemudahan mengarahkan pengunjung menemukan lokasi tujuan tanpa *overclaim* dan tanpa menaruh fitur evakuasi di judul.
+  2. Mengunci platform utama ke **Mobile-First Website / PWA Terpadu** guna mendukung tautan lokasi tanpa instalasi dan kelayakan eksekusi 24 jam Hacking Day, sementara pengembangan **Aplikasi Mobile Native** dijadwalkan secara resmi pasca-finalisasi proposal.
+  3. Merombak total `PROJECT_CONCEPT.md` dan `README.md` dari sisa arsitektur Android lama, menghapus ketergantungan dataset non-komersial `CubiCasa5k`, serta menyusun paket lengkap 8 desain High-Fidelity, 2 lembar Wireframe Low-Fidelity, Lean Canvas 1 halaman PDF, Proposal resmi format A4 Times New Roman 12pt spasi 1.5, dan panduan naskah video 5 menit.
+
+---
+
+### [2026-12-05 13:02 WIB] — `[KONSEP/KEPUTUSAN]` Penajaman Fitur Peta 2D/3D Sederhana, Voice AI Concierge, Shareable Digital Twin, & Rancangan Lean Canvas B2B2C
+- **Perubahan File/Folder:**
+  - `~ docs/MEMORY.md`
+  - `~ docs/HISTORY.md`
+- **Ringkasan & Alasan Objektif:**
+  Mencatat penyempurnaan konsep dari diskusi tim untuk meningkatkan skor Inovasi, Implementasi AI, dan Kelayakan Bisnis: adopsi ekstrusi poligon 2D menjadi dinding dan pintu 3D sederhana berbasis GeoJSON `MapLibre GL`, integrasi *Voice AI Concierge* pihak ketiga bersama *Computer Vision Floorplan Digitizer*, fitur berbagi tautan denah ruangan bagi tamu penting tanpa wajib instalasi awal, siaran darurat kebakaran dan gempa bumi, serta dashboard analitik kunjungan anonim patuh UU PDP Nomor 27 Tahun 2022 dalam kerangka resmi 9 blok Lean Canvas Hackvidia 11.0.
+
+---
+
+### [2026-12-04 17:38 WIB] — `[KONSEP/KEPUTUSAN]` Pencatatan Standar Gaya Kerja Tim, Remote GitHub, & Audit Keselarasan `DIMANAI` terhadap Guidebook
+- **Perubahan File/Folder:**
+  - `~ AGENTS.md`
+  - `~ CLAUDE.md`
+  - `~ docs/MEMORY.md`
+  - `~ docs/HISTORY.md`
+- **Ringkasan & Alasan Objektif:**
+  Menyimpan aturan gaya komunikasi dan penulisan tim ke dalam instruksi otomatis agent yaitu objektif tanpa overclaim, tanpa simbol em dash, en dash, tanda kutip ganda/tunggal, tanda kurung prosa, simbol bagian, dan tanda dolar, serta kewajiban Conventional Commits tanpa atribusi Claude pada repositori `ITHACKITS/DIMANAI`. Mencatat hasil evaluasi jujur kesenjangan konsep `DIMANAI` saat ini terhadap kriteria Hackvidia 11.0, khususnya kebutuhan integrasi AI esensial, kepatuhan lisensi sumber data, model bisnis B2B2C Lean Canvas, dan kalibrasi lingkup prototipe 24 jam Hacking Day.
+
+---
+
+### [2026-12-04 17:18 WIB] — `[DOKUMENTASI]` & `[KONSEP/KEPUTUSAN]` Pembentukan Sistem Konteks Lintas-Agent & Analisis Guidebook Hackvidia 11.0
+- **Perubahan File/Folder:**
+  - `+ docs/Guidebook Hackvidia Arkavidia 11.0.pdf` *(ditambahkan oleh tim sebagai acuan resmi lomba)*
+  - `- docs/materi-kuliah/` *(dihapus oleh tim karena repositori kini berfokus penuh ke kompetisi Hackvidia Arkavidia 11.0, bukan tugas kuliah)*
+  - `+ docs/HACKVIDIA_GUIDEBOOK.md` *(konversi lengkap 17 halaman PDF Guidebook beserta ekstraksi tautan resmi dan analisis objektif)*
+  - `+ docs/MEMORY.md` *(penyimpanan state aktif proyek, struktur direktori, checklist deliverables, dan agenda terbuka tim)*
+  - `+ docs/HISTORY.md` *(pencatatan kronologis riwayat proyek lintas sesi & lintas anggota tim)*
+  - `+ AGENTS.md` *(instruksi konteks otomatis untuk Google Antigravity & AI coding agent standar)*
+  - `+ CLAUDE.md` *(instruksi konteks otomatis khusus untuk rekan tim pengguna Claude Code)*
+  - `~ README.md` *(pembaruan tabel dokumen pendukung agar memuat tautan ke Guidebook, Memory, History, dan aturan Agent)*
+- **Keputusan Tim yang Disepakati:**
+  1. Tim resmi mengikuti kompetisi **Hackvidia — Arkavidia 11.0 (HMIF ITB)** dan memutuskan untuk **mengembangkan lebih lanjut proyek `DIMANAI`** agar memenuhi seluruh kriteria Hackvidia (*Human-Centered Engineering in the AI Era*, peran AI esensial, *Lean Canvas*, *Proposal*, *Wireframe Low-Fi*, dan *Video*).
+  2. Kolaborasi tim menggunakan dua lingkungan AI Agent utama: **Antigravity** dan **Claude Code**, sehingga keduanya disinkronkan melalui `AGENTS.md`, `CLAUDE.md`, `docs/MEMORY.md`, dan `docs/HISTORY.md`.
+  3. Seluruh konteks atau batasan tugas kuliah lama dinyatakan **diabaikan untuk lomba**.
+  4. Hasil audit objektif atas Guidebook mengidentifikasi fokus prioritas terdekat tim sebelum tenggat **6 Desember 2026 (23.59 WIB)**: merumuskan arsitektur **Implementasi AI Esensial & Rencana Data** pada `DIMANAI` (bobot 20%), menyusun **Lean Canvas 1 halaman**, membuat **Wireframe Low-Fidelity**, menulis **Proposal (maks. 10 halaman teks)**, merekam **Video Unlisted (maks. 5 menit)**, dan menyiapkan **Surat Orisinalitas bermaterai**.
+
+---
+
+### [2026-12-03 15:44 WIB] — `[DOKUMENTASI]` Penyempurnaan Diagram Visual & Penajaman Judul Konsep Awal `DIMANAI`
+- **Referensi Commit Git:** `b0e597a` & `befc532`
+- **Perubahan File/Folder:**
+  - `~ README.md`
+  - `~ docs/PROJECT_CONCEPT.md`
+  - `+ docs/assets/dimanai-alur-dua-sisi.png`
+  - `+ docs/assets/dimanai-arsitektur-sistem.png`
+  - `+ docs/assets/dimanai-tampilan-layar-ar.png`
+- **Ringkasan & Alasan Objektif:**
+  Menambahkan ilustrasi antarmuka *split-screen* AR + peta 2D + mode evakuasi kebakaran, diagram arsitektur sistem, serta diagram alur kerja dua sisi (pengelola gedung & pengunjung) untuk memperjelas visualisasi konsep `DIMANAI`.
+
+---
+
+### [2026-12-03 15:31 WIB] — `[INIT]` Penyusunan Riset Masalah Navigasi Indoor Indonesia & Konsep Dasar `DIMANAI`
+- **Referensi Commit Git:** `5d7d9d1` & `b4f6763` *(catatan: commit awal `7591b94` berisi catatan kuliah yang kini telah dihapus pada 2026-12-04)*
+- **Perubahan File/Folder:**
+  - `+ docs/riset-masalah/01-riset-lapangan-navigasi-indoor.md`
+  - `+ docs/riset-masalah/02-kelayakan-3-sensor-android.md`
+  - `+ docs/riset-masalah/03-evaluasi-peta-2d-ar-slam-dan-techstack.md`
+  - `+ docs/PROJECT_CONCEPT.md`
+  - `+ README.md`
+- **Ringkasan & Alasan Objektif:**
+  Membangun fondasi bukti ilmiah navigasi dalam gedung di Indonesia rentang 2022–2026 (~46 rujukan ber-DOI & regulasi nasional), mengaudit ketersediaan sensor ponsel Android populer di pasar Indonesia (78,68% pangsa Android, ketiadaan barometer pada mayoritas seri menengah/terjangkau, keterbatasan sertifikasi ARCore), mengevaluasi keunggulan peta dasar 2D per lantai dibanding mesh 3D penuh, serta merumuskan konsep awal aplikasi **DIMANAI**.

@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8" />
+<title>Lean Canvas - ARAHIN</title>
+<style>
+  @page {
+    size: A4 landscape;
+    margin: 7mm;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html, body {
+    width: 283mm;
+    height: 194mm;
+    font-family: 'Noto Sans', system-ui, -apple-system, sans-serif;
+    color: #0F172A;
+    background: #FFFFFF;
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+  }
+  .top {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    border-bottom: 2px solid #0F172A;
+    padding-bottom: 3mm;
+    margin-bottom: 2.8mm;
+  }
+  .top-left h1 {
+    font-size: 14.5pt;
+    font-weight: 800;
+    color: #0369A1;
+    letter-spacing: 0.01em;
+    line-height: 1.1;
+  }
+  .top-left p {
+    font-size: 7.8pt;
+    color: #334155;
+    margin-top: 1mm;
+    font-weight: 600;
+  }
+  .top-right {
+    text-align: right;
+    font-size: 7.5pt;
+    color: #334155;
+    line-height: 1.4;
+    white-space: nowrap;
+    flex-shrink: 0;
+  }
+  .top-right strong { color: #0F172A; }
+
+  .canvas-grid {
+    flex: 1;
+    display: grid;
+    grid-template-columns: repeat(10, 1fr);
+    grid-template-rows: 1fr 0.92fr 0.72fr;
+    border: 1.4px solid #0F172A;
+  }
+  .cell {
+    border: 0.7px solid #64748B;
+    padding: 2.3mm 2.8mm;
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+  }
+  .c-problem   { grid-column: 1 / 3; grid-row: 1 / 3; background: #FFFBFB; }
+  .c-solution  { grid-column: 3 / 5; grid-row: 1 / 2; }
+  .c-metrics   { grid-column: 3 / 5; grid-row: 2 / 3; }
+  .c-uvp       { grid-column: 5 / 7; grid-row: 1 / 3; background: #F0F9FF; }
+  .c-unfair    { grid-column: 7 / 9; grid-row: 1 / 2; }
+  .c-channels  { grid-column: 7 / 9; grid-row: 2 / 3; }
+  .c-segments  { grid-column: 9 / 11; grid-row: 1 / 3; background: #F8FAFC; }
+  .c-cost      { grid-column: 1 / 6; grid-row: 3 / 4; background: #FFFDF7; }
+  .c-revenue   { grid-column: 6 / 11; grid-row: 3 / 4; background: #F4FBF6; }
+
+  .cell-head {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 1.8mm;
+    padding-bottom: 1.2mm;
+    border-bottom: 1px solid #CBD5E1;
+  }
+  .cell-title {
+    font-size: 8.2pt;
+    font-weight: 800;
+    text-transform: uppercase;
+    letter-spacing: 0.03em;
+    color: #0F172A;
+  }
+  .c-uvp .cell-title { color: #0369A1; }
+  .c-revenue .cell-title { color: #166534; }
+  .c-cost .cell-title { color: #92400E; }
+  .c-problem .cell-title { color: #991B1B; }
+
+  .num {
+    font-size: 7pt;
+    font-weight: 800;
+    color: #475569;
+    background: #E2E8F0;
+    padding: 0.4mm 1.6mm;
+    border-radius: 3px;
+  }
+  ul {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 1.1mm;
+    font-size: 6.7pt;
+    line-height: 1.28;
+    color: #1E293B;
+  }
+  li {
+    padding-left: 2.6mm;
+    position: relative;
+  }
+  li::before {
+    content: "";
+    position: absolute;
+    left: 0;
+    top: 1.6mm;
+    width: 1.2mm;
+    height: 1.2mm;
+    border-radius: 50%;
+    background: #0369A1;
+  }
+  .c-problem li::before { background: #B91C1C; }
+  .c-revenue li::before { background: #15803D; }
+  .c-cost li::before { background: #B45309; }
+
+  .sub-box {
+    margin-top: auto;
+    padding-top: 1.8mm;
+    border-top: 1px dashed #94A3B8;
+    font-size: 6.9pt;
+    line-height: 1.3;
+    color: #334155;
+  }
+  .sub-box strong { color: #0F172A; display: block; margin-bottom: 0.6mm; font-size: 7pt; }
+  .uvp-hero {
+    font-size: 8.6pt;
+    font-weight: 800;
+    color: #0C4A6E;
+    line-height: 1.35;
+    margin-bottom: 2.2mm;
+  }
+  .two-col {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 3mm;
+  }
+  .col-label {
+    font-size: 7pt;
+    font-weight: 800;
+    color: #0F172A;
+    margin-bottom: 1mm;
+  }
+  .foot {
+    margin-top: 2mm;
+    display: flex;
+    justify-content: space-between;
+    font-size: 6.6pt;
+    color: #475569;
+  }
+</style>
+</head>
+<body>
+  <div class="top">
+    <div class="top-left">
+      <h1>LEAN CANVAS: ARAHIN</h1>
+      <p>Sistem Navigasi Indoor Berbasis Computer Vision, Voice AI, dan Augmented Reality Guna Memudahkan Pengunjung Menemukan Lokasi Tujuan</p>
+    </div>
+    <div class="top-right">
+      <div><strong>Hackvidia Arkavidia 11.0</strong> · HMIF ITB</div>
+      <div>Subtema: <strong>AI for Inclusive Access</strong> · Tim: <strong>[Nama Tim]</strong></div>
+    </div>
+  </div>
+
+  <div class="canvas-grid">
+    <!-- 1. PROBLEM -->
+    <div class="cell c-problem">
+      <div class="cell-head"><span class="cell-title">Problem</span><span class="num">1</span></div>
+      <ul>
+        <li><strong>Pengunjung tersesat di dalam ruangan:</strong> Sinyal GPS melemah hingga 61 dB di beton, membuat pengunjung baru membuang tambahan 8 hingga 12 menit mencari ruangan.</li>
+        <li><strong>Hambatan aksesibilitas kelompok rentan:</strong> 61,1 persen responden disabilitas non-kasat mata mengalami stres ruang dan 58,3 persen cemas akibat kurangnya penunjuk arah.</li>
+        <li><strong>Kios tersembunyi sulit ditemukan:</strong> Variasi visibilitas menjelaskan 38,4 persen selisih sewa ritel indoor Jakarta.</li>
+        <li><strong>Digitasi peta indoor mahal:</strong> Vendor global berbiaya Rp2,6 juta hingga Rp3,2 juta per lokasi per bulan dan butuh puluhan beacon fisik.</li>
+      </ul>
+      <div class="sub-box">
+        <strong>Alternatif Saat Ini</strong>
+        Papan arah statis, bertanya ke satpam atau WhatsApp, serta peta luar ruangan yang berhenti di pintu masuk.
+      </div>
+    </div>
+
+    <!-- 2. SOLUTION -->
+    <div class="cell c-solution">
+      <div class="cell-head"><span class="cell-title">Solution</span><span class="num">4</span></div>
+      <ul>
+        <li><strong>Akses tautan instan mobile-first web</strong> di peramban ponsel tanpa menginstal aplikasi.</li>
+        <li><strong>Computer Vision Digitizer</strong> mengubah foto denah menjadi draf peta spasial dinding/pintu 2D dan 3D dengan cek cepat pengelola.</li>
+        <li><strong>Voice AI terikat direktori</strong> mencocokkan pertanyaan suara ke ruang terdaftar dan filter rute ramah lift.</li>
+        <li><strong>Panduan kamera AR angkat-tunduk</strong> plus mode pendukung rute tangga keluar darurat.</li>
+      </ul>
+    </div>
+
+    <!-- 3. KEY METRICS -->
+    <div class="cell c-metrics">
+      <div class="cell-head"><span class="cell-title">Key Metrics</span><span class="num">8</span></div>
+      <ul>
+        <li><strong>Waktu digitasi per lantai:</strong> Target di bawah 10 menit dari unggah foto denah hingga tautan lokasi terbit.</li>
+        <li><strong>Rasio tiba di tujuan:</strong> Persentase sesi panduan yang mencapai layar konfirmasi lokasi.</li>
+        <li><strong>Aktivasi tautan & Voice AI:</strong> Jumlah tautan dibuka pengunjung dan akurasi cocok direktori per bulan.</li>
+        <li><strong>Retensi pelanggan B2B:</strong> Tingkat perpanjangan langganan pengelola lokasi.</li>
+      </ul>
+    </div>
+
+    <!-- 4. UNIQUE VALUE PROPOSITION -->
+    <div class="cell c-uvp">
+      <div class="cell-head"><span class="cell-title">Unique Value Proposition</span><span class="num">3</span></div>
+      <div class="uvp-hero">
+        Arahkan pengunjung langsung ke lokasi tujuan di dalam ruangan cukup lewat satu tautan peramban ponsel, tanpa instal aplikasi dan tanpa alat tambahan di bangunan.
+      </div>
+      <ul>
+        <li>Memangkas waktu pencarian lokasi pengunjung baru dan mengurangi kebingungan transisi antarlantai.</li>
+        <li>Berjalan ringan pada peramban Android maupun iOS dengan mode hemat baterai saat ponsel ditundukkan.</li>
+        <li>Memberi wawasan ruangan paling dicari secara anonim bagi pengelola lokasi.</li>
+      </ul>
+      <div class="sub-box">
+        <strong>Konsep Tingkat Tinggi</strong>
+        Navigasi indoor berbantuan Vision AI, Voice AI, dan AR yang langsung terbuka dalam 2 detik lewat tautan pesan.
+      </div>
+    </div>
+
+    <!-- 5. UNFAIR ADVANTAGE -->
+    <div class="cell c-unfair">
+      <div class="cell-head"><span class="cell-title">Unfair Advantage</span><span class="num">9</span></div>
+      <ul>
+        <li><strong>Bebas infrastruktur fisik:</strong> Tanpa beacon BLE, tanpa stiker QR wajib di tiap lorong, dan tanpa chip barometer atau LiDAR.</li>
+        <li><strong>Struktur biaya AI sangat rendah:</strong> Vision AI cukup dijalankan sekali saat registrasi denah; rute A* pengunjung berjalan luring dari cache GeoJSON.</li>
+        <li><strong>Selaras regulasi lokal:</strong> Mendukung standar wayfinding RS Kemenkes RI 2026 dan analitik agregat patuh UU PDP 2022.</li>
+      </ul>
+    </div>
+
+    <!-- 6. CHANNELS -->
+    <div class="cell c-channels">
+      <div class="cell-head"><span class="cell-title">Channels</span><span class="num">5</span></div>
+      <ul>
+        <li><strong>Berbagi tautan organik WhatsApp & QR:</strong> Tautan ruang rapat, poli RS, atau stan pameran otomatis memperkenalkan produk ke tamu dan pengelola lain.</li>
+        <li><strong>Penjualan langsung B2B:</strong> Pendekatan ke manajemen RS, pengelola fasilitas kampus, dan penyelenggara pameran.</li>
+        <li><strong>Uji coba gratis 1 lantai:</strong> Unggah 1 denah mandiri di portal web sebelum berlangganan.</li>
+      </ul>
+    </div>
+
+    <!-- 7. CUSTOMER SEGMENTS -->
+    <div class="cell c-segments">
+      <div class="cell-head"><span class="cell-title">Customer Segments</span><span class="num">2</span></div>
+      <ul>
+        <li><strong>Pembayar B2B Tahun 1:</strong> Rumah sakit menengah hingga besar dari 3.300 RS Indonesia yang terdorong regulasi wayfinding Kemenkes 2026, kampus bertingkat, dan penyelenggara pameran.</li>
+        <li><strong>Ekspansi B2B Tahun 2 ke atas:</strong> Pengelola mal, sentra elektronik strata-title dari lebih 400 pusat belanja, dan menara perkantoran.</li>
+        <li><strong>Pengguna Akhir Gratis B2C:</strong> Tamu rapat penerima tautan, pasien RS, lansia dan disabilitas non-kasat mata, mahasiswa baru, serta pengunjung mal.</li>
+      </ul>
+      <div class="sub-box">
+        <strong>Early Adopters</strong>
+        Rumah sakit akreditasi wayfinding Kemenkes RI 2026 dan panitia seminar atau pameran kampus.
+      </div>
+    </div>
+
+    <!-- 8. COST STRUCTURE -->
+    <div class="cell c-cost">
+      <div class="cell-head"><span class="cell-title">Cost Structure</span><span class="num">7</span></div>
+      <div class="two-col">
+        <div>
+          <div class="col-label">Biaya Variabel per Lokasi Aktif: Rp95.000 hingga Rp220.000/bulan</div>
+          <ul>
+            <li><strong>API Vision & Voice AI:</strong> Rp15.000 hingga Rp45.000 per bulan pada 3.000 sesi suara Gemini 2.5 Flash; digitasi awal di bawah Rp3.000.</li>
+            <li><strong>Cloud GeoJSON, CDN, & Log:</strong> Rp50.000 hingga Rp145.000 per lokasi; siaran darurat FCM Rp0.</li>
+            <li><strong>Payment gateway 2 persen:</strong> Rp10.000 hingga Rp30.000 per transaksi.</li>
+          </ul>
+        </div>
+        <div>
+          <div class="col-label">Biaya Tetap Operasional Tim</div>
+          <ul>
+            <li><strong>Server dasar & domain:</strong> Pemeliharaan backend, layanan tautan, dan keamanan HTTPS.</li>
+            <li><strong>Pengembangan & akuisisi B2B:</strong> Iterasi fitur, dukungan teknis mitra lokasi, dan kepatuhan tata kelola data anonim UU PDP Nomor 27 Tahun 2022.</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <!-- 9. REVENUE STREAMS -->
+    <div class="cell c-revenue">
+      <div class="cell-head"><span class="cell-title">Revenue Streams</span><span class="num">6</span></div>
+      <div class="two-col">
+        <div>
+          <div class="col-label">Langganan B2B SaaS · Gratis bagi Pengunjung</div>
+          <ul>
+            <li><strong>Paket Starter Lokasi:</strong> Rp499.000 per lokasi per bulan hingga 5 lantai untuk peta spasial, tautan instan, kamera AR, dan jalur darurat.</li>
+            <li><strong>Paket Pro RS & Mal:</strong> Rp1.490.000 per lokasi per bulan hingga 15 lantai mencakup Voice AI kustom dan Dashboard Analitik Anonim.</li>
+            <li><strong>Paket Event 3 hingga 7 Hari:</strong> Rp1.500.000 per acara plus opsi jasa setup awal Rp1.000.000.</li>
+          </ul>
+        </div>
+        <div>
+          <div class="col-label">Dasar Harga & Margin Kotor</div>
+          <ul>
+            <li><strong>Benchmark pasar global:</strong> 50 hingga 80 persen lebih hemat dari Mappedin Pro seharga 165 hingga 200 dolar AS atau Rp2,64 juta hingga Rp3,2 juta per lokasi per bulan.</li>
+            <li><strong>Estimasi margin kotor:</strong> 80 hingga 85 persen per lokasi aktif berkat arsitektur cache luring GeoJSON.</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="foot">
+    <span>Sumber data utama: Kim dkk. 2022; Sampul dkk. 2025; Harahap dkk. 2026; Gamal &amp; Romadhon 2023; Kemenkes RI HK.02.02/D/476/2026; UU PDP No. 27/2022; Mappedin Pricing 2026.</span>
+    <span>Catatan: Ganti [Nama Tim] pada berkas HTML sebelum ekspor final jika nama tim resmi telah ditetapkan.</span>
+  </div>
+</body>
+</html>
