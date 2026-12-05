@@ -34,6 +34,11 @@ ARAHIN-Project/
     ├── MEMORY.md                                       # Rekaman status terkini, peta direktori, & keputusan terkunci
     ├── HISTORY.md                                      # Log kronologis perubahan file, folder, & keputusan tim
     ├── PROJECT_CONCEPT.md                              # Konsep lengkap ARAHIN terbaru bergaya to the point
+    ├── brand/                                          # Brand Guideline: logo Tumpuk, warna, tipografi, simbol
+    │   ├── index.html                                  # Halaman guideline, buka di peramban
+    │   ├── logo/                                       # Logo final Tumpuk: utama, terang, mono, lockup, app icon, wordmark; arsip/ berisi opsi lama
+    │   ├── simbol/                                     # 14 simbol aset wayfinding SVG, pelat persegi rata
+    │   └── fonts/                                      # Hubot Sans, Plus Jakarta Sans, Atkinson Hyperlegible Mono, lisensi OFL
     ├── assets/
     │   ├── ui-hifi/                                    # 8 layar High-Fidelity Mobile-First Web ARAHIN plus galeri
     │   │   ├── arahin-galeri-8-layar.png
@@ -73,7 +78,7 @@ ARAHIN-Project/
 
 | No | Deliverable Wajib | Lokasi Berkas | Status Saat Ini |
 | :-: | :--- | :--- | :--- |
-| 1 | **Lean Canvas 1 Halaman PDF** | `docs/deliverables/NamaTim_LeanCanvas.pdf` & `.html` | **Selesai draf final 1 halaman**; tinggal isi `[Nama Tim]` resmi dan ubah nama berkas |
+| 1 | **Lean Canvas 1 Halaman PDF** | `docs/deliverables/NamaTim_LeanCanvas.pdf` & `.html` | **Selesai draf final 1 halaman**; versi desain final ada di Figma ARKAVVV frame BMC node 47:14 dengan isi Cost dan margin yang sudah dikoreksi, belum disamakan ke PDF dan proposal; tinggal isi `[Nama Tim]` resmi dan ubah nama berkas |
 | 2 | **Proposal Maksimal 10 Halaman Teks PDF** | `docs/deliverables/NamaTim_Proposal.pdf` & `.html` | **Selesai draf final 8 halaman teks plus Sampul & Lampiran Wireframe**; tinggal isi nama tim/anggota |
 | 3 | **Wireframe Low-Fidelity** | `docs/assets/wireframes/` & tersemat di Lampiran Proposal | **Selesai** 2 lembar kerangka hitam-putih mencakup 8 layar |
 | 4 | **8 Desain High-Fidelity Mobile-First Web** | `docs/assets/ui-hifi/` & tersemat di `README.md` + `PROJECT_CONCEPT.md` | **Selesai** 8 layar plus 1 gambar galeri |
@@ -81,6 +86,12 @@ ARAHIN-Project/
 | 6 | **Surat Pernyataan Orisinalitas Bermaterai** | Template resmi `https://s.hmif.dev/TemplateOrisinalitasHackvidia11.0` | **Menunggu tanda tangan basah Ketua Tim di atas materai** & tanda tangan anggota |
 
 ---
+
+### Brand Guideline v0.1
+- Palet utama: Biru Lorong #22468C, Bata #D2532B, Kunyit #F0B232, Kertas #F4EDE0. Daun #276B3B khusus jalur darurat.
+- Font: Hubot Sans Black untuk judul, Hubot Sans Condensed Black untuk wordmark, Plus Jakarta Sans untuk isi, Atkinson Hyperlegible Mono untuk kode ruang dan angka. Semua SIL OFL 1.1.
+- **Logo final: Tumpuk** di `docs/brand/logo/arahin-logo.svg`, beserta versi terang, mono, lockup, dan app icon. Diputuskan tim pada 5 Desember 2026.
+- Opsi logo lain sudah diarsipkan di `docs/brand/logo/arsip/` dan dihapus dari Figma.
 
 ## 4. Agenda Selanjutnya
 

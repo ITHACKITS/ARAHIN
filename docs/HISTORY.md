@@ -16,6 +16,19 @@ Setiap kali ada perubahan file/folder atau keputusan baru, tambahkan entri terba
 
 ## Log Riwayat Kronologis
 
+### [2026-12-06 03:10 WIB] `[DOKUMEN]` Lean Canvas Final di Figma Frame BMC
+- **Perubahan File/Folder:** Tidak ada file lokal berubah. Desain final ada di Figma ARKAVVV halaman GSM REFERENSI, frame `BMC` node 47:14, memakai layout buatan tim.
+- **Ringkasan & Alasan Objektif:** Isi sembilan blok diambil dari `LEAN_CANVAS.md` lalu ditajamkan. UVP kini menegaskan AI hanya dipakai untuk membaca denah dan suara, sedangkan rute dihitung A-star tanpa AI. Solution menjelaskan posisi awal dari tautan, kompas peramban, dan patokan ruang. Unfair Advantage memakai data lokasi yang terus bertambah karena lebih sulit ditiru. Cost Structure diubah menjadi pemicu biaya yang bisa dipertanggungjawabkan, yaitu API AI sekitar Rp40 ribu per lokasi per bulan untuk 3.000 kueri berdasar harga Gemini 2.5 Flash, hosting mulai dari free tier, serta tim dan akuisisi B2B sebagai biaya terbesar. Margin Revenue dikoreksi menjadi di atas 50 persen untuk semua paket karena klaim 80 hingga 85 persen tidak berlaku untuk Paket Starter, dan selisih harga dengan Mappedin Pro menjadi 40 hingga 80 persen. Teks memakai huruf kalimat tanpa titik koma, tanda kurung, dan titik tengah. Blok diberi nomor urutan pengisian Ash Maurya. `LEAN_CANVAS.md` dan proposal sengaja tidak diubah dan masih memakai angka biaya serta margin lama.
+
+### [2026-12-06 03:10 WIB] `[KONSEP/KEPUTUSAN]` Brand Guideline v0.1 ARAHIN dengan Logo Final Tumpuk
+- **Perubahan File/Folder:**
+  - `+ docs/brand/index.html` halaman guideline: konsep, logo, palet, tipografi, simbol, contoh penerapan
+  - `+ docs/brand/logo/` logo final Tumpuk versi utama, terang, mono, lockup, app icon, dan wordmark, serta `arsip/` berisi opsi logo yang tidak dipilih
+  - `+ docs/brand/simbol/` 14 simbol wayfinding SVG dengan pelat persegi rata
+  - `+ docs/brand/fonts/` Hubot Sans, Plus Jakarta Sans, Atkinson Hyperlegible Mono, beserta lisensi SIL OFL 1.1
+  - `~ docs/MEMORY.md` peta folder brand dan ringkasan guideline
+- **Ringkasan & Alasan Objektif:** Mengikuti moodboard Figma tim berisi ilustrasi kampung kota Asia. Palet utama Biru Lorong #22468C, Bata #D2532B, Kunyit #F0B232, dan Kertas #F4EDE0, dengan Daun #276B3B khusus jalur darurat mengikuti rambu ISO 7010. Font judul Hubot Sans, isi Plus Jakarta Sans, kode ruang dan angka Atkinson Hyperlegible Mono, semuanya berlisensi terbuka agar patuh aturan aset lomba. Tim memilih Tumpuk sebagai logo final setelah membandingkan beberapa opsi minimalis dan kolase. Simbol wayfinding dipakai untuk aplikasi dan papan cetak. Papan Logo, Warna, Font, dan Simbol ada di Figma ARKAVVV.
+
 ### [2026-12-05 14:08 WIB] — `[FILE/FOLDER]` Migrasi Bersih Repositori Git ke `https://github.com/ITHACKITS/ARAHIN.git`
 - **Perubahan File/Folder:**
   - `~ AGENTS.md`, `docs/MEMORY.md`, `docs/HISTORY.md`
