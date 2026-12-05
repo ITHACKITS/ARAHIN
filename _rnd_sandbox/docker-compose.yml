@@ -1,0 +1,69 @@
+name: arahin_rnd
+
+services:
+  postgres:
+    image: postgres:16-alpine
+    container_name: arahin_rnd_postgres
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: ${POSTGRES_USER:-arahin_user}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-arahin_local_rnd_pw}
+      POSTGRES_DB: ${POSTGRES_DB:-arahin_spatial}
+    ports:
+      - "127.0.0.1:5438:5432"
+    volumes:
+      - arahin_rnd_pg_data:/var/lib/postgresql/data
+    networks:
+      - arahin_rnd_net
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U ${POSTGRES_USER:-arahin_user} -d ${POSTGRES_DB:-arahin_spatial}"]
+      interval: 5s
+      timeout: 5s
+      retries: 10
+
+  backend:
+    build:
+      context: ./backend
+      target: runtime
+    container_name: arahin_rnd_backend
+    restart: unless-stopped
+    depends_on:
+      postgres:
+        condition: service_healthy
+    environment:
+      NODE_ENV: production
+      BACKEND_PORT: 8088
+      DATABASE_URL: postgresql://${POSTGRES_USER:-arahin_user}:${POSTGRES_PASSWORD:-arahin_local_rnd_pw}@postgres:5432/${POSTGRES_DB:-arahin_spatial}
+      UPLOAD_DIR: /data/uploads
+      ALLOWED_ORIGINS: ${ALLOWED_ORIGINS:-http://localhost:3000,http://127.0.0.1:3000,https://*.vercel.app}
+      ADMIN_API_TOKEN: ${ADMIN_API_TOKEN:-arahin_dev_admin_token}
+      GEMINI_API_KEY: ${GEMINI_API_KEY:-}
+      GEMINI_VISION_MODEL: ${GEMINI_VISION_MODEL:-gemini-3.5-flash}
+      GEMINI_USE_VERTEX: ${GEMINI_USE_VERTEX:-false}
+      DASHSCOPE_API_KEY: ${DASHSCOPE_API_KEY:-}
+      DASHSCOPE_VISION_MODEL: ${DASHSCOPE_VISION_MODEL:-qwen-vl-max}
+      LAB_GPU_RECONSTRUCT_URL: ${LAB_GPU_RECONSTRUCT_URL:-}
+      LAB_GPU_TOKEN: ${LAB_GPU_TOKEN:-}
+    ports:
+      - "8088:8088"
+    volumes:
+      - arahin_rnd_uploads_data:/data/uploads
+    networks:
+      - arahin_rnd_net
+    healthcheck:
+      test: ["CMD-SHELL", "wget -qO- http://127.0.0.1:8088/api/v1/health || exit 1"]
+      interval: 15s
+      timeout: 5s
+      start_period: 10s
+      retries: 3
+
+networks:
+  arahin_rnd_net:
+    name: arahin_rnd_net
+    driver: bridge
+
+volumes:
+  arahin_rnd_pg_data:
+    name: arahin_rnd_pg_data
+  arahin_rnd_uploads_data:
+    name: arahin_rnd_uploads_data

@@ -1,0 +1,26 @@
+# Environment & secrets (NEVER commit real API keys or local overrides)
+.env
+.env.local
+.env.*.local
+**/.env
+**/.env.local
+**/.env.*.local
+!*.env.example
+!**/.env.example
+
+# Dependencies & build artifacts
+node_modules/
+.next/
+dist/
+build/
+out/
+*.tsbuildinfo
+
+# Runtime uploads, local HTTPS certs, and OS/IDE artifacts
+_rnd_sandbox/data/
+certificates/
+*.pem
+*.key
+*.crt
+.DS_Store
+Thumbs.db

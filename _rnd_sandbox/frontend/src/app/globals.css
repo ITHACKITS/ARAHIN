@@ -1,0 +1,72 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: var(--font-jakarta), ui-sans-serif, system-ui, -apple-system, sans-serif;
+  --font-mono: var(--font-jetbrains), ui-monospace, SFMono-Regular, monospace;
+
+  /* ARAHIN Official Brand System (synced with docs/assets/ui-hifi/* & contrast-check.py) */
+  --color-arahin-canvas: #f1f5f9;
+  --color-arahin-bg: #f8fafc;
+  --color-arahin-surface: #ffffff;
+  --color-arahin-tint: #f0f9ff;
+  --color-arahin-tint-border: #bae6fd;
+  --color-arahin-border: #e2e8f0;
+  --color-arahin-border-strong: #cbd5e1;
+  --color-arahin-ink: #0f172a;
+  --color-arahin-muted: #475569;
+  --color-arahin-primary: #0369a1;
+  --color-arahin-primary-hover: #075985;
+  --color-arahin-accent: #0284c7;
+  --color-arahin-ok-bg: #dcfce7;
+  --color-arahin-ok-soft: #f0fdf4;
+  --color-arahin-ok-border: #86efac;
+  --color-arahin-ok-text: #15803d;
+  --color-arahin-warn-bg: #fef3c7;
+  --color-arahin-warn-soft: #fefce8;
+  --color-arahin-warn-border: #fde68a;
+  --color-arahin-warn-text: #92400e;
+  --color-arahin-err-bg: #fef2f2;
+  --color-arahin-err-border: #fca5a5;
+  --color-arahin-err-text: #b91c1c;
+}
+
+@layer base {
+  html,
+  body {
+    background-color: var(--color-arahin-canvas);
+    color: var(--color-arahin-ink);
+    overflow-x: clip;
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  button:focus-visible,
+  a:focus-visible,
+  input:focus-visible,
+  select:focus-visible {
+    outline: 2px solid var(--color-arahin-accent);
+    outline-offset: 2px;
+  }
+}
+
+.arahin-card {
+  background-color: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 20px;
+  box-shadow: 0 1px 2px rgba(15, 23, 42, 0.04);
+}
+
+.arahin-card-tint {
+  background-color: #f0f9ff;
+  border: 1px solid #bae6fd;
+  border-radius: 20px;
+}
+
+.arahin-card-warm {
+  background-color: #fefce8;
+  border: 1px solid #fde68a;
+  border-radius: 20px;
+}
+
+.pb-safe {
+  padding-bottom: max(0.75rem, env(safe-area-inset-bottom));
+}

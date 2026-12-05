@@ -16,6 +16,53 @@ Setiap kali ada perubahan file/folder atau keputusan baru, tambahkan entri terba
 
 ## Log Riwayat Kronologis
 
+### [2026-12-05 21:25 WIB] : `[FILE/FOLDER]` & `[DOKUMENTASI]` Publikasi Branch Terisolasi `Feat/FloorPlan`, Pembersihan Path Portabel, `.gitignore` Anti-Secret, & Panduan Serah Terima Tim
+- **Perubahan File/Folder:**
+  - `+ .gitignore`
+  - `+ _rnd_sandbox/` mencakup backend, frontend studio, docker-compose, sampel denah, dan `_rnd_sandbox/HANDOFF_PROMPT.md` pada branch khusus `Feat/FloorPlan`
+  - `~ docs/MEMORY.md`, `docs/HISTORY.md`
+- **Ringkasan & Alasan Objektif:**
+  Menyerahkan hasil rekayasa Tahap 1 dan Tahap 1.5 ke branch khusus `Feat/FloorPlan` agar rekan tim dapat langsung melanjutkan pengembangan menuju Tahap 2, Tahap 3, dan Tahap 4 sambil mempertahankan branch `main` 100 persen bersih khusus dokumen Preliminary Stage Hackvidia 11.0. Seluruh path absolut lokal mesin pengembang telah diubah ke path relatif portabel, `.gitignore` ketat ditambahkan untuk mencegah seluruh berkas `.env`, `.env.local`, `node_modules`, `.next`, `dist`, dan data unggahan ikut terpublikasi, serta panduan lengkap konteks dan daftar task disiapkan pada `_rnd_sandbox/HANDOFF_PROMPT.md`.
+
+---
+
+### [2026-12-05 20:55 WIB] : `[KONSEP/KEPUTUSAN]` Perbaikan Endpoint Gemini Developer API untuk Kunci Google AI Studio Berawalan `AQ.` dan Pembaruan Model ke `gemini-3.5-flash`
+- **Perubahan File/Folder:**
+  - `~ docs/MEMORY.md`, `docs/HISTORY.md`
+  - `~ _rnd_sandbox/backend/src/core/vision/gemini-adapter.ts`, `multi-frame-reconstructor.ts`, `src/index.ts`, `tests/vision-pipeline.test.ts`, `docker-compose.yml`, `.env.example` tetap terisolasi lokal lewat `.git/info/exclude`
+- **Ringkasan & Alasan Objektif:**
+  Investigasi langsung menemukan dua akar penyebab kegagalan kunci API Google AI Studio pengguna berawalan `AQ.`: pertama, adapter sebelumnya secara keliru mengarahkan seluruh kunci `AQ.` ke endpoint Vertex AI `aiplatform.googleapis.com` padahal Google AI Studio kini menerbitkan kunci `AQ.` untuk **Gemini Developer API** `generativelanguage.googleapis.com` secara langsung tanpa perlu akses konsol Google Cloud maupun MFA; kedua, model lama `gemini-2.5-flash` mengembalikan HTTP `404` bagi proyek AI Studio baru. Adapter telah diperbaiki agar seluruh kunci AI Studio mengarah ke Gemini Developer API secara bawaan dengan opsi eksplisit `GEMINI_USE_VERTEX=true` khusus Vertex, serta memperbarui model bawaan menjadi `gemini-3.5-flash` dengan cadangan otomatis ke `gemini-3.1-flash-lite` dan `gemini-3.5-flash-lite` ketika terjadi lonjakan beban HTTP `503`. Pengujian HTTP langsung ke backend Docker mengembalikan HTTP `200` dengan hasil ekstraksi akurat.
+
+---
+
+### [2026-12-05 20:25 WIB] : `[KONSEP/KEPUTUSAN]` Penyelesaian Tahap 1.5 High-Fidelity Mobile-First Floorplan & Camera Studio serta Pemindaian Denah via Kamera HP
+- **Perubahan File/Folder:**
+  - `~ docs/MEMORY.md`, `docs/HISTORY.md`
+  - `+ _rnd_sandbox/backend/src/core/spatial/camera-stitcher.ts`, `multi-frame-reconstructor.ts`, `lab-gpu-adapter.ts`, dan `tests/camera-scan.test.ts` tetap terisolasi lokal lewat `.git/info/exclude`
+  - `+ _rnd_sandbox/frontend/src/components/studio/` beserta pustaka geometri kamera dan homografi tetap terisolasi lokal lewat `.git/info/exclude`
+- **Ringkasan & Alasan Objektif:**
+  Menyempurnakan modul Generate Denah sebelum melangkah ke Tahap 2 agar pengelola gedung dapat memetakan ruangan langsung lewat kamera ponsel sekaligus memverifikasi hasil pada antarmuka Mobile-First High-Fidelity yang seragam dengan identitas visual resmi di `docs/assets/ui-hifi/`. Menambahkan 3 endpoint baru pada backend yaitu `camera-scan` dengan penyambungan multi-ruang melalui simpul pintu bersama, `camera-reconstruct` untuk 4 hingga 8 foto sapuan 360 derajat berbekal sudut kompas dan patokan lebar pintu 0,9 meter via `gemini-2.5-flash`, serta `door-sign-ocr` untuk pengisian otomatis kode dan nama ruangan, ditambah adapter hook opsional Komputer Lab yang ketat menghindari lisensi non-komersial CC-BY-NC-4.0. Pada sisi frontend diterapkan rewrite satu origin `/api/v1/:path*`, skrip HTTPS lokal `dev:https` untuk membuka izin `getUserMedia`, WebXR, dan `DeviceOrientationEvent` di perangkat mobile, serta 3 mode pemindaian kamera, editor draf sentuh, pratinjau 2D/3D `MapLibre GL JS` luring, dan kartu Tautan Instan Ruang Spesifik. Seluruh 13 pengujian backend, kompilasi produksi Next.js siap Vercel, dan audit headless Chromium pada lebar 1280 piksel serta 360 piksel lulus dengan nol galat konsol dan nol overflow horizontal.
+
+---
+
+### [2026-12-05 15:55 WIB] : `[KONSEP/KEPUTUSAN]` Penyelesaian dan Verifikasi Ujung-ke-Ujung Sandbox R&D Tahap 1 Modul Generate Denah
+- **Perubahan File/Folder:**
+  - `~ docs/MEMORY.md`, `docs/HISTORY.md`
+  - `+ _rnd_sandbox/backend/`, `_rnd_sandbox/frontend/`, `_rnd_sandbox/samples/`, `_rnd_sandbox/docker-compose.yml` tetap terisolasi lokal lewat `.git/info/exclude`
+- **Ringkasan & Alasan Objektif:**
+  Menyelesaikan seluruh Sub-Tahap 1.0 sampai Sub-Tahap 1.4 untuk Tahap 1 Modul Generate Denah secara terisolasi dari branch `main`. Seluruh 10 pengujian unit dan integrasi pada backend lulus penuh, container Docker `arahin_rnd_backend` pada port `8088` dan `arahin_rnd_postgres` pada port `5438` berjalan sehat dengan volume berprefiks `arahin_rnd_`, kompilasi produksi Next.js `/harness/floorplan` lulus standar deploy Vercel, dan bundel 2 lantai terpublikasi dengan tautan antarlantai tercatat seukuran `34.72` kilobita.
+
+---
+
+### [2026-12-05 15:36 WIB] : `[KONSEP/KEPUTUSAN]` Penetapan Arsitektur Split Frontend Vercel, Backend Docker Komputer Lab, dan Sandbox R&D Tahap 1 Generate Denah
+- **Perubahan File/Folder:**
+  - `~ docs/MEMORY.md`, `docs/HISTORY.md`, `.git/info/exclude`
+  - `+ _rnd_sandbox/` dikecualikan lokal melalui `.git/info/exclude` tanpa menyentuh riwayat Git `main`
+- **Ringkasan & Alasan Objektif:**
+  Menetapkan peta jalan rekayasa teknis bertahap mulai dari Tahap 1 Modul Generate Denah dengan pemisahan bersih antara **Frontend Next.js yang diunggah ke Vercel** dan **Standalone Backend API TypeScript Hono beserta PostgreSQL 16 Alpine dan olah citra `sharp` di dalam Docker Compose** berprefiks khusus `arahin_rnd_` pada port `8088` untuk dijalankan di Docker Desktop lokal saat ini dan dipindahkan ke **server Komputer Lab** ke depan. Menetapkan penggunaan model `gemini-2.5-flash` lewat `@google/genai` dengan dukungan deteksi otomatis kunci Vertex AI Express Mode berawalan `AQ.` maupun kunci AI Studio berawalan `AIza` yang disimpan khusus pada berkas `.env` lokal di luar pelacakan Git.
+
+---
+
 ### [2026-12-05 14:08 WIB] — `[FILE/FOLDER]` Migrasi Bersih Repositori Git ke `https://github.com/ITHACKITS/ARAHIN.git`
 - **Perubahan File/Folder:**
   - `~ AGENTS.md`, `docs/MEMORY.md`, `docs/HISTORY.md`
