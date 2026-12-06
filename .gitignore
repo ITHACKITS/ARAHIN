@@ -1,0 +1,19 @@
+# Internal agent handoff & scratch state
+.agents/
+.claude/
+
+# Python cache
+**/__pycache__/
+*.pyc
+*.pyo
+
+# Reference archives, external benchmarks, & temporary notes
+*.zip
+4 IT 1 ELEKTRO_NUSAQC_PROPOSAL.pdf
+CATATAN_REVISI.md
+
+# Local build cache stamps & unused/intermediate SVG renders
+docs/assets/gsm/bands/.footer_team
+docs/assets/gsm/bands/*.svg
+docs/assets/gsm/cover-mall-blueprint.svg
+docs/assets/gsm/header-skyline.svg
