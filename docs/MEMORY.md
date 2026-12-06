@@ -1,6 +1,6 @@
 # Project Living Memory: ARAHIN untuk Hackvidia Arkavidia 11.0
 
-> **Terakhir Diperbarui:** 2026-12-05 21:25 WIB
+> **Terakhir Diperbarui:** 2026-12-06 20:33 WIB
 > **Fungsi Dokumen:** Menyimpan status aktif proyek, struktur berkas dan folder, keputusan produk yang sudah terkunci, serta agenda terbuka bagi seluruh anggota tim maupun AI Agent **Google Antigravity** dan **Claude Code**.
 > **Aturan Wajib:** Setiap penambahan, perubahan, pemindahan, atau penghapusan file maupun kesepakatan keputusan baru wajib memperbarui berkas ini sekaligus menambahkan log kronologis pada [HISTORY.md](HISTORY.md).
 
@@ -12,6 +12,7 @@
 | :--- | :--- |
 | **Nama & Judul Resmi Terpilih** | **ARAHIN: Sistem Navigasi Indoor Berbasis Computer Vision, Voice AI, dan Augmented Reality Guna Memudahkan Pengunjung Menemukan Lokasi Tujuan** |
 | **Target Kompetisi & Subtema** | **Hackvidia Arkavidia 11.0 HMIF ITB**, Subtema **AI for Inclusive Access** |
+| **Identitas Tim & Pembimbing Resmi** | **Tim MBOYZ, Institut Teknologi Sepuluh Nopember**: M. Hikari Reiziq Rakhmadinta sebagai Team Leader and DevOps, Arya Bisma Putra Refman sebagai AI Engineering, Ahmad Syauqi Reza sebagai Website Developer, dan Aditya Reza Daffansyah sebagai Business Intelligence; Dosen Pembimbing **Anas Machfudy Al Junaedi, S.T., M.T., M.Sc.** |
 | **Fokus Utama Sistem** | Membantu mengarahkan pengunjung di dalam ruangan hingga tiba di lokasi tujuan dengan mudah dan jujur tanpa overclaim; rute jalur keluar darurat berfungsi sebagai modul pendukung keselamatan. |
 | **Platform Utama Tahap Sekarang** | **Mobile-First Website / Progressive Web App Terpadu** agar tamu dapat membuka tautan lokasi tanpa instalasi dan seluruh fitur realistis dibangun dari nol dalam 24 jam Hacking Day. |
 | **Jadwal Aplikasi Mobile Native** | **Dijadwalkan pasca-finalisasi proposal** sebagai pengembangan lanjutan bagi fasilitas yang membutuhkan pelacakan langkah perangkat keras latar belakang. |
@@ -28,6 +29,12 @@ ARAHIN-Project/
 ├── AGENTS.md                                           # Aturan & konteks otomatis lintas-agent untuk Antigravity
 ├── CLAUDE.md                                           # Entrypoint konteks otomatis khusus pengguna Claude Code
 ├── README.md                                           # Halaman depan proyek ARAHIN beserta 8 desain High-Fidelity
+├── MBOYZ_Proposal.pdf                                  # Proposal modifikasi rekan tim 13 halaman; sampul perlu pembaruan daftar nama resmi
+├── Video penunjuk ke suatu ruangan.mp4                 # Footage mentah potret 576x1024 berdurasi 13,73 detik berjalan menuju TW2 - 1020 Ruang Curhat
+├── Video penunjuk ke suatu ruangan - Animasi ARAHIN.mp4 # Duplikat video layar terbelah Kamera AR 3D plus Denah Spasial 3D lengkap lorong kiri pintu masuk dan perempatan menuju TW2 - 1020
+├── Video_Project/
+│   ├── Referensi Storyboard video Project MLAKU.pdf    # Referensi gaya storyboard dokumenter investigasi karya Hikari
+│   └── STORYBOARD_VIDEO_ARAHIN.md                      # Storyboard 4 menit ARAHIN berhook darurat dan Desain Universal
 └── docs/
     ├── Guidebook Hackvidia Arkavidia 11.0.pdf          # Guidebook resmi Hackvidia 11.0 dalam PDF asli
     ├── HACKVIDIA_GUIDEBOOK.md                          # Konversi lengkap 17 halaman Guidebook beserta analisis
@@ -74,10 +81,10 @@ ARAHIN-Project/
 | No | Deliverable Wajib | Lokasi Berkas | Status Saat Ini |
 | :-: | :--- | :--- | :--- |
 | 1 | **Lean Canvas 1 Halaman PDF** | `docs/deliverables/NamaTim_LeanCanvas.pdf` & `.html` | **Selesai draf final 1 halaman**; tinggal isi `[Nama Tim]` resmi dan ubah nama berkas |
-| 2 | **Proposal Maksimal 10 Halaman Teks PDF** | `docs/deliverables/NamaTim_Proposal.pdf` & `.html` | **Selesai draf final 8 halaman teks plus Sampul & Lampiran Wireframe**; tinggal isi nama tim/anggota |
+| 2 | **Proposal Maksimal 10 Halaman Teks PDF** | `MBOYZ_Proposal.pdf` dan draf lama `docs/deliverables/NamaTim_Proposal.pdf` | **Proposal modifikasi Tim MBOYZ selesai 10 halaman teks plus Sampul & Lampiran Wireframe L-1 dan L-2**; sampul `MBOYZ_Proposal.pdf` wajib diperbarui ke daftar nama anggota resmi |
 | 3 | **Wireframe Low-Fidelity** | `docs/assets/wireframes/` & tersemat di Lampiran Proposal | **Selesai** 2 lembar kerangka hitam-putih mencakup 8 layar |
 | 4 | **8 Desain High-Fidelity Mobile-First Web** | `docs/assets/ui-hifi/` & tersemat di `README.md` + `PROJECT_CONCEPT.md` | **Selesai** 8 layar plus 1 gambar galeri |
-| 5 | **Video Penjelasan YouTube Unlisted Maks. 5 Menit** | Panduan di `docs/deliverables/VIDEO_SCRIPT_AND_CHECKLIST.md` | **Naskah selesai**; menunggu perekaman & unggah YouTube oleh tim |
+| 5 | **Video Penjelasan YouTube Unlisted Maks. 5 Menit** | Storyboard utama di `Video_Project/STORYBOARD_VIDEO_ARAHIN.md` dan panduan ringkas di `docs/deliverables/VIDEO_SCRIPT_AND_CHECKLIST.md` | **Storyboard final 4 menit bahasa percakapan natural terverifikasi 441 kata selesai**, mencakup 15 detik hook darurat, dua sesi wawancara masing-masing 15 detik yaitu validasi masalah bersama **Mas Jovankan, Mitra Shopee Food** contoh **Tunjungan Plaza** di Bagian 1 serta wawancara *feedback* dan harapan ide di Bagian 4, bebas penyebutan nomor Layar wireframe dan bebas jargon teknis kaku; menunggu penyuntingan akhir dan unggah YouTube `MBOYZ - ARAHIN - Hackvidia 11.0` |
 | 6 | **Surat Pernyataan Orisinalitas Bermaterai** | Template resmi `https://s.hmif.dev/TemplateOrisinalitasHackvidia11.0` | **Menunggu tanda tangan basah Ketua Tim di atas materai** & tanda tangan anggota |
 
 ---

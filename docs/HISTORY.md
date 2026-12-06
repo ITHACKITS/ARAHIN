@@ -16,6 +16,107 @@ Setiap kali ada perubahan file/folder atau keputusan baru, tambahkan entri terba
 
 ## Log Riwayat Kronologis
 
+### [2026-12-06 20:33 WIB] : `[FILE/FOLDER]` Koreksi Topologi Denah Spasial 3D dengan Lorong Kiri Dekat Pintu Masuk dan Perempatan Lorong
+- **Perubahan File/Folder:**
+  - `~ Video penunjuk ke suatu ruangan - Animasi ARAHIN.mp4`
+  - `~ docs/MEMORY.md`, `docs/HISTORY.md`
+- **Ringkasan & Alasan Objektif:**
+  Memperbarui geometri **Denah Spasial 3D** pada paruh bawah video sesuai koreksi tata ruang nyata gedung yaitu membuka cabang lorong ke kiri tepat di dekat **Pintu Masuk** serta mengubah persimpangan depan menjadi **Perempatan** empat arah yang bercabang lurus ke depan, ke kiri di dekat tempat sampah, dan ke kanan menuju ruang **1019 R. Dosen** serta ruang tujuan **TW2 - 1020 Ruang Curhat**, dirender ulang langsung dari berkas mentah tanpa kompresi ganda.
+
+---
+
+### [2026-12-06 20:25 WIB] : `[DOKUMENTASI]` Penyempurnaan Kalimat Penelusuran Lapangan Segmen 3 Storyboard ARAHIN
+- **Perubahan File/Folder:**
+  - `~ Video_Project/STORYBOARD_VIDEO_ARAHIN.md`
+  - `~ docs/MEMORY.md`, `docs/HISTORY.md`
+- **Ringkasan & Alasan Objektif:**
+  Mengganti kalimat Segmen 3 agar lebih natural saat dibawakan di koridor gedung menjadi *Saya menelusuri langsung koridor gedung. Sinyal GPS meleset, papan petunjuk terbatas, dan belum ada sistem peta dalam gedung yang terjangkau di Indonesia*, serta memperbarui catatan jumlah kata menjadi 441 kata atau sekitar 3 menit 52 detik hingga 3 menit 59 detik.
+
+---
+
+### [2026-12-06 20:10 WIB] : `[FILE/FOLDER]` Penambahan Panel Denah Spasial 3D Ekstrusi Layar Terbelah pada Video Animasi ARAHIN
+- **Perubahan File/Folder:**
+  - `~ Video penunjuk ke suatu ruangan - Animasi ARAHIN.mp4`
+  - `~ docs/MEMORY.md`, `docs/HISTORY.md`
+- **Ringkasan & Alasan Objektif:**
+  Merender ulang berkas duplikat dari sumber mentah `Video penunjuk ke suatu ruangan.mp4` menjadi tata letak layar terbelah selaras desain resmi `docs/assets/ui-hifi/03-peta-rute-spasial.png` dan `04-panduan-arah-kamera.png`. Paruh atas 576x704 menampilkan umpan kamera dengan panah chevron perspektif 3D lantai, lencana arah mengambang, dan pin pintu terlacak **TW2 - 1020**, sedangkan paruh bawah 576x320 menampilkan **Denah Spasial 3D** ekstrusi dinding koridor utama, ruang **1019 R. Dosen**, dan ruang tujuan **TW2 - 1020 Ruang Curhat** beserta garis rute A*, bukaan pintu hijau, serta titik posisi plus kerucut arah pandang pengguna yang bergerak dan berputar sinkron dengan gerakan kamera hingga berubah hijau saat tiba.
+
+---
+
+### [2026-12-06 20:05 WIB] : `[FILE/FOLDER]` Duplikasi Video Koridor dan Penambahan Animasi Penunjuk Arah AR Perspektif 3D ARAHIN
+- **Perubahan File/Folder:**
+  - `+ Video penunjuk ke suatu ruangan - Animasi ARAHIN.mp4`
+  - `~ docs/MEMORY.md`, `docs/HISTORY.md`
+  - Tercatat berkas masukan mentah dari tim: `Video penunjuk ke suatu ruangan.mp4`
+- **Ringkasan & Alasan Objektif:**
+  Menduplikasi video rekaman koridor menuju ruang **TW2 - 1020 Ruang Curhat** berdurasi 13,73 detik tanpa mengubah berkas sumber mentah, lalu merender overlay animasi penunjuk arah AR selaras palet visual resmi ARAHIN pada `docs/assets/ui-hifi/`. Overlay mencakup panah chevron perspektif 3D lantai yang mengikuti tikungan kanan koridor dan belokan menuju pintu ruang tujuan, lencana arah mengambang bertransisi mulus dari lurus ke belok kanan, pin pintu terlacak pada pintu **TW2 - 1020**, bilah progres tujuan di bagian atas, serta kartu konfirmasi tiba hijau saat berhenti di depan pintu tujuan dalam format MP4 H.264 576x1024 30 fps plus audio AAC 44,1 kHz.
+
+---
+
+### [2026-12-06 20:02 WIB] : `[DOKUMENTASI]` Pembaruan Kalimat Dampak Segmen 16 ke Bukti Riset Empiris 54,6 Persen
+- **Perubahan File/Folder:**
+  - `~ Video_Project/STORYBOARD_VIDEO_ARAHIN.md`
+  - `~ docs/MEMORY.md`, `docs/HISTORY.md`
+- **Ringkasan & Alasan Objektif:**
+  Mengganti kalimat proyeksi 25 gedung pada Segmen 16 menjadi temuan empiris langsung yaitu *Panduan arah dalam gedung mampu memangkas waktu pencarian hingga separuh, memudahkan toko ditemukan, dan mendukung SDGs sepuluh serta sebelas*, serta menyelaraskan teks overlay layar ke angka riset 54,6 persen penghematan waktu dan 54,2 persen penghematan jarak dari Agustia dkk. 2024 sambil menjaga total tepat 444 kata atau 4 menit.
+
+---
+
+### [2026-12-06 19:55 WIB] : `[DOKUMENTASI]` & `[KONSEP/KEPUTUSAN]` Integrasi Dua Wawancara 15 Detik Termasuk Mas Jovankan Mitra Shopee Food Tunjungan Plaza dan 7 Perbaikan Bahasa Storyboard
+- **Perubahan File/Folder:**
+  - `~ Video_Project/STORYBOARD_VIDEO_ARAHIN.md`
+  - `~ docs/MEMORY.md`, `docs/HISTORY.md`
+- **Ringkasan & Alasan Objektif:**
+  Memadukan bukti wawancara lapangan nyata bersama **Mas Jovankan, Mitra Shopee Food** mengenai kesulitan mencari outlet di **Tunjungan Plaza Surabaya** pada Bagian 1 Segmen 4 berdurasi 15 detik dengan sesi wawancara *feedback* dan harapan calon pengguna terhadap ide ARAHIN pada Bagian 4 Segmen 14 berdurasi 15 detik. Menerapkan seluruh 7 perbaikan bahasa lisan yaitu menjelaskan naik turun tangga 60 persen lebih melelahkan, mengoreksi logika kebakaran menjadi salah arah menuju jalur keluar darurat, menjelaskan biaya layanan peta luar negeri dalam jutaan rupiah per bulan, memperbarui pertanyaan kesadaran diri bergaya MLAKU, menghapus seluruh penyebutan nomor Layar wireframe dari ucapan, memperbaiki frasa riset, serta mengganti *gedung ramai* menjadi *tamu baru di gedung besar* sambil menambahkan pengemudi ojek online pencari outlet sebagai segmen pengguna nyata. Audit otomatis memastikan total 240 detik dan 444 kata bicara dengan tempo maksimum 2,29 kata per detik.
+
+---
+
+### [2026-12-06 18:40 WIB] : `[DOKUMENTASI]` Penyesuaian Kalimat Segmen 1 Storyboard ARAHIN Menggunakan Contoh Google Maps
+- **Perubahan File/Folder:**
+  - `~ Video_Project/STORYBOARD_VIDEO_ARAHIN.md`
+  - `~ docs/MEMORY.md`, `docs/HISTORY.md`
+- **Ringkasan & Alasan Objektif:**
+  Mengganti kalimat pembuka Segmen 1 menjadi lebih lugas dan dekat dengan pengalaman penonton sehari-hari yaitu *Begitu masuk ke dalam gedung, sinyal GPS melemah dan Google Maps langsung berhenti memandu*, serta menyelaraskan catatan jumlah kata menjadi 471 kata atau sekitar 3 menit 52 detik hingga 3 menit 59 detik.
+
+---
+
+### [2026-12-06 16:58 WIB] : `[DOKUMENTASI]` Penyederhanaan Bahasa Lisan Bebas Jargon Teknis Kaku pada Storyboard 4 Menit ARAHIN
+- **Perubahan File/Folder:**
+  - `~ Video_Project/STORYBOARD_VIDEO_ARAHIN.md`
+  - `~ docs/MEMORY.md`, `docs/HISTORY.md`
+- **Ringkasan & Alasan Objektif:**
+  Menyederhanakan seluruh istilah teknis dan singkatan kaku pada kolom naskah bicara Hikari seperti WCAG AA, analitik anonim UU PDP, Next.js PWA, MapLibre, WebXR, graf A*, dan lintas OS menjadi kalimat lisan Indonesia sehari-hari yang ringan dibacakan di depan kamera, sambil tetap menampilkan rincian teknis serta kepatuhan hukum secara tajam pada teks overlay layar untuk dewan juri. Audit otomatis memastikan total 467 kata bicara atau 3 menit 50 detik hingga 3 menit 58 detik dengan nol jargon lisan kaku dan nol simbol terlarang.
+
+---
+
+### [2026-12-06 16:48 WIB] : `[DOKUMENTASI]` & `[KONSEP/KEPUTUSAN]` Perombakan Storyboard ARAHIN 4 Menit ke Hook Kebakaran Cliffhanger dan Fokus Pengunjung Umum Desain Universal
+- **Perubahan File/Folder:**
+  - `~ Video_Project/STORYBOARD_VIDEO_ARAHIN.md`
+  - `~ docs/MEMORY.md`, `docs/HISTORY.md`
+- **Ringkasan & Alasan Objektif:**
+  Mengembalikan arah narasi video agar seratus persen jujur terhadap konsep inti ARAHIN yaitu memudahkan pengunjung umum menemukan lokasi tujuan dengan mode jalur keluar darurat sebagai modul pendukung, tanpa memaksakan narasi khusus tunanetra, *tactile tile*, maupun akting pura-pura disabilitas. Menerapkan *cold-open hook* sinematik 17 detik berupa adegan tersesat mencari ruangan lalu alarm kebakaran menyala di persimpangan lorong sebelum *cut to black* menuju transisi reflektif *Coba ingat-ingat lagi* yang terbayar pada Layar 8 Mode Darurat, mempertahankan keselarasan subtema AI for Inclusive Access lewat prinsip Desain Universal lintas ponsel terjangkau, Voice AI, dan filter rute bebas tangga, serta lulus audit otomatis tepat 240 detik dengan 471 kata bicara Hikari.
+
+---
+
+### [2026-12-06 16:10 WIB] : `[DOKUMENTASI]` & `[KONSEP/KEPUTUSAN]` Pemadatan Storyboard ARAHIN ke Format 4 Menit Tanpa Timeline, Framing Tactile Tile Granit, dan Regulasi Tunggal UU 8/2016
+- **Perubahan File/Folder:**
+  - `~ Video_Project/STORYBOARD_VIDEO_ARAHIN.md`
+  - `~ docs/MEMORY.md`, `docs/HISTORY.md`
+- **Ringkasan & Alasan Objektif:**
+  Memperbarui storyboard video ARAHIN sesuai arahan tim menjadi tepat 240 detik atau 4 menit 00 detik dengan 490 kata bicara terverifikasi agar lebih *to the point* dan seratus persen selaras dengan dokumen proposal serta konsep yang tidak memuat timeline. Menambahkan perbandingan biaya terhadap harga *tactile tile* atau ubin pemandu granit Indonesia terverifikasi sebesar Rp330.000 hingga Rp2,42 juta per meter persegi dengan framing terukur bahwa bangunan tidak perlu memasang banyak ubin pemandu granit hingga memenuhi setiap lorong, mencantumkan rencana pengembangan kamera AI pendeteksi rintangan atau *obstacle detection*, menyederhanakan payung hukum video ke UU Nomor 8 Tahun 2016 saja, serta mengisi bagian perkenalan Tim MBOYZ dengan kalimat harapan hangat bergaya referensi proyek MLAKU.
+
+---
+
+### [2026-12-06 15:45 WIB] : `[DOKUMENTASI]` & `[KONSEP/KEPUTUSAN]` Penyusunan Storyboard Video ARAHIN 16 Segmen Bergaya MLAKU dan Penguncian Daftar Anggota Resmi Tim MBOYZ
+- **Perubahan File/Folder:**
+  - `+ Video_Project/STORYBOARD_VIDEO_ARAHIN.md`
+  - `~ docs/MEMORY.md`, `docs/HISTORY.md`
+  - Tercatat berkas masukan baru dari tim: `MBOYZ_Proposal.pdf` dan `Video_Project/Referensi Storyboard video Project MLAKU.pdf`
+- **Ringkasan & Alasan Objektif:**
+  Menyusun storyboard video resmi ARAHIN yang memadukan seluruh 19 rujukan ilmiah, data ekonomi unit, pemodelan ROI klien, dan wireframe low-fidelity dari `MBOYZ_Proposal.pdf` dengan gaya dokumenter investigasi dari referensi storyboard proyek MLAKU serta praktik terbaik video teknologi aksesibilitas. Storyboard mengemas seluruh 16 segmen permintaan tim dalam 290 detik atau 4 menit 50 detik dengan 618 kata naskah bicara terverifikasi agar aman di bawah batas maksimal 5 menit Hackvidia 11.0, menegaskan batas jujur panduan audio bagi teman tunanetra dan *low vision* sebagai pendamping tongkat putih tanpa overclaim, serta menghindari penayangan kode pra-Hacking Day. Mengunci daftar resmi Tim MBOYZ yaitu M. Hikari Reiziq Rakhmadinta sebagai Team Leader and DevOps, Arya Bisma Putra Refman sebagai AI Engineering, Ahmad Syauqi Reza sebagai Website Developer, Aditya Reza Daffansyah sebagai Business Intelligence, dan Dosen Pembimbing Anas Machfudy Al Junaedi, S.T., M.T., M.Sc.
+
+---
+
 ### [2026-12-05 21:25 WIB] : `[FILE/FOLDER]` & `[DOKUMENTASI]` Publikasi Branch Terisolasi `Feat/FloorPlan`, Pembersihan Path Portabel, `.gitignore` Anti-Secret, & Panduan Serah Terima Tim
 - **Perubahan File/Folder:**
   - `+ .gitignore`
