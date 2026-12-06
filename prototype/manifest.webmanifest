@@ -1,0 +1,20 @@
+{
+  "name": "ARAHIN — Navigasi Indoor Inklusif",
+  "short_name": "ARAHIN",
+  "description": "Sistem Navigasi Indoor Berbasis Computer Vision, Voice AI, dan Augmented Reality tanpa instalasi aplikasi.",
+  "lang": "id-ID",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#F4EDE0",
+  "theme_color": "#22468C",
+  "icons": [
+    {
+      "src": "./assets/arahin-app-icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

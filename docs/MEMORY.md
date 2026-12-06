@@ -28,12 +28,19 @@ ARAHIN-Project/
 ├── AGENTS.md                                           # Aturan & konteks otomatis lintas-agent untuk Antigravity
 ├── CLAUDE.md                                           # Entrypoint konteks otomatis khusus pengguna Claude Code
 ├── README.md                                           # Halaman depan proyek ARAHIN beserta 8 desain High-Fidelity
-├── prototype/                                          # Prototipe klik interaktif 8 layar Mobile-First Web khusus demo video
-│   ├── index.html                                      # Kerangka layar 390x844 px plus mode desktop Layar 7 dan dock demo
-│   ├── styles.css                                      # Token warna rata GSM v0.1, font SIL OFL lokal, dan ekstrusi 3D
+├── prototype/                                          # Paket PWA mandiri 8 layar dengan kamera AR live & peta 3D putar 360 derajat
+│   ├── ARCHITECTURE_PLAN.md                            # Spesifikasi arsitektur kamera AR langsung, peta 3D putar, & deploy HTTPS
+│   ├── index.html                                      # Kerangka ganda studio desktop 390x844 px, layar ponsel penuh 100dvh, & peluncur QR
+│   ├── styles.css                                      # Token warna rata GSM v0.1, aturan responsif ponsel nyata, & kontrol sentuh minimal 44 px
 │   ├── icons.js                                        # Lockup logo Tumpuk resmi dan 14 simbol wayfinding pelat miring
-│   ├── app.js                                          # Logika interaktif 8 layar berbasis data simulasi murni tanpa backend
-│   └── server.js                                       # Server statis lokal ringan tanpa dependensi tambahan
+│   ├── spatial-map-3d.js                               # Mesin proyeksi peta lantai 3D putar 360 derajat, kemiringan, zoom, & geser
+│   ├── ar-camera.js                                    # Modul kamera belakang getUserMedia, pita arah lantai 3D, & sensor kemiringan hemat daya
+│   ├── app.js                                          # Logika interaktif 8 layar, generator kode QR standar ISO, & data simulasi tanpa backend
+│   ├── manifest.webmanifest                            # Manifes PWA mandiri untuk pemasangan layar utama ponsel
+│   ├── sw.js                                           # Service Worker penyimpan aset antarmuka luring di peramban
+│   ├── vercel.json                                     # Konfigurasi header statis HTTPS serta izin kamera dan sensor orientasi
+│   ├── server.js                                       # Peladen statis Node mandiri siap dihubungkan ke Cloudflared HTTPS tunnel
+│   └── assets/                                         # Salinan mandiri ikon aplikasi serta enam berkas font berlisensi SIL OFL 1.1
 └── docs/
     ├── Guidebook Hackvidia Arkavidia 11.0.pdf          # Guidebook resmi Hackvidia 11.0 dalam PDF asli
     ├── HACKVIDIA_GUIDEBOOK.md                          # Konversi lengkap 17 halaman Guidebook beserta analisis

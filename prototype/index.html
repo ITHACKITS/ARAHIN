@@ -2,21 +2,29 @@
 <html lang="id">
 <head>
   <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
   <title>ARAHIN — Prototipe Interaktif Navigasi Indoor (Hackvidia 11.0)</title>
   <meta name="description" content="Prototipe interaktif Mobile-First Web / PWA ARAHIN: Sistem Navigasi Indoor Berbasis Computer Vision, Voice AI, dan Augmented Reality." />
-  <link rel="icon" type="image/svg+xml" href="../docs/brand/logo/arahin-app-icon.svg" />
+  <meta name="theme-color" content="#22468C" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <link rel="icon" type="image/svg+xml" href="./assets/arahin-app-icon.svg" />
+  <link rel="apple-touch-icon" href="./assets/arahin-app-icon.svg" />
+  <link rel="manifest" href="./manifest.webmanifest" />
   <link rel="stylesheet" href="./styles.css" />
 </head>
 <body>
   <div id="studioStage" class="studio-stage">
-    <!-- Presenter Studio Bar (Hideable with H key or button for clean video capture) -->
+    <!-- Presenter Studio Bar (Desktop > 500px; Hideable with H key) -->
     <header class="studio-topbar" aria-label="Kontrol Demo Presentasi ARAHIN">
       <div class="studio-brand-meta">
         <span class="studio-tag">PROTOTIPE DEMO · GSM v0.1</span>
-        <span class="studio-title">ARAHIN Mobile-First Web (390×844) · Tombol 1–8 / ← → untuk pindah cepat</span>
+        <span class="studio-title">ARAHIN Web / PWA · Kamera AR Live &amp; Peta 3D 360° (Tombol 1–8 / ← →)</span>
       </div>
       <div class="studio-controls">
+        <button type="button" id="studioPhoneQrBtn" class="studio-chip-btn kunyit-accent" data-action="open-phone-qr">
+          Buka di HP (QR)
+        </button>
         <button type="button" id="studioDesktopBtn" class="studio-chip-btn" data-action="toggle-desktop">
           Layar 7: Uji Tampilan Desktop
         </button>
@@ -26,9 +34,9 @@
       </div>
     </header>
 
-    <!-- Centered 390x844px Mobile Viewport Frame (Expands on Desktop Toggle for Screen 7) -->
+    <!-- Centered 390x844px Mobile Frame on Desktop; Full-Bleed 100dvh on Real Phone -->
     <div id="deviceFrame" class="device-frame" role="application" aria-label="Aplikasi Web Navigasi Indoor ARAHIN">
-      <!-- Simulated Mobile Browser Top Bar (No Install Needed Proof) -->
+      <!-- Simulated Mobile Browser Top Bar (Hidden automatically on real mobile phones <= 500px) -->
       <div class="browser-chrome">
         <div class="status-row" aria-hidden="true">
           <span>09:41 WIB</span>
@@ -67,13 +75,55 @@
       </div>
     </div>
 
+    <!-- Real-Phone Compact Quick Switcher Toggle (Only shown on <= 500px viewports) -->
+    <button type="button" id="mobileDockToggle" class="mobile-dock-fab" data-action="toggle-mobile-dock" aria-label="Buka pemilih layar cepat">
+      Layar 1/8
+    </button>
+
     <!-- Subtle 8-Screen Demo Switcher Dock -->
     <nav id="demoSwitcherDock" class="demo-switcher-dock" aria-label="Pemilih Cepat 8 Layar Demo">
       <!-- Injected by app.js -->
     </nav>
+
+    <!-- Desktop QR Launcher Modal for Instant Real-Phone Demo -->
+    <div id="phoneQrModal" class="qr-modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="qrModalTitle" hidden>
+      <div class="qr-modal-card">
+        <div class="row-between" style="margin-bottom:8px;">
+          <div>
+            <span class="mono-label" style="color:var(--bata-700);">UJI LANGSUNG DI PONSEL · KAMERA AR &amp; 3D</span>
+            <h2 id="qrModalTitle" class="subtitle-gsm" style="color:var(--biru-900);margin-top:2px;">Pindai QR untuk Buka di HP</h2>
+          </div>
+          <button type="button" class="btn-secondary-kertas" style="width:44px;min-height:44px;padding:0;" data-action="close-phone-qr" aria-label="Tutup jendela QR">✕</button>
+        </div>
+        <p class="body-copy" style="font-size:13px;margin-bottom:10px;">
+          Kamera belakang &amp; sensor kompas ponsel mewajibkan tautan <strong>HTTPS</strong>. Masukkan URL <em>Cloudflared Tunnel</em> atau <em>Vercel</em> di bawah untuk memperbarui kode QR secara langsung:
+        </p>
+        <div style="display:flex;gap:8px;margin-bottom:12px;">
+          <input type="url" id="qrCustomUrlInput" class="qr-url-input" placeholder="https://nama-proyek.vercel.app" aria-label="URL HTTPS tujuan kode QR" />
+          <button type="button" class="btn-primary-biru" style="width:auto;min-height:44px;padding:0 14px;font-size:13px;" data-action="copy-qr-url">
+            Salin URL
+          </button>
+        </div>
+        <div class="qr-preview-row">
+          <div id="livePhoneQrBox" class="qr-svg-box" aria-label="Kode QR menuju prototipe ARAHIN"></div>
+          <div style="flex:1;display:flex;flex-direction:column;gap:8px;">
+            <div style="background:var(--kertas);border:1.5px solid var(--biru-900);padding:8px 10px;">
+              <p class="mono-label" style="color:var(--biru-lorong);margin-bottom:3px;">OPSI 1 · TERCEPAT (10 DETIK)</p>
+              <code style="font-family:var(--font-mono);font-size:11px;color:var(--biru-900);display:block;word-break:break-all;">npx cloudflared tunnel --url http://localhost:4173</code>
+            </div>
+            <div style="background:var(--kertas);border:1.5px solid var(--biru-900);padding:8px 10px;">
+              <p class="mono-label" style="color:var(--bata-700);margin-bottom:3px;">OPSI 2 · DEPLOY PERMANEN</p>
+              <code style="font-family:var(--font-mono);font-size:11px;color:var(--biru-900);display:block;word-break:break-all;">npx vercel deploy prototype --prod</code>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
   </div>
 
   <script src="./icons.js"></script>
+  <script src="./spatial-map-3d.js"></script>
+  <script src="./ar-camera.js"></script>
   <script src="./app.js"></script>
 </body>
 </html>

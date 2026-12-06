@@ -5,7 +5,7 @@
 
 @font-face {
   font-family: 'Hubot Sans';
-  src: url('../docs/brand/fonts/HubotSans-Black.otf') format('opentype');
+  src: url('./assets/fonts/HubotSans-Black.otf') format('opentype');
   font-weight: 900;
   font-style: normal;
   font-display: swap;
@@ -13,7 +13,7 @@
 
 @font-face {
   font-family: 'Hubot Sans';
-  src: url('../docs/brand/fonts/HubotSans-Bold.otf') format('opentype');
+  src: url('./assets/fonts/HubotSans-Bold.otf') format('opentype');
   font-weight: 700 800;
   font-style: normal;
   font-display: swap;
@@ -21,7 +21,7 @@
 
 @font-face {
   font-family: 'Hubot Sans Condensed';
-  src: url('../docs/brand/fonts/HubotSansCondensed-Black.otf') format('opentype');
+  src: url('./assets/fonts/HubotSansCondensed-Black.otf') format('opentype');
   font-weight: 900;
   font-style: normal;
   font-display: swap;
@@ -29,7 +29,7 @@
 
 @font-face {
   font-family: 'Hubot Sans Condensed';
-  src: url('../docs/brand/fonts/HubotSansCondensed-ExtraBold.otf') format('opentype');
+  src: url('./assets/fonts/HubotSansCondensed-ExtraBold.otf') format('opentype');
   font-weight: 800;
   font-style: normal;
   font-display: swap;
@@ -37,7 +37,7 @@
 
 @font-face {
   font-family: 'Plus Jakarta Sans';
-  src: url('../docs/brand/fonts/PlusJakartaSans-VF.woff2') format('woff2');
+  src: url('./assets/fonts/PlusJakartaSans-VF.woff2') format('woff2');
   font-weight: 400 800;
   font-style: normal;
   font-display: swap;
@@ -45,7 +45,7 @@
 
 @font-face {
   font-family: 'Atkinson Hyperlegible Mono';
-  src: url('../docs/brand/fonts/AtkinsonHyperlegibleMono-VF.woff2') format('woff2');
+  src: url('./assets/fonts/AtkinsonHyperlegibleMono-VF.woff2') format('woff2');
   font-weight: 400 700;
   font-style: normal;
   font-display: swap;
@@ -191,7 +191,8 @@ input:focus-visible,
 }
 
 .studio-chip-btn {
-  min-height: 36px;
+  min-height: 44px;
+  min-width: 44px;
   padding: 6px 12px;
   font-family: var(--font-mono);
   font-size: 11px;
@@ -202,6 +203,15 @@ input:focus-visible,
   color: var(--biru-900);
   border: 2px solid var(--biru-900);
   transition: background-color 150ms var(--ease-out), color 150ms var(--ease-out);
+}
+
+.studio-chip-btn.kunyit-accent {
+  background-color: var(--kunyit);
+  color: var(--biru-900);
+}
+
+.studio-chip-btn.kunyit-accent:hover {
+  background-color: var(--kunyit-100);
 }
 
 .studio-chip-btn:hover {
@@ -873,31 +883,110 @@ input:focus-visible,
   display: flex;
   align-items: center;
   justify-content: center;
-  perspective: 900px;
 }
 
 .spatial-map-stage.tall {
   height: 345px;
 }
 
-.spatial-svg-wrap {
+.spatial-map-stage.minimap {
+  height: 138px;
+}
+
+.spatial-canvas-root {
+  position: relative;
   width: 100%;
   height: 100%;
-  transition: transform 360ms var(--ease-out);
-  transform-style: preserve-3d;
+  overflow: hidden;
 }
 
-.spatial-svg-wrap.is-3d {
-  transform: perspective(760px) rotateX(48deg) rotateZ(-22deg) scale(0.92) translateY(-8px);
+.spatial-3d-canvas {
+  width: 100%;
+  height: 100%;
+  display: block;
+  touch-action: none;
+  cursor: grab;
 }
 
-.wall-extrusion {
-  opacity: 0;
-  transition: opacity 260ms var(--ease-out);
+.spatial-3d-canvas:active {
+  cursor: grabbing;
 }
 
-.spatial-svg-wrap.is-3d .wall-extrusion {
-  opacity: 1;
+.map3d-hud {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+}
+
+.map3d-telemetry {
+  position: absolute;
+  top: 8px;
+  left: 8px;
+  padding: 3px 8px;
+  background-color: var(--biru-900);
+  color: var(--putih);
+  border: 1.5px solid var(--kertas);
+  font-family: var(--font-mono);
+  font-weight: 700;
+  font-size: 10px;
+  letter-spacing: 0.04em;
+  pointer-events: none;
+}
+
+.map3d-telemetry.compact {
+  top: 6px;
+  left: 6px;
+  padding: 2px 6px;
+  font-size: 9.5px;
+}
+
+.map3d-controls {
+  position: absolute;
+  top: 8px;
+  right: 8px;
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  pointer-events: auto;
+}
+
+.map3d-ctrl-btn {
+  width: 44px;
+  height: 44px;
+  min-width: 44px;
+  min-height: 44px;
+  background-color: var(--putih);
+  color: var(--biru-900);
+  border: 2px solid var(--biru-900);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-family: var(--font-mono);
+  font-weight: 700;
+  font-size: 18px;
+  line-height: 1;
+}
+
+.map3d-ctrl-btn:hover {
+  background-color: var(--kunyit);
+}
+
+.map3d-compass-svg {
+  transition: transform 90ms linear;
+}
+
+.map3d-gesture-hint {
+  position: absolute;
+  bottom: 6px;
+  left: 8px;
+  padding: 2px 7px;
+  background-color: var(--kertas);
+  color: var(--biru-900);
+  border: 1px solid var(--biru-900);
+  font-family: var(--font-body);
+  font-weight: 700;
+  font-size: 10.5px;
+  pointer-events: none;
 }
 
 .route-dash-anim {
@@ -911,7 +1000,7 @@ input:focus-visible,
   }
 }
 
-/* Screen 4 Split-Screen Camera AR */
+/* Screen 4 Split-Screen Live Camera AR */
 .ar-split-container {
   display: flex;
   flex-direction: column;
@@ -920,43 +1009,89 @@ input:focus-visible,
 }
 
 .ar-camera-top {
-  flex: 0 0 55%;
-  min-height: 365px;
+  flex: 0 0 53%;
+  min-height: 350px;
   position: relative;
   background-color: var(--biru-900);
   border-bottom: 3px solid var(--biru-900);
   overflow: hidden;
 }
 
+.ar-live-video {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: none;
+  z-index: 1;
+}
+
 .ar-corridor-svg {
+  position: absolute;
+  inset: 0;
   width: 100%;
   height: 100%;
   display: block;
+  z-index: 1;
+}
+
+.ar-overlay-canvas {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  display: block;
+  pointer-events: none;
+  z-index: 2;
 }
 
 .ar-hud-top {
   position: absolute;
-  top: 10px;
-  left: 10px;
-  right: 10px;
+  top: 8px;
+  left: 8px;
+  right: 8px;
   display: flex;
   align-items: center;
   justify-content: space-between;
   gap: 6px;
+  z-index: 4;
+}
+
+.ar-cam-toggle-btn {
+  min-height: 44px;
+  padding: 4px 10px;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  background-color: var(--biru-900);
+  color: var(--putih);
+  border: 2px solid var(--putih);
+  font-family: var(--font-mono);
+  font-weight: 700;
+  font-size: 10.5px;
+  letter-spacing: 0.04em;
+}
+
+.ar-cam-toggle-btn.live-on {
+  background-color: var(--kunyit);
+  color: var(--biru-900);
+  border-color: var(--biru-900);
 }
 
 .ar-floating-card {
   position: absolute;
   top: 58px;
-  left: 16px;
-  right: 16px;
+  left: 12px;
+  right: 12px;
   background-color: var(--biru-900);
   color: var(--putih);
   border: 2px solid var(--kunyit);
-  padding: 10px 12px;
+  padding: 8px 10px;
   display: flex;
   align-items: center;
   gap: 10px;
+  z-index: 4;
 }
 
 .ar-distance-badge {
@@ -965,19 +1100,20 @@ input:focus-visible,
   font-family: var(--font-mono);
   font-weight: 700;
   font-size: 16px;
-  padding: 6px 10px;
+  padding: 5px 9px;
   flex-shrink: 0;
 }
 
 .ar-hud-bottom {
   position: absolute;
-  bottom: 10px;
-  left: 10px;
-  right: 10px;
+  bottom: 8px;
+  left: 8px;
+  right: 8px;
   display: flex;
   align-items: center;
   justify-content: space-between;
-  gap: 8px;
+  gap: 6px;
+  z-index: 4;
 }
 
 .ar-action-btn {
@@ -1005,16 +1141,47 @@ input:focus-visible,
   border: 2px solid var(--biru-900);
   font-family: var(--font-body);
   font-weight: 700;
-  font-size: 12px;
+  font-size: 11.5px;
 }
 
 .ar-minimap-bottom {
   flex: 1;
   background-color: var(--kertas);
-  padding: 10px 12px;
+  padding: 8px 12px 10px;
   display: flex;
   flex-direction: column;
+  gap: 6px;
+}
+
+.ar-scrubber-bar {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
   gap: 8px;
+  background-color: var(--putih);
+  border: 1.5px solid var(--biru-900);
+  padding: 6px 8px;
+}
+
+.ar-scrubber-item {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.ar-scrubber-item label {
+  font-family: var(--font-mono);
+  font-weight: 700;
+  font-size: 10px;
+  color: var(--biru-900);
+  display: flex;
+  justify-content: space-between;
+}
+
+.ar-range-input {
+  width: 100%;
+  height: 22px;
+  accent-color: var(--bata);
+  cursor: pointer;
 }
 
 /* Screen 6 Arrival & Facilities */
@@ -1165,9 +1332,9 @@ input:focus-visible,
 }
 
 .dock-step-btn {
-  min-height: 38px;
-  min-width: 38px;
-  padding: 4px 9px;
+  min-height: 44px;
+  min-width: 44px;
+  padding: 4px 10px;
   font-family: var(--font-mono);
   font-size: 11.5px;
   font-weight: 700;
@@ -1193,19 +1360,112 @@ input:focus-visible,
   border-color: var(--putih);
 }
 
-/* Responsive fallback on actual small mobile screen */
-@media (max-width: 440px) {
+/* Mobile Quick-Jump FAB (Hidden on Desktop, Shown on Real Phone <= 500px) */
+.mobile-dock-fab {
+  display: none;
+  position: fixed;
+  bottom: 10px;
+  right: 10px;
+  min-height: 44px;
+  min-width: 88px;
+  padding: 6px 12px;
+  background-color: var(--biru-900);
+  color: var(--kunyit);
+  border: 2px solid var(--kunyit);
+  font-family: var(--font-mono);
+  font-weight: 700;
+  font-size: 11px;
+  z-index: 45;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Desktop QR Phone Launcher Modal */
+.qr-modal-backdrop {
+  position: fixed;
+  inset: 0;
+  background-color: rgba(18, 31, 61, 0.82);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 16px;
+  z-index: 90;
+}
+
+.qr-modal-backdrop[hidden] {
+  display: none !important;
+}
+
+.qr-modal-card {
+  width: min(560px, 100%);
+  background-color: var(--putih);
+  border: 3px solid var(--biru-900);
+  box-shadow: 8px 8px 0px var(--biru-900);
+  padding: 16px;
+}
+
+.qr-url-input {
+  flex: 1;
+  min-height: 44px;
+  padding: 8px 10px;
+  background-color: var(--kertas);
+  border: 2px solid var(--biru-900);
+  font-family: var(--font-mono);
+  font-size: 12px;
+  color: var(--biru-900);
+}
+
+.qr-preview-row {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  flex-wrap: wrap;
+}
+
+.qr-svg-box {
+  width: 156px;
+  height: 156px;
+  background-color: var(--putih);
+  border: 2px solid var(--biru-900);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+/* Real Mobile Phone Full-Bleed 100dvh PWA Adaptation (<= 500px) */
+@media (max-width: 500px) {
   .studio-stage {
-    padding: 0 0 58px;
+    padding: 0;
+    gap: 0;
+    background-color: var(--kertas);
   }
-  .studio-topbar {
-    display: none;
+  .studio-topbar,
+  .browser-chrome {
+    display: none !important;
   }
-  .device-frame {
+  .device-frame,
+  .device-frame.desktop-mode {
     width: 100vw;
-    height: calc(100dvh - 58px);
+    height: 100dvh;
     border: none;
     box-shadow: none;
+  }
+  .mobile-dock-fab {
+    display: inline-flex;
+  }
+  .demo-switcher-dock {
+    display: none;
+    bottom: 60px;
+    left: 8px;
+    right: 8px;
+    transform: none;
+    max-width: none;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+  .demo-switcher-dock.mobile-open {
+    display: flex;
   }
 }
 

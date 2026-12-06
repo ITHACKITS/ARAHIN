@@ -16,6 +16,22 @@ Setiap kali ada perubahan file/folder atau keputusan baru, tambahkan entri terba
 
 ## Log Riwayat Kronologis
 
+### [2026-12-06 19:18 WIB] `[FILE/FOLDER]` Implementasi Penuh Peta 3D Interaktif 360 Derajat, Kamera AR Langsung, dan Paket Deploy PWA HTTPS Mandiri
+- **Perubahan File/Folder:**
+  - `+ prototype/spatial-map-3d.js` mesin kanvas proyeksi 3D dengan putaran horizontal 360 derajat, kemiringan 0 hingga 62 derajat, perbesaran cubit dan roda tetikus, dinding ruang berekstrusi dengan celah pintu Kunyit, serta label dan simbol GSM yang selalu tegak
+  - `+ prototype/ar-camera.js` pengelola aliran kamera belakang melalui getUserMedia dengan garis pita arah lantai 3D Bata berbingkai Kertas, panah bergerak Kunyit, rambu belok 3D menuju lift, kompas orientasi peramban, jeda otomatis hemat daya saat ponsel ditundukkan selama 600 milidetik, serta penghentian penuh trek video saat berpindah layar
+  - `+ prototype/assets/` salinan lokal ikon aplikasi dan enam font berlisensi terbuka beserta berkas lisensi SIL OFL 1.1 agar folder prototipe dapat diunggah mandiri tanpa referensi folder induk
+  - `+ prototype/manifest.webmanifest`, `+ prototype/sw.js`, dan `+ prototype/vercel.json` konfigurasi aplikasi web progresif luring dan kebijakan izin kamera serta sensor orientasi untuk hosting statis HTTPS
+  - `~ prototype/index.html`, `~ prototype/styles.css`, `~ prototype/app.js`, dan `~ prototype/server.js` integrasi penuh mesin peta 3D dan kamera AR pada Layar 3 sampai Layar 5, adaptasi layar penuh otomatis pada ponsel nyata, serta jendela kode QR standar ISO untuk membuka demo di ponsel
+  - `~ docs/MEMORY.md` dan `~ docs/HISTORY.md` sinkronisasi struktur berkas prototipe dan catatan kronologis proyek
+- **Ringkasan & Alasan Objektif:** Mewujudkan seluruh lima tahap rencana arsitektur agar prototipe ARAHIN dapat didemonstrasikan secara meyakinkan baik melalui rekaman layar desktop maupun langsung di ponsel nyata lewat koneksi HTTPS menggunakan kamera belakang dan peta lantai 3D interaktif yang tetap patuh pada aturan warna rata GSM v0.1 tanpa gradien.
+
+### [2026-12-06 19:05 WIB] `[DOKUMENTASI]` Penyusunan Dokumen Rencana Arsitektur Kamera AR Langsung, Peta 3D Interaktif, dan Deploy HTTPS
+- **Perubahan File/Folder:**
+  - `+ prototype/ARCHITECTURE_PLAN.md` spesifikasi arsitektur mesin peta 3D putar dan perbesar, kamera belakang peramban dengan garis arah lantai 3D berbasis sensor orientasi, serta paket deploy statis HTTPS mandiri
+  - `~ docs/MEMORY.md` dan `~ docs/HISTORY.md` pencatatan berkas rencana arsitektur baru pada peta direktori dan riwayat proyek
+- **Ringkasan & Alasan Objektif:** Mendokumentasikan rancangan teknis tiga peningkatan utama prototipe agar siap didemonstrasikan langsung pada ponsel nyata melalui koneksi HTTPS tanpa melanggar batasan anti-overclaim maupun aturan kode bersih babak Final Hacking Day.
+
 ### [2026-12-06 14:15 WIB] `[FILE/FOLDER]` Pembuatan Prototipe Interaktif 8 Layar Mobile-First Web untuk Rekaman Video Demo
 - **Perubahan File/Folder:**
   - `+ prototype/index.html` kerangka viewport ponsel 390x844 piksel beserta peralihan tampilan desktop untuk Layar 7 dan bilah pindah layar cepat
