@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ARAHIN — Prototipe Interaktif Navigasi Indoor (Hackvidia 11.0)</title>
+  <meta name="description" content="Prototipe interaktif Mobile-First Web / PWA ARAHIN: Sistem Navigasi Indoor Berbasis Computer Vision, Voice AI, dan Augmented Reality." />
+  <link rel="icon" type="image/svg+xml" href="../docs/brand/logo/arahin-app-icon.svg" />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <div id="studioStage" class="studio-stage">
+    <!-- Presenter Studio Bar (Hideable with H key or button for clean video capture) -->
+    <header class="studio-topbar" aria-label="Kontrol Demo Presentasi ARAHIN">
+      <div class="studio-brand-meta">
+        <span class="studio-tag">PROTOTIPE DEMO · GSM v0.1</span>
+        <span class="studio-title">ARAHIN Mobile-First Web (390×844) · Tombol 1–8 / ← → untuk pindah cepat</span>
+      </div>
+      <div class="studio-controls">
+        <button type="button" id="studioDesktopBtn" class="studio-chip-btn" data-action="toggle-desktop">
+          Layar 7: Uji Tampilan Desktop
+        </button>
+        <button type="button" id="studioCleanBtn" class="studio-chip-btn" data-action="toggle-clean-recording" title="Sembunyikan bar studio saat rekam layar (Tombol H)">
+          Mode Rekam (H)
+        </button>
+      </div>
+    </header>
+
+    <!-- Centered 390x844px Mobile Viewport Frame (Expands on Desktop Toggle for Screen 7) -->
+    <div id="deviceFrame" class="device-frame" role="application" aria-label="Aplikasi Web Navigasi Indoor ARAHIN">
+      <!-- Simulated Mobile Browser Top Bar (No Install Needed Proof) -->
+      <div class="browser-chrome">
+        <div class="status-row" aria-hidden="true">
+          <span>09:41 WIB</span>
+          <span>5G · PWA LURING · 94%</span>
+        </div>
+        <div class="url-bar">
+          <span id="browserUrlText" class="url-text">arahin.app/tower-sains/r-402</span>
+          <span class="pwa-badge">TANPA INSTAL</span>
+        </div>
+      </div>
+
+      <!-- Persistent ARAHIN Header with Tumpuk Lockup, Manager Mode, & ISO 7010 Emergency Button -->
+      <nav class="app-header" aria-label="Navigasi Utama ARAHIN">
+        <button type="button" id="headerBrandSlot" class="brand-home-btn" data-action="home" aria-label="Beranda ARAHIN">
+          <!-- Injected Official Tumpuk Lockup -->
+        </button>
+        <div class="header-actions">
+          <button type="button" id="headerManagerBtn" class="header-mode-btn" data-action="toggle-manager" aria-label="Buka Mode Pengelola">
+            <span>Mode Pengelola</span>
+          </button>
+          <button type="button" id="headerEmergencyBtn" class="header-emergency-btn" data-action="toggle-emergency" aria-label="Aktifkan Mode Jalur Keluar Darurat">
+            <span>Keluar Darurat</span>
+          </button>
+        </div>
+      </nav>
+
+      <!-- Dynamic 8-Screen Content Viewport -->
+      <main id="screenViewport" class="screen-viewport" tabindex="-1">
+        <!-- Rendered by app.js -->
+      </main>
+
+      <!-- Non-blocking Confirmation Toast -->
+      <div id="toastBanner" class="toast-banner" role="status" aria-live="polite">
+        <span style="width:10px;height:10px;background:var(--kunyit);flex-shrink:0;"></span>
+        <span id="toastText">Tautan disalin</span>
+      </div>
+    </div>
+
+    <!-- Subtle 8-Screen Demo Switcher Dock -->
+    <nav id="demoSwitcherDock" class="demo-switcher-dock" aria-label="Pemilih Cepat 8 Layar Demo">
+      <!-- Injected by app.js -->
+    </nav>
+  </div>
+
+  <script src="./icons.js"></script>
+  <script src="./app.js"></script>
+</body>
+</html>

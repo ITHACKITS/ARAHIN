@@ -1,6 +1,6 @@
 # Project Living Memory: ARAHIN untuk Hackvidia Arkavidia 11.0
 
-> **Terakhir Diperbarui:** 2026-12-05 WIB
+> **Terakhir Diperbarui:** 2026-12-06 WIB
 > **Fungsi Dokumen:** Menyimpan status aktif proyek, struktur berkas dan folder, keputusan produk yang sudah terkunci, serta agenda terbuka bagi seluruh anggota tim maupun AI Agent **Google Antigravity** dan **Claude Code**.
 > **Aturan Wajib:** Setiap penambahan, perubahan, pemindahan, atau penghapusan file maupun kesepakatan keputusan baru wajib memperbarui berkas ini sekaligus menambahkan log kronologis pada [HISTORY.md](HISTORY.md).
 
@@ -28,6 +28,12 @@ ARAHIN-Project/
 ├── AGENTS.md                                           # Aturan & konteks otomatis lintas-agent untuk Antigravity
 ├── CLAUDE.md                                           # Entrypoint konteks otomatis khusus pengguna Claude Code
 ├── README.md                                           # Halaman depan proyek ARAHIN beserta 8 desain High-Fidelity
+├── prototype/                                          # Prototipe klik interaktif 8 layar Mobile-First Web khusus demo video
+│   ├── index.html                                      # Kerangka layar 390x844 px plus mode desktop Layar 7 dan dock demo
+│   ├── styles.css                                      # Token warna rata GSM v0.1, font SIL OFL lokal, dan ekstrusi 3D
+│   ├── icons.js                                        # Lockup logo Tumpuk resmi dan 14 simbol wayfinding pelat miring
+│   ├── app.js                                          # Logika interaktif 8 layar berbasis data simulasi murni tanpa backend
+│   └── server.js                                       # Server statis lokal ringan tanpa dependensi tambahan
 └── docs/
     ├── Guidebook Hackvidia Arkavidia 11.0.pdf          # Guidebook resmi Hackvidia 11.0 dalam PDF asli
     ├── HACKVIDIA_GUIDEBOOK.md                          # Konversi lengkap 17 halaman Guidebook beserta analisis
@@ -82,7 +88,7 @@ ARAHIN-Project/
 | 2 | **Proposal Maksimal 10 Halaman Teks PDF** | `docs/deliverables/NamaTim_Proposal.pdf` & `.html` | **Selesai draf final 8 halaman teks plus Sampul & Lampiran Wireframe**; tinggal isi nama tim/anggota |
 | 3 | **Wireframe Low-Fidelity** | `docs/assets/wireframes/` & tersemat di Lampiran Proposal | **Selesai** 2 lembar kerangka hitam-putih mencakup 8 layar |
 | 4 | **8 Desain High-Fidelity Mobile-First Web** | `docs/assets/ui-hifi/` & tersemat di `README.md` + `PROJECT_CONCEPT.md` | **Selesai** 8 layar plus 1 gambar galeri |
-| 5 | **Video Penjelasan YouTube Unlisted Maks. 5 Menit** | Panduan di `docs/deliverables/VIDEO_SCRIPT_AND_CHECKLIST.md` | **Naskah selesai**; menunggu perekaman & unggah YouTube oleh tim |
+| 5 | **Video Penjelasan YouTube Unlisted Maks. 5 Menit** | Panduan di `docs/deliverables/VIDEO_SCRIPT_AND_CHECKLIST.md` & demo interaktif di `prototype/index.html` | **Naskah & prototipe interaktif 8 layar siap rekam**; menunggu perekaman & unggah YouTube oleh tim |
 | 6 | **Surat Pernyataan Orisinalitas Bermaterai** | Template resmi `https://s.hmif.dev/TemplateOrisinalitasHackvidia11.0` | **Menunggu tanda tangan basah Ketua Tim di atas materai** & tanda tangan anggota |
 
 ---

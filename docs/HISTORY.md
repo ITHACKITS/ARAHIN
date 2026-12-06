@@ -16,6 +16,16 @@ Setiap kali ada perubahan file/folder atau keputusan baru, tambahkan entri terba
 
 ## Log Riwayat Kronologis
 
+### [2026-12-06 14:15 WIB] `[FILE/FOLDER]` Pembuatan Prototipe Interaktif 8 Layar Mobile-First Web untuk Rekaman Video Demo
+- **Perubahan File/Folder:**
+  - `+ prototype/index.html` kerangka viewport ponsel 390x844 piksel beserta peralihan tampilan desktop untuk Layar 7 dan bilah pindah layar cepat
+  - `+ prototype/styles.css` sistem desain warna rata GSM v0.1, pemuatan font terbuka lokal, kontras aman WCAG AA, serta perspektif 2D dan 3D
+  - `+ prototype/icons.js` komponen SVG logo Tumpuk dan 14 simbol aset wayfinding berpelat kotak sedikit miring tanpa sudut membulat
+  - `+ prototype/app.js` alur interaktif penuh 8 layar menggunakan data simulasi tanpa backend untuk kebutuhan perekaman video kompetisi 90 detik
+  - `+ prototype/server.js` peladen statis Node lokal untuk menjalankan prototipe langsung di peramban
+  - `~ docs/MEMORY.md` dan `~ docs/HISTORY.md` pembaruan struktur direktori dan riwayat proyek
+- **Ringkasan & Alasan Objektif:** Menyediakan prototipe klik interaktif berbasis data simulasi murni agar tim dapat merekam demonstrasi alur produk secara mulus dari pembukaan tautan ruangan tanpa instalasi, pencarian suara terikat direktori, peta rute A-star 2D hingga 3D sederhana, panduan kamera layar terbelah, perpindahan lantai satu ketukan hemat daya, konfirmasi tiba, portal pengelola dengan analitik agregat anonim patuh UU PDP 2022, hingga mode pendukung jalur keluar darurat sesuai identitas visual GSM v0.1 di Figma.
+
 ### [2026-12-06 03:10 WIB] `[DOKUMEN]` Lean Canvas Final di Figma Frame BMC
 - **Perubahan File/Folder:** Tidak ada file lokal berubah. Desain final ada di Figma ARKAVVV halaman GSM REFERENSI, frame `BMC` node 47:14, memakai layout buatan tim.
 - **Ringkasan & Alasan Objektif:** Isi sembilan blok diambil dari `LEAN_CANVAS.md` lalu ditajamkan. UVP kini menegaskan AI hanya dipakai untuk membaca denah dan suara, sedangkan rute dihitung A-star tanpa AI. Solution menjelaskan posisi awal dari tautan, kompas peramban, dan patokan ruang. Unfair Advantage memakai data lokasi yang terus bertambah karena lebih sulit ditiru. Cost Structure diubah menjadi pemicu biaya yang bisa dipertanggungjawabkan, yaitu API AI sekitar Rp40 ribu per lokasi per bulan untuk 3.000 kueri berdasar harga Gemini 2.5 Flash, hosting mulai dari free tier, serta tim dan akuisisi B2B sebagai biaya terbesar. Margin Revenue dikoreksi menjadi di atas 50 persen untuk semua paket karena klaim 80 hingga 85 persen tidak berlaku untuk Paket Starter, dan selisih harga dengan Mappedin Pro menjadi 40 hingga 80 persen. Teks memakai huruf kalimat tanpa titik koma, tanda kurung, dan titik tengah. Blok diberi nomor urutan pengisian Ash Maurya. `LEAN_CANVAS.md` dan proposal sengaja tidak diubah dan masih memakai angka biaya serta margin lama.
