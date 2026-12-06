@@ -9,7 +9,7 @@ Dokumen ini merangkum alur kerja pengguna dan kerangka *wireframe low-fidelity* 
 1. **Layar 1, Akses Tautan Lokasi:** Pengunjung membuka tautan ruang atau kode QR lobi di peramban ponsel tanpa menginstal aplikasi. Paket peta tersimpan otomatis ke cache luring peramban, lalu pengunjung memilih titik mulai di Pintu Utama Lantai 1 atau mengetuk posisinya di peta.
 2. **Layar 2, Pencarian Tujuan via Voice AI:** Pengunjung mengetik atau mengucapkan kebutuhan ruang maupun fasilitas dalam bahasa Indonesia. *Voice AI* mencocokkan maksud ke daftar ruang terdaftar beserta filter aksesibilitas seperti rute ramah lift tanpa tangga biasa.
 3. **Layar 3, Peta Spasial 2D dan 3D Sederhana:** Menampilkan pratinjau jalur algoritma `A*` di atas peta dengan tombol pengalih `2D` ke dinding dan bukaan pintu `3D` sederhana serta pemilih lantai.
-4. **Layar 4, Panduan Arah Kamera Layar Terbelah:** Saat ponsel diangkat menghadap lorong, paruh atas menampilkan umpan kamera peramban dengan panah arah dan tombol pindai papan ruang untuk pengecekan posisi, sementara paruh bawah menampilkan peta mini sinkron.
+4. **Layar 4, Panduan Arah Kamera Layar Terbelah:** Saat ponsel diangkat menghadap lorong, paruh atas menampilkan umpan kamera peramban dengan panah arah dan tombol pindai papan ruang sebagai opsi pasca-MVP untuk pengecekan posisi, sementara paruh bawah menampilkan peta mini sinkron.
 
 ## 2. Transisi Lantai, Konfirmasi Tiba, Portal Pengelola, dan Mode Jalur Darurat
 
