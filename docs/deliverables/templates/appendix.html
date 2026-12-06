@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8" />
+<title>Lampiran Wireframe Low-Fidelity - ARAHIN</title>
+<style>
+  @font-face {
+    font-family: "Times New Roman";
+    src: local("Times New Roman"), url("file:///C:/Windows/Fonts/times.ttf") format("truetype");
+    font-weight: 400;
+    font-style: normal;
+  }
+  @font-face {
+    font-family: "Times New Roman";
+    src: local("Times New Roman Bold"), url("file:///C:/Windows/Fonts/timesbd.ttf") format("truetype");
+    font-weight: 700;
+    font-style: normal;
+  }
+  @font-face {
+    font-family: "Times New Roman";
+    src: local("Times New Roman Italic"), url("file:///C:/Windows/Fonts/timesi.ttf") format("truetype");
+    font-weight: 400;
+    font-style: italic;
+  }
+  @font-face {
+    font-family: "Times New Roman";
+    src: local("Times New Roman Bold Italic"), url("file:///C:/Windows/Fonts/timesbi.ttf") format("truetype");
+    font-weight: 700;
+    font-style: italic;
+  }
+  @font-face {
+    font-family: "Atkinson Hyperlegible Mono";
+    src: url("../../assets/fonts/atkinson-hyperlegible-mono.woff2") format("woff2");
+    font-weight: 400 700;
+    font-style: normal;
+  }
+
+  @page {
+    size: A4 portrait;
+    margin: 25.4mm;
+  }
+
+  * {
+    box-sizing: border-box;
+  }
+
+  body {
+    font-family: "Times New Roman", serif;
+    font-size: 12pt;
+    line-height: 1.5;
+    color: #000000;
+    margin: 0;
+    padding: 0;
+    text-align: justify;
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+
+  /* Official Flat Tumpuk Watermark 3,8% */
+  .watermark {
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 96mm;
+    height: 96mm;
+    opacity: 0.038;
+    z-index: -1;
+    pointer-events: none;
+  }
+
+  .appendix-sheet {
+    page-break-after: always;
+  }
+
+  .appendix-sheet:last-child {
+    page-break-after: auto;
+  }
+
+  .lamp-kicker {
+    display: inline-block;
+    font-family: "Atkinson Hyperlegible Mono", monospace;
+    font-size: 7.4pt;
+    font-weight: 700;
+    letter-spacing: 0.06em;
+    color: #FFFFFF;
+    background: #0F294A;
+    padding: 1.5pt 6pt;
+    border-radius: 3pt;
+    margin-bottom: 4pt;
+    text-transform: uppercase;
+  }
+
+  h1.lamp-title {
+    font-size: 14pt;
+    font-weight: 700;
+    color: #000000;
+    margin: 0 0 6pt 0;
+    padding-bottom: 2pt;
+    text-align: left;
+    line-height: 1.3;
+  }
+
+  p.lamp-intro {
+    margin: 0 0 7pt 0;
+  }
+
+  /* Clean rounded frame matching Proposal Overseas minimalist style */
+  .wf-frame {
+    border: 0.75pt solid #94A3B8;
+    border-radius: 6pt;
+    background: #FFFFFF;
+    padding: 3mm;
+    margin: 4pt 0 5.5pt 0;
+  }
+
+  .wf-frame img {
+    width: 100%;
+    height: auto;
+    display: block;
+    background: #FFFFFF;
+  }
+
+  .wf-caption {
+    font-size: 10pt;
+    line-height: 1.35;
+    color: #000000;
+    text-align: center;
+    margin: 0 0 7pt 0;
+  }
+
+  table.wf-notes {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 9.8pt;
+    line-height: 1.32;
+    text-align: left;
+    margin-top: 3pt;
+  }
+
+  table.wf-notes th {
+    background: #0F294A;
+    color: #FFFFFF;
+    font-weight: 700;
+    text-align: center;
+    padding: 4.5pt 6pt;
+    border: 0.65pt solid #475569;
+  }
+
+  table.wf-notes td {
+    padding: 4pt 6pt;
+    border: 0.65pt solid #475569;
+    vertical-align: top;
+    background: #FFFFFF;
+    color: #000000;
+  }
+
+  table.wf-notes td:first-child {
+    width: 26%;
+    background: #FFFFFF;
+    font-weight: 700;
+    color: #000000;
+  }
+
+  .scr-code {
+    display: inline;
+    font-family: "Times New Roman", serif;
+    font-size: 9.8pt;
+    font-weight: 700;
+    color: #000000;
+    margin-right: 4pt;
+  }
+</style>
+</head>
+<body>
+
+<div class="watermark" aria-hidden="true">
+  <svg viewBox="0 0 140 140" width="100%" height="100%" fill="none" xmlns="http://www.w3.org/2000/svg">
+    <path d="M74 36 V14 M74 17 L91 21 M79 18 V12 M84 19 V13 M89 20 V15" stroke="#22468C" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"/>
+    <polygon points="15,93 103,91 106,127 12,129" fill="#22468C"/>
+    <polygon points="46,64 128,66 125,97 44,95" fill="#D2532B"/>
+    <polygon points="103,56 116,56 117,67 102,67" fill="#D2532B"/>
+    <polygon points="28,36 85,33 87,66 29,67" fill="#F0B232"/>
+    <path d="M49 67 V53 A9 9 0 0 1 67 53 V67 Z" fill="#F4EDE0"/>
+    <circle cx="27" cy="113" r="4.8" fill="#F4EDE0"/>
+    <path d="M27 113 H86 Q93 113 93 106 V87 Q93 81 86 81 H64 Q58 81 58 75 V63" stroke="#F4EDE0" stroke-width="6.4" stroke-linecap="round" stroke-linejoin="round"/>
+  </svg>
+</div>
+
+<!-- LAMPIRAN 1 (Halaman L-1) -->
+<section class="appendix-sheet">
+  <div class="lamp-kicker">LAMPIRAN L-1 · WIREFRAME LOW-FIDELITY LAYAR 1 HINGGA 4</div>
+  <h1 class="lamp-title">Lampiran 1. Wireframe Low-Fidelity Alur Pengunjung Layar 1 hingga Layar 4</h1>
+  <p class="lamp-intro">Sketsa <em>wireframe low-fidelity</em> berbingkai ponsel bergaya GSM pada lembar ini menampilkan empat tahap perjalanan pengunjung sejak membuka tautan lokasi di peramban tanpa instalasi hingga mengikuti peta spasial dan kamera <em>Augmented Reality</em> layar terbelah. Seluruh elemen memenuhi ukuran sentuh minimal 44 piksel dan kontras tinggi ramah aksesibilitas.</p>
+
+  <div class="wf-frame">
+    <img src="../../assets/wireframes/wireframe-01-alur-pengunjung.png" alt="Wireframe Low-Fidelity Alur Pengunjung Layar 1 hingga 4" />
+  </div>
+  <div class="wf-caption"><strong>Gambar L-1.</strong> Sketsa <em>wireframe low-fidelity</em> Layar 1 hingga Layar 4 untuk alur masuk tautan lokasi, pencarian <em>Voice AI</em> ramah lift, pratinjau peta 2D dan ekstrusi 3D, serta kamera AR layar terbelah.</div>
+
+  <table class="wf-notes">
+    <thead>
+      <tr>
+        <th>Nomor dan Nama Layar</th>
+        <th>Fokus Interaksi <em>Low-Fidelity</em> dan Keterkaitan Fitur</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><span class="scr-code">01</span>Akses Tautan</td>
+        <td>Menampilkan nama gedung, ruang tujuan bawaan tautan WhatsApp atau QR, indikator <em>cache</em> luring <em>IndexedDB</em> aktif, pemilih titik mulai cepat, serta tombol mulai panduan tanpa meminta instalasi maupun akun.</td>
+      </tr>
+      <tr>
+        <td><span class="scr-code">02</span><em>Voice AI</em></td>
+        <td>Menyediakan tombol mikrofon besar untuk perekaman <em>MediaRecorder</em> ke Gemini Audio terikat katalog <em>room_id</em>, sakelar filter rute ramah lift tanpa tangga, serta daftar hasil yang cocok berikut opsi ketik lokal.</td>
+      </tr>
+      <tr>
+        <td><span class="scr-code">03</span>Peta 2D dan 3D</td>
+        <td>Menampilkan pemilih lantai L1 hingga L5, sakelar peta 2D dan ekstrusi dinding pintu 3D <em>MapLibre GL JS</em>, ringkasan jarak serta jumlah belokan rute <em>A*</em> luring, dan akses langsung menuju tombol <em>Buka Kamera AR</em>.</td>
+      </tr>
+      <tr>
+        <td><span class="scr-code">04</span>Kamera AR</td>
+        <td>Menerapkan tata letak layar terbelah dengan panah kamera di paruh atas dan peta mini di paruh bawah, cadangan non-ARCore lintas Android dan iOS, serta penanda pindai papan ruang sebagai opsi pasca-MVP.</td>
+      </tr>
+    </tbody>
+  </table>
+</section>
+
+<!-- LAMPIRAN 2 (Halaman L-2) -->
+<section class="appendix-sheet">
+  <div class="lamp-kicker">LAMPIRAN L-2 · WIREFRAME LOW-FIDELITY LAYAR 5 HINGGA 8</div>
+  <h1 class="lamp-title">Lampiran 2. Wireframe Low-Fidelity Transisi Lantai, Portal Pengelola, dan Darurat</h1>
+  <p class="lamp-intro">Sketsa <em>wireframe low-fidelity</em> pada lembar kedua menyajikan mekanisme jeda kamera otomatis untuk mencegah kelelahan lengan, perpindahan lantai satu ketukan bagi ponsel tanpa barometer, konfirmasi tiba di tujuan, portal digitasi denah <em>Vision AI</em> berbantuan verifikasi admin, serta mode pendukung jalur keluar tangga darurat luring.</p>
+
+  <div class="wf-frame">
+    <img src="../../assets/wireframes/wireframe-02-pengelola-dan-darurat.png" alt="Wireframe Low-Fidelity Transisi Lantai, Portal Pengelola, dan Jalur Darurat Layar 5 hingga 8" />
+  </div>
+  <div class="wf-caption"><strong>Gambar L-2.</strong> Sketsa <em>wireframe low-fidelity</em> Layar 5 hingga Layar 8 mencakup mode peta penuh angkat-tunduk, layar konfirmasi tiba, portal pengelola <em>Vision AI</em> dan analitik anonim UU PDP, serta mode jalur darurat bebas lift.</div>
+
+  <table class="wf-notes">
+    <thead>
+      <tr>
+        <th>Nomor dan Nama Layar</th>
+        <th>Fokus Interaksi <em>Low-Fidelity</em> dan Keterkaitan Fitur</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><span class="scr-code">05</span>Pindah Lantai</td>
+        <td>Saat ponsel ditundukkan, kamera otomatis dijeda demi menghemat daya serta menekan beban lengan, lalu tombol konfirmasi satu ketukan menyambung rute antarlantai secara deterministik tanpa sensor barometer.</td>
+      </tr>
+      <tr>
+        <td><span class="scr-code">06</span>Konfirmasi Tiba</td>
+        <td>Menegaskan posisi pintu ruang tujuan beserta fasilitas terdekat seperti musala, toilet, dan tangga keluar, sekaligus tombol berbagi tautan ruang kembali kepada rekan atau keluarga.</td>
+      </tr>
+      <tr>
+        <td><span class="scr-code">07</span>Portal Pengelola</td>
+        <td>Menyediakan unggah foto denah <em>Vision AI</em> skala 0 hingga 1000 dengan gerbang verifikasi simpul admin, generator tautan ruang serta QR instan, dan ringkasan agregat tujuan paling dicari patuh UU PDP 2022.</td>
+      </tr>
+      <tr>
+        <td><span class="scr-code">08</span>Mode Darurat</td>
+        <td>Tampilan kontras tinggi yang memblokir lift secara otomatis dan menghitung rute <em>A*</em> lokal luring tercepat menuju tangga darurat terdekat, dapat dipicu melalui <em>WebSocket</em> atau <em>Server-Sent Events</em> sesi aktif maupun tombol manual luring.</td>
+      </tr>
+    </tbody>
+  </table>
+</section>
+
+</body>
+</html>

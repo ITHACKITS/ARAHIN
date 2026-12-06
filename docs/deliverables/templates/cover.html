@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8" />
+<title>Sampul Proposal Hackvidia 11.0 - ARAHIN</title>
+<style>
+  @font-face {
+    font-family: "Google Sans";
+    src: url("../../assets/fonts/google-sans-400.woff2") format("woff2");
+    font-weight: 400;
+    font-style: normal;
+  }
+  @font-face {
+    font-family: "Google Sans";
+    src: url("../../assets/fonts/google-sans-500.woff2") format("woff2");
+    font-weight: 500;
+    font-style: normal;
+  }
+  @font-face {
+    font-family: "Google Sans";
+    src: url("../../assets/fonts/google-sans-600.woff2") format("woff2");
+    font-weight: 600;
+    font-style: normal;
+  }
+  @font-face {
+    font-family: "Google Sans";
+    src: url("../../assets/fonts/google-sans-700.woff2") format("woff2");
+    font-weight: 700;
+    font-style: normal;
+  }
+
+  @page {
+    size: A4 portrait;
+    margin: 0;
+  }
+
+  * {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+  }
+
+  html, body {
+    width: 210mm;
+    height: 297mm;
+    overflow: hidden;
+    background: #F4EDE0;
+    color: #121F3D;
+    font-family: "Google Sans", sans-serif;
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+
+  .cover-canvas {
+    position: relative;
+    width: 210mm;
+    height: 297mm;
+    overflow: hidden;
+  }
+
+  .cover-bg {
+    position: absolute;
+    inset: 0;
+    width: 210mm;
+    height: 297mm;
+    display: block;
+    z-index: 0;
+  }
+
+  /* TOP EDITORIAL LOCKUP: Logo Tumpuk (x=16.2..36mm) + 'ARAHIN' RIGHT BESIDE IT */
+  .kicker {
+    position: absolute;
+    left: 16.5mm;
+    top: 13.0mm;
+    font-family: "Google Sans", sans-serif;
+    font-size: 8.2pt;
+    font-weight: 700;
+    letter-spacing: 0.13em;
+    color: #1A3770;
+    text-transform: uppercase;
+    line-height: 1.2;
+    z-index: 2;
+  }
+
+  .brand-wordmark {
+    position: absolute;
+    left: 39.2mm;
+    top: 22.8mm;
+    font-family: "Google Sans", sans-serif;
+    font-weight: 700;
+    font-size: 48pt;
+    line-height: 0.94;
+    letter-spacing: -0.025em;
+    z-index: 2;
+  }
+  .wm-arah { color: #22468C; }
+  .wm-in   { color: #D2532B; }
+
+  .subtitle-zone {
+    position: absolute;
+    left: 16.5mm;
+    top: 44.0mm;
+    width: 158mm;
+    z-index: 2;
+  }
+
+  .subtitle {
+    font-family: "Google Sans", sans-serif;
+    font-size: 10.2pt;
+    font-weight: 500;
+    line-height: 1.40;
+    color: #121F3D;
+  }
+
+  .subtheme {
+    margin-top: 2.2mm;
+    font-family: "Google Sans", sans-serif;
+    font-size: 8.4pt;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: #A63A17;
+  }
+
+  /* GAMBAR 3 BOMBOLAND DOUBLE-DOME V-VALLEY TEAM SECTION */
+  .team-header {
+    position: absolute;
+    left: 16.5mm;
+    top: 192.4mm;
+    width: 177mm;
+    display: flex;
+    align-items: center;
+    gap: 2.5mm;
+    z-index: 2;
+  }
+  .team-its-logo {
+    height: 8.2mm;
+    width: auto;
+    display: block;
+    flex-shrink: 0;
+  }
+  .team-text-lockup {
+    display: flex;
+    align-items: baseline;
+    gap: 2.4mm;
+  }
+  .team-name {
+    font-family: "Google Sans", sans-serif;
+    font-weight: 700;
+    font-size: 12.6pt;
+    line-height: 1.15;
+    color: #121F3D;
+  }
+  .team-univ {
+    font-family: "Google Sans", sans-serif;
+    font-size: 8.6pt;
+    font-weight: 600;
+    line-height: 1.25;
+    color: #54401E;
+  }
+
+  .members-row {
+    position: absolute;
+    left: 16.5mm;
+    top: 238.5mm;
+    width: 177mm;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    align-items: start;
+    z-index: 2;
+  }
+  .member-col {
+    height: 9.6mm;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 0 4.5mm;
+  }
+  .member-col.pos-01 { margin-top: 0.0mm; }
+  .member-col.pos-02 { margin-top: 4.4mm; }
+  .member-col.pos-03 { margin-top: 0.4mm; }
+  .member-col.pos-04 { margin-top: 4.0mm; }
+  .m-name {
+    font-family: "Google Sans", sans-serif;
+    font-size: 6.90pt;
+    font-weight: 700;
+    line-height: 1.18;
+    color: #121F3D;
+    white-space: nowrap;
+  }
+  .m-role {
+    margin-top: 0.60mm;
+    font-family: "Google Sans", sans-serif;
+    font-size: 6.45pt;
+    font-weight: 600;
+    line-height: 1.15;
+    color: #22468C;
+  }
+  .m-role.bata {
+    color: #B03A16;
+  }
+  .m-role.kunyit {
+    color: #9E6E0B;
+  }
+  .m-role.daun {
+    color: #1F5B31;
+  }
+
+  .bottom-meta {
+    position: absolute;
+    left: 16.5mm;
+    top: 280.6mm;
+    width: 96mm;
+    z-index: 2;
+  }
+  .bm-top {
+    font-family: "Google Sans", sans-serif;
+    font-size: 8.4pt;
+    font-weight: 700;
+    letter-spacing: 0.10em;
+    color: #F4EDE0;
+    line-height: 1.3;
+  }
+  .bm-sub {
+    margin-top: 0.8mm;
+    font-family: "Google Sans", sans-serif;
+    font-size: 7.5pt;
+    font-weight: 500;
+    color: #A9C9E8;
+    line-height: 1.3;
+  }
+</style>
+</head>
+<body>
+<div class="cover-canvas">
+  <img class="cover-bg" src="../../assets/gsm/bands/cover-bg.png" alt="Sampul Proposal ARAHIN Hackvidia Arkavidia 11.0" />
+
+  <div class="kicker">HACKVIDIA ARKAVIDIA 11.0 · PRELIMINARY PROPOSAL</div>
+  <h1 class="brand-wordmark"><span class="wm-arah">ARAH</span><span class="wm-in">IN</span></h1>
+
+  <section class="subtitle-zone">
+    <p class="subtitle">
+      Sistem Navigasi Indoor Berbasis Computer Vision, Voice AI, dan Augmented Reality<br />
+      Guna Memudahkan Pengunjung Menemukan Lokasi Tujuan
+    </p>
+    <div class="subtheme">Subtema: AI for Inclusive Access</div>
+  </section>
+
+  <section class="team-header">
+    <img class="team-its-logo" src="../../assets/logos/logo-its.png" alt="Logo ITS" />
+    <div class="team-text-lockup">
+      <div class="team-name">Tim MBOYZ</div>
+      <div class="team-univ">· Institut Teknologi Sepuluh Nopember</div>
+    </div>
+  </section>
+
+  <section class="members-row">
+    <div class="member-col pos-01">
+      <div class="m-name">M. Hikari Reiziq R</div>
+      <div class="m-role">Ketua Tim</div>
+    </div>
+    <div class="member-col pos-02">
+      <div class="m-name">Ahmad Syauqi Reza</div>
+      <div class="m-role bata">Anggota Tim</div>
+    </div>
+    <div class="member-col pos-03">
+      <div class="m-name">Arya Bisma Putra Refman</div>
+      <div class="m-role kunyit">Anggota Tim</div>
+    </div>
+    <div class="member-col pos-04">
+      <div class="m-name">Aditya Reza Daffansyah</div>
+      <div class="m-role daun">Anggota Tim</div>
+    </div>
+  </section>
+
+  <footer class="bottom-meta">
+    <div class="bm-top">ARAHIN · HACKVIDIA 11.0</div>
+    <div class="bm-sub">Subtema: AI for Inclusive Access · HMIF ITB 2026</div>
+  </footer>
+</div>
+</body>
+</html>
