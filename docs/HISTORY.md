@@ -16,6 +16,42 @@ Setiap kali ada perubahan file/folder atau keputusan baru, tambahkan entri terba
 
 ## Log Riwayat Kronologis
 
+### [2026-12-06 21:09 WIB] : `[DOKUMENTASI]` Penghapusan Klaim Pengujian Aplikasi pada Segmen 12 Penjelasan Penelitian Storyboard ARAHIN
+- **Perubahan File/Folder:**
+  - `~ Video_Project/STORYBOARD_VIDEO_ARAHIN.md`
+  - `~ docs/MEMORY.md`, `docs/HISTORY.md`
+- **Ringkasan & Alasan Objektif:**
+  Menghapus penyebutan pengujian 20 denah dan 100 perintah suara pada Segmen 12 serta tabel data agar jujur terhadap status Preliminary Stage bahwa aplikasi belum dibangun, lalu memfokuskan Segmen 12 murni pada 19 riset terverifikasi di Indonesia sebagai landasan perancangan.
+
+---
+
+### [2026-12-06 21:07 WIB] : `[DOKUMENTASI]` Penyesuaian Segmen 11d Mode Darurat agar Berdiri Mandiri Tanpa Rujukan Hook Awal
+- **Perubahan File/Folder:**
+  - `~ Video_Project/STORYBOARD_VIDEO_ARAHIN.md`
+  - `~ docs/MEMORY.md`, `docs/HISTORY.md`
+- **Ringkasan & Alasan Objektif:**
+  Menghapus rujukan kilas balik hook kebakaran awal pada Segmen 11d karena intro paling awal akan diganti tim, lalu memperjelas cara kerja mode darurat secara mandiri dan akurat yaitu *Keempat, tanda tiba muncul tanpa menyimpan data pribadi. Jika terjadi kebakaran, mode darurat otomatis mengalihkan rute dari lift menuju tangga keluar terdekat*.
+
+---
+
+### [2026-12-06 21:05 WIB] : `[DOKUMENTASI]` Penyelarasan Kalimat Segmen 11c ke Tampilan Kamera Plus Peta Bawah dan Pilih Lantai
+- **Perubahan File/Folder:**
+  - `~ Video_Project/STORYBOARD_VIDEO_ARAHIN.md`
+  - `~ docs/MEMORY.md`, `docs/HISTORY.md`
+- **Ringkasan & Alasan Objektif:**
+  Mengganti kalimat Segmen 11c dengan Opsi 1 pilihan tim yaitu *Ketiga, kamera penunjuk arah. Arahkan kamera HP ke lorong untuk melihat panah tujuan bersama peta di bawahnya, dan pilih lantai sekali tekan*, menghapus frasa kaku terkait gestur menurunkan ponsel, dan menjaga total tepat 441 kata atau 3 menit 52 detik hingga 3 menit 59 detik.
+
+---
+
+### [2026-12-06 21:02 WIB] : `[DOKUMENTASI]` Penyempurnaan Kalimat Kamera Arah dan Pilih Lantai pada Segmen 11c Storyboard ARAHIN
+- **Perubahan File/Folder:**
+  - `~ Video_Project/STORYBOARD_VIDEO_ARAHIN.md`
+  - `~ docs/MEMORY.md`, `docs/HISTORY.md`
+- **Ringkasan & Alasan Objektif:**
+  Mengganti frasa kaku pada Segmen 11c menjadi *Ketiga, kamera penunjuk arah. Angkat HP untuk melihat panah tujuan langsung, turunkan untuk kembali ke peta penuh, serta pilih lantai cukup sekali tekan*, agar mekanisme perubahan tampilan ke peta penuh dan pilihan lantai langsung dipahami penonton, dengan total 442 kata atau 3 menit 52 detik hingga 3 menit 59 detik.
+
+---
+
 ### [2026-12-06 20:33 WIB] : `[FILE/FOLDER]` Koreksi Topologi Denah Spasial 3D dengan Lorong Kiri Dekat Pintu Masuk dan Perempatan Lorong
 - **Perubahan File/Folder:**
   - `~ Video penunjuk ke suatu ruangan - Animasi ARAHIN.mp4`
