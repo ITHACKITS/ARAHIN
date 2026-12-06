@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 140 140" fill="none">
+  <!-- Antena kampung kota di atap blok Kunyit -->
+  <path d="M74 36 V14 M74 17 L91 21 M79 18 V12 M84 19 V13 M89 20 V15" stroke="#F4EDE0" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Blok Bawah: Biru Lorong (geser kiri) -->
+  <polygon points="15,93 103,91 106,127 12,129" fill="#22468C"/>
+  <!-- Blok Tengah: Bata (geser kanan) + tonjolan cerobong kanan atas -->
+  <polygon points="46,64 128,66 125,97 44,95" fill="#D2532B"/>
+  <polygon points="103,56 116,56 117,67 102,67" fill="#D2532B"/>
+  <!-- Blok Atas: Kunyit (geser kiri atas) -->
+  <polygon points="28,36 85,33 87,66 29,67" fill="#F0B232"/>
+  <!-- Pintu lengkung di tengah blok Kunyit -->
+  <path d="M49 67 V53 A9 9 0 0 1 67 53 V67 Z" fill="#F4EDE0"/>
+  <!-- Garis rute menerus Kertas dari titik lantai dasar naik 2 lantai masuk ke pintu -->
+  <circle cx="27" cy="113" r="4.8" fill="#F4EDE0"/>
+  <path d="M27 113 H86 Q93 113 93 106 V87 Q93 81 86 81 H64 Q58 81 58 75 V63" stroke="#F4EDE0" stroke-width="6.4" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
