@@ -4,439 +4,1306 @@
 <meta charset="utf-8" />
 <title>Proposal Hackvidia 11.0 - ARAHIN</title>
 <style>
+  /* Kunci font asli Times New Roman dari Windows Fonts (nol fallback LiberationSerif) */
+  @font-face {
+    font-family: "Times New Roman";
+    src: local("Times New Roman"), url("file:///C:/Windows/Fonts/times.ttf") format("truetype");
+    font-weight: 400;
+    font-style: normal;
+  }
+  @font-face {
+    font-family: "Times New Roman";
+    src: local("Times New Roman Bold"), url("file:///C:/Windows/Fonts/timesbd.ttf") format("truetype");
+    font-weight: 700;
+    font-style: normal;
+  }
+  @font-face {
+    font-family: "Times New Roman";
+    src: local("Times New Roman Italic"), url("file:///C:/Windows/Fonts/timesi.ttf") format("truetype");
+    font-weight: 400;
+    font-style: italic;
+  }
+  @font-face {
+    font-family: "Times New Roman";
+    src: local("Times New Roman Bold Italic"), url("file:///C:/Windows/Fonts/timesbi.ttf") format("truetype");
+    font-weight: 700;
+    font-style: italic;
+  }
+  /* Font lokal SIL OFL 1.1 GSM khusus label diagram SVG */
+  @font-face {
+    font-family: "Plus Jakarta Sans";
+    src: url("../assets/fonts/plus-jakarta-sans.woff2") format("woff2");
+    font-weight: 400 800;
+    font-style: normal;
+  }
+  @font-face {
+    font-family: "Atkinson Hyperlegible Mono";
+    src: url("../assets/fonts/atkinson-hyperlegible-mono.woff2") format("woff2");
+    font-weight: 400 700;
+    font-style: normal;
+  }
+
   @page {
     size: A4 portrait;
-    margin: 1in;
+    margin: 25.4mm;
   }
-  * { box-sizing: border-box; }
+
+  * {
+    box-sizing: border-box;
+  }
+
   body {
-    font-family: "Times New Roman", "Liberation Serif", "Nimbus Roman", serif;
+    font-family: "Times New Roman", serif;
     font-size: 12pt;
     line-height: 1.5;
     color: #000000;
     margin: 0;
     padding: 0;
     text-align: justify;
-  }
-  .cover {
-    page-break-after: always;
-    height: 245mm;
-    display: flex;
-    flex-direction: column;
-    justify-content: space-between;
-    text-align: center;
-    padding: 12mm 6mm;
-    border: 1.5pt solid #0F172A;
-  }
-  .cover-top {
-    font-size: 13pt;
-    font-weight: bold;
-    letter-spacing: 0.04em;
-    text-transform: uppercase;
-  }
-  .cover-subtheme {
-    display: inline-block;
-    margin-top: 6mm;
-    padding: 2mm 6mm;
-    border: 1pt solid #0369A1;
-    color: #0369A1;
-    font-size: 11.5pt;
-    font-weight: bold;
-  }
-  .cover-mid h1 {
-    font-size: 22pt;
-    margin: 0 0 6mm 0;
-    color: #0369A1;
-    letter-spacing: 0.03em;
-  }
-  .cover-mid h2 {
-    font-size: 14.5pt;
-    font-weight: bold;
-    line-height: 1.45;
-    margin: 0 auto;
-    max-width: 145mm;
-    color: #000000;
-  }
-  .cover-meta {
-    margin: 12mm auto 0;
-    width: 125mm;
-    text-align: left;
-    border-collapse: collapse;
-    font-size: 12pt;
-  }
-  .cover-meta td {
-    padding: 2mm 3mm;
-    vertical-align: top;
-    border-bottom: 0.5pt solid #CBD5E1;
-  }
-  .cover-foot {
-    font-size: 12pt;
-    font-weight: bold;
-    line-height: 1.5;
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
   }
 
+  /* Official Flat Tumpuk Center Watermark 3,8% (NOL gradien, NOL bayangan) */
+  .watermark {
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 96mm;
+    height: 96mm;
+    opacity: 0.038;
+    z-index: -1;
+    pointer-events: none;
+  }
+
+  /* Kotak Identitas Tim dan Peta Bab (Halaman 1 — flat GSM, sudut tajam) */
+  .id-box {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 0 0 7.5pt 0;
+    font-family: "Times New Roman", serif;
+    font-size: 9pt;
+    line-height: 1.24;
+    text-align: left;
+    border-top: 2.2pt solid #D2532B;
+  }
+  .id-box th {
+    background: #22468C;
+    color: #FFFFFF;
+    font-weight: 700;
+    padding: 3.4pt 5.5pt;
+    border: 0.5pt solid #22468C;
+  }
+  .id-box td {
+    padding: 3.3pt 5.5pt;
+    border: 0.5pt solid #E8DECB;
+    vertical-align: top;
+    background: #F4EDE0;
+    color: #000000;
+  }
+  .id-box td:last-child {
+    background: #FFFFFF;
+  }
+
+  /* Judul Bab H1 (Induk 14pt) & Subbab H2 (Anak 13pt) Hitam Murni #000000 */
   h1.bab {
-    font-size: 13.5pt;
-    font-weight: bold;
-    margin-top: 14pt;
-    margin-bottom: 6pt;
+    font-size: 14pt;
+    font-weight: 700;
+    color: #000000;
+    margin: 4.2pt 0 1.8pt 0;
     text-align: left;
-    border-bottom: 1pt solid #0F172A;
-    padding-bottom: 2pt;
+    line-height: 1.22;
+    break-after: avoid;
     page-break-after: avoid;
   }
-  h1.bab.first { margin-top: 0; }
+  h1.bab.first {
+    margin-top: 0pt;
+  }
+
   h2.subbab {
-    font-size: 12pt;
-    font-weight: bold;
-    margin-top: 10pt;
-    margin-bottom: 4pt;
+    font-size: 13pt;
+    font-weight: 700;
+    color: #000000;
+    margin: 2.8pt 0 1pt 0;
     text-align: left;
+    line-height: 1.24;
+    break-after: avoid;
     page-break-after: avoid;
   }
+
+  /* Prosa Wajib 12pt Spasi 1.5 */
   p {
-    margin: 0 0 7pt 0;
+    font-size: 12pt;
+    line-height: 1.5;
+    margin: 0 0 1.4pt 0;
   }
-  ol, ul {
-    margin: 0 0 7pt 0;
-    padding-left: 18pt;
+
+  ol.prose-list {
+    font-size: 12pt;
+    line-height: 1.5;
+    margin: 0 0 1.4pt 0;
+    padding-left: 16pt;
   }
-  li {
-    margin-bottom: 3.5pt;
+  ol.prose-list li {
+    margin-bottom: 0.8pt;
   }
+
+  /* Tabel Bersih Gaya Akademik Overseas: Header Navy Solid, Grid Tipis, Sel Putih Bersih */
+  .tbl-cap {
+    font-size: 9.2pt;
+    line-height: 1.18;
+    color: #000000;
+    font-weight: 400;
+    margin: 2.2pt 0 1.2pt 0;
+    text-align: center;
+    break-after: avoid;
+    page-break-after: avoid;
+  }
+
   table.data {
     width: 100%;
     border-collapse: collapse;
-    margin: 8pt 0 10pt 0;
-    font-size: 10.5pt;
-    line-height: 1.35;
+    margin: 0 0 2.2pt 0;
+    font-family: "Times New Roman", serif;
+    font-size: 9pt;
+    line-height: 1.11;
     text-align: left;
-    page-break-inside: avoid;
+    border: 0.65pt solid #475569;
   }
-  table.data th, table.data td {
-    border: 0.75pt solid #334155;
-    padding: 4.5pt 6pt;
-    vertical-align: top;
+  table.data thead {
+    display: table-header-group;
+  }
+  table.data tr {
+    break-inside: avoid;
+    page-break-inside: avoid;
   }
   table.data th {
-    background: #F1F5F9;
-    font-weight: bold;
+    background: #0F294A;
+    color: #FFFFFF;
+    font-weight: 700;
+    text-align: center;
+    padding: 1.4pt 4pt;
+    border: 0.65pt solid #475569;
+    vertical-align: middle;
   }
-  .arch-box {
-    border: 0.8pt solid #334155;
-    padding: 8pt;
-    margin: 8pt 0 10pt 0;
-    background: #FAFAFA;
+  table.data td {
+    padding: 1.05pt 4pt;
+    border: 0.65pt solid #475569;
+    vertical-align: top;
+    color: #000000;
+    background: #FFFFFF;
+  }
+  table.data tbody tr:nth-child(even) td {
+    background: #FFFFFF;
+  }
+  table.data tbody td:first-child {
+    background: #FFFFFF;
+    font-weight: 600;
+    color: #000000;
+  }
+  table.data td.center,
+  table.data th.center {
+    text-align: center;
+  }
+
+  /* Label Status Sederhana Gaya Overseas (teks bersih tanpa kotak warna mencolok) */
+  .pill {
+    display: inline;
+    padding: 0;
+    border: none;
+    background: transparent;
+    font-size: 8.4pt;
+    font-weight: 700;
+    line-height: 1.2;
+    color: #000000;
+  }
+  .pill-biru, .pill-kunyit, .pill-bata, .pill-daun, .pill-beton {
+    background: transparent;
+    border: none;
+    color: #000000;
+  }
+
+  /* Wadah Diagram Vektor SVG Minimalis Gaya Overseas (tanpa bingkai luar) */
+  .fig-box {
+    width: 100%;
+    margin: 1.2pt 0 2.2pt 0;
+    break-inside: avoid;
     page-break-inside: avoid;
   }
-  .arch-cap {
-    font-size: 10.5pt;
-    text-align: center;
-    font-style: italic;
-    margin-top: 4pt;
+  .fig-box svg {
+    width: 65%;
+    margin: 0 auto;
+    height: auto;
+    display: block;
+    background: transparent;
+    border: none;
   }
-  .ref-list {
-    font-size: 9.8pt;
-    line-height: 1.28;
+  .fig-cap {
+    font-size: 9pt;
+    line-height: 1.18;
+    color: #000000;
+    margin-top: 1pt;
+    text-align: center;
+  }
+
+  sup.cite-sup {
+    line-height: 0;
+    font-size: 7.4pt;
+    vertical-align: super;
+  }
+  a.cite {
+    color: #1D4ED8;
+    text-decoration: underline;
+    white-space: nowrap;
+  }
+  table.data sup.cite-sup {
+    font-size: 6.6pt;
+  }
+  a.ref-link {
+    color: #1D4ED8;
+    text-decoration: underline;
+    overflow-wrap: anywhere;
+    white-space: normal;
+  }
+
+  /* Daftar Pustaka IEEE WAJIB Times New Roman 12pt Spasi 1.5 ASLI! */
+  ul.ref-list {
+    font-family: "Times New Roman", serif;
+    font-size: 12pt;
+    line-height: 1.5;
+    color: #000000;
+    margin: 2pt 0 0 0;
+    padding: 0;
+    list-style: none;
     text-align: left;
   }
-  .ref-list li {
-    margin-bottom: 1.5pt;
+  ul.ref-list li {
+    position: relative;
+    padding-left: 26pt;
+    margin-bottom: 0pt;
   }
-  .appendix {
-    page-break-before: always;
+  .ref-num {
+    position: absolute;
+    left: 0;
+    top: 0;
+    font-weight: 400;
   }
-  .wf-img {
-    width: 100%;
-    border: 0.75pt solid #475569;
-    margin: 6pt 0 4pt 0;
-    display: block;
-  }
-  .wf-caption {
-    font-size: 10.5pt;
-    text-align: center;
-    margin-bottom: 12pt;
-    font-style: italic;
+  .ref-body {
+    flex: 1;
   }
 </style>
 </head>
 <body>
 
-<!-- HALAMAN SAMPUL (DI LUAR KUOTA 10 HALAMAN TEKS) -->
-<section class="cover">
-  <div>
-    <div class="cover-top">Proposal Karya Kompetisi Hackvidia · Arkavidia 11.0</div>
-    <div style="font-size:11.5pt;margin-top:2mm;">Himpunan Mahasiswa Informatika Institut Teknologi Bandung</div>
-    <div class="cover-subtheme">Subtema: AI for Inclusive Access</div>
-  </div>
-
-  <div class="cover-mid">
-    <h1>ARAHIN</h1>
-    <h2>Sistem Navigasi Indoor Berbasis Computer Vision, Voice AI, dan Augmented Reality Guna Memudahkan Pengunjung Menemukan Lokasi Tujuan</h2>
-    <table class="cover-meta">
-      <tr><td style="width:42mm;"><strong>Nama Tim</strong></td><td>[Nama Tim]</td></tr>
-      <tr><td><strong>Ketua Tim</strong></td><td>[Nama Ketua Tim · NIM]</td></tr>
-      <tr><td><strong>Anggota Tim</strong></td><td>[Anggota 2 · NIM]<br>[Anggota 3 · NIM]</td></tr>
-      <tr><td><strong>Institusi</strong></td><td>[Nama Perguruan Tinggi]</td></tr>
-    </table>
-  </div>
-
-  <div class="cover-foot">
-    <div>Tema: Human-Centered Engineering in the AI Era</div>
-    <div>Desember 2026</div>
-  </div>
-</section>
-
-<!-- BAB 1 -->
-<h1 class="bab first">1. Ringkasan Eksekutif</h1>
-<p>Layanan peta digital luar ruangan berhenti bekerja andal begitu pengunjung memasuki bangunan bertingkat karena sinyal satelit GPS mengalami pelemahan hingga 61 dB pada struktur beton serta tidak menyediakan informasi ketinggian lantai [Kim dkk. 2022]. Di Indonesia, layanan peta dalam ruangan global belum menjangkau bangunan lokal secara luas dan mayoritas perangkat masyarakat berada pada segmen Android terjangkau hingga menengah [StatCounter 2026].</p>
-<p><strong>ARAHIN</strong> adalah sistem navigasi indoor berbasis <strong>Mobile-First Website</strong> yang dapat dibuka langsung melalui satu tautan peramban ponsel tanpa menginstal aplikasi dan tanpa memasang perangkat keras tambahan seperti beacon Bluetooth di lorong. Pengelola lokasi cukup mengunggah gambar denah lantai agar modul <strong>Computer Vision</strong> mengekstrak draf poligon ruang, dinding, bukaan pintu, lift, tangga, dan koridor menjadi peta spasial 2D dan ekstrusi 3D sederhana yang diverifikasi cepat oleh pengelola. Pengunjung selanjutnya membuka tautan lokasi di ponsel, mencari ruangan atau layanan melalui <strong>Voice AI</strong> berbahasa Indonesia yang terikat pada direktori ruang terdaftar, lalu mengikuti panduan peta spasial serta kamera <strong>Augmented Reality</strong> layar terbelah hingga tiba di pintu tujuan.</p>
-<p>ARAHIN menerapkan arsitektur hibrida yang memisahkan tugas AI dan algoritma deterministik secara proporsional. AI menangani tugas pemrosesan data tak terstruktur berupa ekstraksi draf gambar denah dan pemahaman maksud pencarian suara, sedangkan perhitungan jalur koridor antarlantai serta fitur pendukung jalur keluar darurat dijalankan oleh algoritma graf A* secara lokal luring di perangkat pengguna. Layanan pengunjung bersifat gratis sepenuhnya, sedangkan keberlanjutan bisnis bertumpu pada langganan B2B SaaS pengelola fasilitas yang 50 hingga 80 persen lebih hemat dibandingkan solusi global serta selaras dengan standar wayfinding rumah sakit Kemenkes RI 2026 dan UU PDP Nomor 27 Tahun 2022.</p>
-
-<!-- BAB 2 -->
-<h1 class="bab">2. Latar Belakang dan Analisis Masalah</h1>
-<h2 class="subbab">2.1 Celah Navigasi Ruang Dalam di Indonesia</h2>
-<p>Transisi dari jalan raya ke dalam bangunan bertingkat merupakan celah layanan digital yang belum teratasi di Indonesia. Pelemahan sinyal GPS hingga 61 dB pada struktur beton menyebabkan kesalahan posisi 10 hingga 30 meter sehingga gagal membedakan koridor selebar 2 hingga 3 meter maupun posisi lantai [Kim dkk. 2022]. Padahal, data pasar dan lembaga pemerintah mencatat lebih dari 400 pusat perbelanjaan, sekitar 3.300 rumah sakit aktif, serta 3.841 perguruan tinggi bertingkat di Indonesia, sementara Google Indoor Live View belum tersedia di Indonesia, portal unggah mandiri Google Indoor Maps telah ditutup, dan Apple Maps Indoor mencatat nol bandara di Indonesia.</p>
-
-<h2 class="subbab">2.2 Bukti Lapangan Dampak Masalah di Indonesia</h2>
-<ol>
-  <li><strong>Pemborosan waktu pencarian pengunjung baru:</strong> Riset di Manado Town Square mencatat pengunjung pertama kali membutuhkan waktu rata-rata 8 hingga 12 menit lebih lama dibandingkan pengunjung tetap untuk menemukan tujuan [Sampul dkk. 2025]. Temuan serupa tercatat di Uptown Mall Semarang, mal Jakarta dan Surabaya, PENS Surabaya, Politeknik Negeri Malang, serta FMIPA Universitas Syiah Kuala akibat persimpangan lorong dan rambu statis yang kurang terbaca [Putri dan Sardjono 2025; Suryawati dkk. 2023; Khairy dkk. 2023].</li>
-  <li><strong>Hambatan aksesibilitas dan stres ruang kelompok rentan:</strong> Survei terhadap 49 warga Indonesia penyandang disabilitas non-kasat mata mencatat 61,1 persen menunjuk ketiadaan penunjuk arah sebagai pemicu utama stres ruang dan 58,3 persen mengalami kecemasan situasional [Harahap dkk. 2026]. Kondisi ini mendorong diterbitkannya Keputusan Dirjen Kesehatan Lanjutan Kemenkes RI Nomor HK.02.02/D/476/2026 mengenai standar signage dan wayfinding rumah sakit.</li>
-  <li><strong>Ketimpangan daya temu kios dan ruangan tersembunyi:</strong> Pengukuran terhadap 153 toko ritel dan 150 unit ritel permanen di Jakarta membuktikan perbedaan visibilitas antarposisi menjelaskan sekitar 38,4 persen variasi harga sewa ruang [Gamal dan Romadhon 2023; Khairunnisa dan Gamal 2023], sementara daya tahan penyewa trade center dipengaruhi mutu fasilitas informasi lokasi [Adi dan Njo 2025].</li>
-  <li><strong>Kebutuhan pengenalan jalur keluar saat situasi darurat:</strong> Simulasi evakuasi pada 70 peserta di pusat perbelanjaan Bandung membuktikan pengunjung asing yang tidak mengenal struktur koridor berisiko salah memilih pintu keluar saat panik [Syarlianti dkk. 2023], sejalan dengan riset kesiapsiagaan bencana bangunan bertingkat di Depok [Dwijaksara dkk. 2025].</li>
-</ol>
-
-<h2 class="subbab">2.3 Batasan Lapangan dan Perangkat di Indonesia</h2>
-<p>Solusi navigasi indoor di Indonesia wajib mempertimbangkan tiga fakta lapangan. Pertama, 90,8 persen pengguna internet Indonesia aktif memakai WhatsApp sehingga masyarakat enggan mengunduh aplikasi baru berukuran besar hanya untuk satu kunjungan [DataReportal 2026]. Kedua, pangsa sistem operasi seluler Indonesia terdiri atas 78,68 persen Android dan 21,28 persen iOS [StatCounter 2026]; audit perangkat menunjukkan 0 dari 13 seri Android terlaris di Indonesia memiliki chip barometer fisik dan banyak seri terjangkau tidak bersertifikasi ARCore. Ketiga, studi ergonomi pada 32 responden di BINUS Jakarta menemukan keharusan mengangkat ponsel kamera AR terus-menerus memicu kelelahan lengan dengan beban kerja NASA-TLX sebesar 51,48 [Hidayati dkk. 2026].</p>
-
-<!-- BAB 3 -->
-<h1 class="bab">3. Deskripsi Solusi</h1>
-<h2 class="subbab">3.1 Fitur Utama Berpusat pada Kemudahan Manusia</h2>
-<p>ARAHIN menjawab seluruh hambatan di atas melalui ekosistem <strong>Mobile-First Website</strong> yang berfokus pada misi utama yaitu memudahkan pengunjung menemukan lokasi tujuan di dalam ruangan:</p>
-<ol>
-  <li><strong>Akses Instan Lewat Tautan Tanpa Instalasi:</strong> Pengelola atau panitia acara cukup mengirim tautan spesifik ruangan seperti <code>arahin.app/tower-sains/r-402</code> melalui WhatsApp atau kode QR lobi. Pengunjung langsung membuka panduan di peramban Android maupun iOS tanpa mengunduh aplikasi, sementara paket denah GeoJSON berukuran ratusan kilobita otomatis tersimpan ke cache luring peramban.</li>
-  <li><strong>Peta Spasial 2D dan Ekstrusi Dinding/Pintu 3D Sederhana:</strong> Satu berkas poligon 2D ringan per lantai dirender memakai pustaka sumber terbuka MapLibre GL JS menjadi peta 2D datar sekaligus ekstrusi dinding dan bukaan pintu 3D sederhana. Visualisasi ini membantu pengunjung awam mengenali bentuk koridor dan posisi pintu secara intuitif tanpa menuntut perangkat keras LiDAR atau mesh 3D berat.</li>
-  <li><strong>Pencarian Tujuan dengan Voice AI:</strong> Pengunjung yang tidak mengetahui nomor ruang pasti cukup menekan ikon mikrofon dan mengucapkan kebutuhan dalam bahasa Indonesia, misalnya meminta ruang rapat terdekat atau rute ramah kursi roda tanpa tangga.</li>
-  <li><strong>Panduan Kamera AR Layar Terbelah Angkat-Tunduk dan Transisi Lantai:</strong> Saat ponsel diangkat, layar terbelah menampilkan umpan kamera peramban dengan panah arah menuju belokan di paruh atas dan peta mini di paruh bawah. Ketika ponsel ditundukkan, sensor kemiringan menjeda kamera dan memperluas peta penuh agar hemat baterai dan mencegah lengan pegal. Perpindahan lantai diatasi tanpa barometer melalui tombol satu ketukan <strong>Sudah Tiba di Lantai Tujuan</strong> di depan lift atau tangga hingga layar konfirmasi tiba di depan pintu sasaran.</li>
-  <li><strong>Portal Pengelola dan Fitur Pendukung Jalur Keluar Darurat:</strong> Pengelola memperoleh alat digitasi denah berbantuan AI, pembuat tautan ruangan, ringkasan anonim lokasi paling dicari, serta tombol pendukung mode jalur keluar darurat yang otomatis memblokir lift menuju tangga darurat terdekat.</li>
-</ol>
-
-<h2 class="subbab">3.2 Nilai Pembeda terhadap Solusi Eksisting</h2>
-<table class="data">
-  <thead>
-    <tr>
-      <th style="width:20%;">Aspek</th>
-      <th style="width:20%;">Peta Luar Ruang</th>
-      <th style="width:20%;">Vendor Global Indoor</th>
-      <th style="width:20%;">Sistem Beacon BLE</th>
-      <th style="width:20%;">ARAHIN</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td><strong>Biaya &amp; Akses</strong></td>
-      <td>Portal unggah denah mandiri sudah tutup</td>
-      <td>165 hingga 200 dolar AS per lokasi per bulan</td>
-      <td>Biaya puluhan beacon dan perawatan fisik</td>
-      <td>Mulai Rp499.000 per bulan tanpa alat tambahan</td>
-    </tr>
-    <tr>
-      <td><strong>Friksi Pengunjung</strong></td>
-      <td>Tidak memetakan lantai gedung lokal</td>
-      <td>Umumnya butuh instalasi aplikasi mitra</td>
-      <td>Wajib instal aplikasi &amp; aktifkan Bluetooth</td>
-      <td>Nol instalasi lewat satu tautan peramban</td>
-    </tr>
-    <tr>
-      <td><strong>Peran AI</strong></td>
-      <td>Tidak tersedia bagi admin lokal</td>
-      <td>Terkunci pada paket enterprise mahal</td>
-      <td>Tidak memproses maksud pencarian suara</td>
-      <td>Vision AI digitasi denah &amp; Voice AI terikat katalog</td>
-    </tr>
-    <tr>
-      <td><strong>Kompatibilitas HP</strong></td>
-      <td>Hanya akurat di luar ruangan</td>
-      <td>Bervariasi antar SDK</td>
-      <td>Bergantung izin sensor Bluetooth</td>
-      <td>Lintas Android dan iOS tanpa syarat LiDAR/barometer</td>
-    </tr>
-  </tbody>
-</table>
-
-<!-- BAB 4 -->
-<h1 class="bab">4. Implementasi AI</h1>
-<h2 class="subbab">4.1 Batas Kritis Penggunaan AI dan Algoritma Deterministik</h2>
-<p>Menjawab tantangan tema <em>Human-Centered Engineering in the AI Era</em> mengenai kapan dan sejauh mana AI digunakan, ARAHIN menerapkan pembagian peran yang tegas:</p>
-<ul>
-  <li><strong>Tugas yang mutlak membutuhkan AI:</strong> Mengekstrak berbagai variasi gambar denah arsitektur atau papan peta menjadi struktur poligon ruang, pintu, dan koridor, serta memahami maksud pencarian suara manusia berbahasa alami yang tidak mungkin ditangani pencarian kata kunci kaku.</li>
-  <li><strong>Tugas yang sengaja dijaga deterministik:</strong> Pencarian rute terpendek lintas lantai dan pemblokiran lift pada mode jalur keluar darurat dikunci menggunakan algoritma graf <strong>A*</strong> lokal. Pembatasan ini menjamin nol risiko halusinasi jalur buntu, berjalan luring saat sinyal basemen hilang, dan menekan biaya komputasi.</li>
-</ul>
-
-<h2 class="subbab">4.2 Rancangan Dua Domain AI Inti</h2>
-<ol>
-  <li><strong>Computer Vision dan Multimodal VLM untuk Digitasi Denah:</strong> Gambar denah PNG atau JPG yang diunggah pengelola dinormalisasi lalu diproses oleh Multimodal Vision API seperti Google Gemini 2.5 Flash atau Alibaba Qwen-VL dengan keluaran JSON terstruktur guna mengenali batas ruangan, nama label ruang, letak bukaan pintu, lift, dan tangga. Hasilnya disajikan sebagai draf interaktif agar pengelola melakukan verifikasi cepat secara <em>human-in-the-loop</em>, memangkas waktu pembuatan peta tanpa mengklaim ketepatan otomatis 100 persen.</li>
-  <li><strong>Natural Language Processing dan Speech untuk Voice AI Concierge:</strong> Ucapan pengunjung dikenali melalui pengenal suara peramban atau input audio Gemini 2.5 Flash API dengan skema keluaran JSON terikat katalog resmi lokasi aktif. AI memetakan kebutuhan pengunjung ke kode ruang valid serta parameter filter rute seperti menghindari tangga biasa bagi pengguna kursi roda atau lansia, lalu membalas lewat suara singkat. Apabila fasilitas yang ditanyakan tidak ada di direktori lokasi, sistem memberi tahu secara jujur dan menawarkan alternatif terdekat yang tersedia.</li>
-</ol>
-
-<div class="arch-box">
-  <svg viewBox="0 0 640 165" width="100%" xmlns="http://www.w3.org/2000/svg" style="display:block;">
-    <defs>
-      <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
-        <path d="M 0 1 L 10 5 L 0 9 z" fill="#334155"/>
-      </marker>
-    </defs>
-    <!-- Row 1: Admin Vision Pipeline -->
-    <rect x="8" y="10" width="132" height="52" rx="6" fill="#FFFFFF" stroke="#0369A1" stroke-width="1.3"/>
-    <text x="74" y="31" font-family="Liberation Serif,serif" font-size="10.5" font-weight="bold" text-anchor="middle" fill="#0F172A">1. Unggah Denah</text>
-    <text x="74" y="47" font-family="Liberation Serif,serif" font-size="9.5" text-anchor="middle" fill="#334155">Foto/PNG Pengelola</text>
-
-    <line x1="140" y1="36" x2="170" y2="36" stroke="#334155" stroke-width="1.3" marker-end="url(#arr)"/>
-
-    <rect x="172" y="10" width="144" height="52" rx="6" fill="#E0F2FE" stroke="#0369A1" stroke-width="1.4"/>
-    <text x="244" y="31" font-family="Liberation Serif,serif" font-size="10.5" font-weight="bold" text-anchor="middle" fill="#0369A1">AI Pilar 1: Vision API</text>
-    <text x="244" y="47" font-family="Liberation Serif,serif" font-size="9.5" text-anchor="middle" fill="#0F172A">Ekstrak Ruang &amp; Pintu</text>
-
-    <line x1="316" y1="36" x2="346" y2="36" stroke="#334155" stroke-width="1.3" marker-end="url(#arr)"/>
-
-    <rect x="348" y="10" width="132" height="52" rx="6" fill="#FFFFFF" stroke="#0369A1" stroke-width="1.3"/>
-    <text x="414" y="31" font-family="Liberation Serif,serif" font-size="10.5" font-weight="bold" text-anchor="middle" fill="#0F172A">Verifikasi Admin</text>
-    <text x="414" y="47" font-family="Liberation Serif,serif" font-size="9.5" text-anchor="middle" fill="#334155">Human-in-the-Loop</text>
-
-    <line x1="480" y1="36" x2="506" y2="36" stroke="#334155" stroke-width="1.3" marker-end="url(#arr)"/>
-
-    <rect x="508" y="10" width="124" height="52" rx="6" fill="#F1F5F9" stroke="#334155" stroke-width="1.3"/>
-    <text x="570" y="31" font-family="Liberation Serif,serif" font-size="10.5" font-weight="bold" text-anchor="middle" fill="#0F172A">GeoJSON &amp; Tautan</text>
-    <text x="570" y="47" font-family="Liberation Serif,serif" font-size="9.5" text-anchor="middle" fill="#334155">Cache PWA Luring</text>
-
-    <!-- Connector down -->
-    <path d="M 570 62 L 570 84 L 414 84 L 414 102" fill="none" stroke="#334155" stroke-width="1.3" marker-end="url(#arr)"/>
-
-    <!-- Row 2: Visitor Voice + A* Pipeline -->
-    <rect x="8" y="104" width="132" height="52" rx="6" fill="#FFFFFF" stroke="#0369A1" stroke-width="1.3"/>
-    <text x="74" y="125" font-family="Liberation Serif,serif" font-size="10.5" font-weight="bold" text-anchor="middle" fill="#0F172A">2. Suara Pengunjung</text>
-    <text x="74" y="141" font-family="Liberation Serif,serif" font-size="9.5" text-anchor="middle" fill="#334155">Buka Tautan di HP</text>
-
-    <line x1="140" y1="130" x2="170" y2="130" stroke="#334155" stroke-width="1.3" marker-end="url(#arr)"/>
-
-    <rect x="172" y="104" width="144" height="52" rx="6" fill="#E0F2FE" stroke="#0369A1" stroke-width="1.4"/>
-    <text x="244" y="125" font-family="Liberation Serif,serif" font-size="10.5" font-weight="bold" text-anchor="middle" fill="#0369A1">AI Pilar 2: Voice AI</text>
-    <text x="244" y="141" font-family="Liberation Serif,serif" font-size="9.5" text-anchor="middle" fill="#0F172A">JSON Ruang &amp; Filter</text>
-
-    <line x1="316" y1="130" x2="346" y2="130" stroke="#334155" stroke-width="1.3" marker-end="url(#arr)"/>
-
-    <rect x="348" y="104" width="132" height="52" rx="6" fill="#DCFCE7" stroke="#15803D" stroke-width="1.4"/>
-    <text x="414" y="125" font-family="Liberation Serif,serif" font-size="10.5" font-weight="bold" text-anchor="middle" fill="#166534">Algoritma Graf A*</text>
-    <text x="414" y="141" font-family="Liberation Serif,serif" font-size="9.5" text-anchor="middle" fill="#0F172A">Deterministik Luring</text>
-
-    <line x1="480" y1="130" x2="506" y2="130" stroke="#334155" stroke-width="1.3" marker-end="url(#arr)"/>
-
-    <rect x="508" y="104" width="124" height="52" rx="6" fill="#FFFFFF" stroke="#0369A1" stroke-width="1.3"/>
-    <text x="570" y="125" font-family="Liberation Serif,serif" font-size="10.5" font-weight="bold" text-anchor="middle" fill="#0F172A">Peta 2D/3D &amp; AR</text>
-    <text x="570" y="141" font-family="Liberation Serif,serif" font-size="9.5" text-anchor="middle" fill="#334155">Tiba di Pintu Tujuan</text>
+<!-- OFFICIAL FLAT TUMPUK WATERMARK 3,8% DI TENGAH HALAMAN -->
+<div class="watermark" aria-hidden="true">
+  <svg viewBox="0 0 140 140" width="100%" height="100%" fill="none" xmlns="http://www.w3.org/2000/svg">
+    <path d="M74 36 V14 M74 17 L91 21 M79 18 V12 M84 19 V13 M89 20 V15" stroke="#22468C" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"/>
+    <polygon points="15,93 103,91 106,127 12,129" fill="#22468C"/>
+    <polygon points="46,64 128,66 125,97 44,95" fill="#D2532B"/>
+    <polygon points="103,56 116,56 117,67 102,67" fill="#D2532B"/>
+    <polygon points="28,36 85,33 87,66 29,67" fill="#F0B232"/>
+    <path d="M49 67 V53 A9 9 0 0 1 67 53 V67 Z" fill="#F4EDE0"/>
+    <circle cx="27" cy="113" r="4.8" fill="#F4EDE0"/>
+    <path d="M27 113 H86 Q93 113 93 106 V87 Q93 81 86 81 H64 Q58 81 58 75 V63" stroke="#F4EDE0" stroke-width="6.4" stroke-linecap="round" stroke-linejoin="round"/>
   </svg>
-  <div class="arch-cap">Gambar 1. Arsitektur Hibrida ARAHIN memisahkan tugas Multimodal AI dengan mesin rute deterministik A* luring.</div>
 </div>
 
-<!-- BAB 5 -->
-<h1 class="bab">5. Desain UX dan Wireframe</h1>
-<p>Antarmuka ARAHIN mengadopsi prinsip keterbacaan rambu ruang publik dengan kontras warna minimal standar WCAG AA 4,5 banding 1, area sentuh tombol minimal 44 piksel, dan bilah peramban ponsel untuk memastikan akses tanpa instalasi. Sketsa <em>wireframe low-fidelity</em> lengkap dilampirkan pada <strong>Lampiran 1 dan Lampiran 2</strong> yang merangkum delapan layar inti:</p>
-<ul>
-  <li><strong>Alur Pembukaan dan Pencarian pada Layar 1 hingga 2:</strong> Pengunjung membuka tautan undangan ruangan, memilih titik mulai di Pintu Utama Lantai 1, atau bertanya lewat <strong>Voice AI</strong> untuk mendapatkan ruang terdaftar beserta filter aksesibilitas tanpa tangga.</li>
-  <li><strong>Alur Panduan Visual dan Kamera pada Layar 3 hingga 4:</strong> Pratinjau jalur A* tampil di atas peta 2D atau dinding dan pintu 3D sederhana, lalu beralih ke layar terbelah kamera AR di atas dan peta mini di bawah saat ponsel diangkat.</li>
-  <li><strong>Alur Ergonomi, Transisi Lantai, dan Tiba pada Layar 5 hingga 6:</strong> Menundukkan ponsel otomatis menjeda kamera dan memperluas peta penuh; tombol satu ketukan <strong>Sudah Tiba di Lantai Tujuan</strong> di depan lift menyambung rute hingga layar konfirmasi tiba di depan pintu sasaran.</li>
-  <li><strong>Alur Pengelola dan Mode Pendukung Darurat pada Layar 7 hingga 8:</strong> Pengelola memverifikasi hasil digitasi Vision AI, menyalin tautan atau kode QR ruang, meninjau peringkat ruang paling dicari secara anonim, serta menyediakan akses cepat jalur keluar tangga darurat bebas lift.</li>
-</ul>
+<!-- ==================== BAB 1 ==================== -->
+<h1 class="bab first">1. Ringkasan Eksekutif</h1>
+<p>Layanan peta digital luar ruangan terputus saat memasuki bangunan bertingkat karena sinyal frekuensi GPS melemah hingga 61 dB pada konstruksi beton bertingkat hingga ruang bawah tanah tanpa informasi lantai<sup class="cite-sup"><a class="cite" href="#ref-1">[1]</a></sup>. Akibatnya, pengunjung baru di pusat perbelanjaan Indonesia memerlukan waktu 8 hingga 12 menit lebih lama dibanding pengunjung tetap<sup class="cite-sup"><a class="cite" href="#ref-2">[2]</a></sup>, sementara 61,1 persen pengisi kuesioner penyandang disabilitas tak kasatmata atau <em>non-visible disabilities</em> melaporkan ketiadaan penunjuk arah dan 58,3 persen kadang merasa tidak nyaman atau cemas di ruang publik<sup class="cite-sup"><a class="cite" href="#ref-3">[3]</a></sup>.</p>
+<p><strong>ARAHIN</strong> hadir sebagai navigasi ruang dalam berbasis <em>Mobile-First Website</em> melalui satu tautan peramban tanpa instalasi maupun <em>beacon</em> Bluetooth. Pengelola cukup mengunggah foto denah agar <em>Computer Vision</em> mengekstrak draf ruang, pintu, lift, dan tangga menjadi peta 2D serta ekstrusi 3D ringan. Selanjutnya, pengunjung mencari tujuan melalui <em>Voice AI</em> terikat katalog lalu mengikuti panduan peta beserta kamera <em>Augmented Reality</em> layar terbelah.</p>
+<p>Dalam pengoperasiannya, ARAHIN membatasi AI hanya pada masukan visual serta suara tak terstruktur, sedangkan rute antarlantai dan jalur darurat dikunci pada algoritma <em>A*</em> lokal luring bebas halusinasi. Posisi pengunjung diestimasi secara realistis dari titik awal, arah, dan patokan fisik tanpa klaim akurasi tingkat meter.</p>
+<p>Dari sisi keberlanjutan, layanan ini gratis bagi pengunjung dan didanai melalui langganan SaaS B2B mulai Rp499.000 per lokasi per bulan yang diperkirakan 44 hingga 84 persen lebih hemat dibanding estimasi biaya penyedia global. Rancangan tersebut selaras dengan petunjuk teknis penandaan arah rumah sakit<sup class="cite-sup"><a class="cite" href="#ref-4">[4]</a></sup> serta regulasi pelindungan data pribadi<sup class="cite-sup"><a class="cite" href="#ref-5">[5]</a></sup>.</p>
 
-<!-- BAB 6 -->
-<h1 class="bab">6. Rencana Data</h1>
-<h2 class="subbab">6.1 Sumber Data dan Kepatuhan Lisensi</h2>
-<p>ARAHIN tidak melatih ulang model menggunakan dataset berlisensi non-komersial sehingga aman secara hak cipta maupun kelayakan usaha. Sumber data terdiri atas tiga jalur resmi: pertama, <strong>data pihak pertama milik pengelola lokasi</strong> berupa gambar denah lantai, nama ruangan atau kios, serta atribut aksesibilitas; kedua, <strong>denah uji sintetis dan sampel berlisensi terbuka buatan tim sendiri</strong> untuk pengujian serta demonstrasi kompetisi; ketiga, <strong>API model pralatih resmi</strong> seperti Google Gemini 2.5 Flash atau Alibaba Qwen DashScope.</p>
+<!-- ==================== BAB 2 ==================== -->
+<h1 class="bab">2. Latar Belakang dan Analisis Masalah</h1>
 
-<h2 class="subbab">6.2 Pengelolaan, Kualitas, dan Privasi Data</h2>
-<ul>
-  <li><strong>Prapemrosesan dan Verifikasi:</strong> Gambar denah dinormalisasi resolusinya sebelum diekstrak menjadi struktur <code>GeoJSON</code> standar dan graf koridor. Seluruh hasil wajib melewati persetujuan pengelola sebelum dipublikasikan agar lokasi pintu dan tangga darurat tetap akurat.</li>
-  <li><strong>Efisiensi Penyimpanan Luring:</strong> Satu paket peta gedung 5 lantai berukuran sekitar 150 hingga 400 kilobita dan disimpan otomatis pada <code>IndexedDB</code> peramban sehingga navigasi koridor tetap berjalan meski sinyal melemah.</li>
-  <li><strong>Kepatuhan UU PDP Nomor 27 Tahun 2022:</strong> Umpan kamera panduan arah diproses lokal di memori perangkat tanpa menyimpan foto atau video wajah pengunjung ke server. Dashboard monitoring pengelola hanya mencatat statistik agregat anonim seperti jumlah pencarian per kode ruang tanpa identitas pribadi pengunjung.</li>
-</ul>
+<h2 class="subbab">2.1 Celah Navigasi Ruang Dalam di Indonesia</h2>
+<p>Pelemahan sinyal frekuensi GPS hingga 61 dB pada konstruksi beton bertingkat hingga ruang bawah tanah menyebabkan penyimpangan estimasi lokasi hingga puluhan meter, sehingga gagal membedakan koridor selebar 2 hingga 3 meter maupun antarlantai<sup class="cite-sup"><a class="cite" href="#ref-1">[1]</a></sup>. Padahal, data kementerian, BPS, dan asosiasi properti mencatat sekitar 3.300 rumah sakit aktif, 3.841 perguruan tinggi, serta lebih dari 400 pusat perbelanjaan<sup class="cite-sup"><a class="cite" href="#ref-6">[6]</a></sup>. Namun, berdasarkan audit tim per Desember 2026, Google Indoor Live View belum diumumkan untuk Indonesia, portal unggah denah mandiri Google Indoor Maps tidak lagi dibuka untuk umum, dan Apple Maps Indoor mencatat nol bandara di Indonesia.</p>
+<p>Kondisi tersebut menimbulkan beban ganda bagi ekosistem gedung: pasien, lansia, tamu perdana, kurir pesan-antar, dan penyandang disabilitas tak kasatmata menanggung kebingungan serta kecemasan, sedangkan pengelola menanggung biaya petugas informasi maupun pencetakan rambu.</p>
 
-<!-- BAB 7 -->
-<h1 class="bab">7. Rancangan Implementasi, Dampak, dan Keberlanjutan</h1>
-<h2 class="subbab">7.1 Tech Stack dan Strategi Realisasi 24 Jam Hacking Day</h2>
+<h2 class="subbab">2.2 Analisis Akar Masalah</h2>
+<p>Disorientasi ruang dalam di Indonesia lahir dari empat akar penyebab struktural pada infrastruktur, perangkat, arsitektur, dan faktor manusia pada <strong>Gambar 1</strong>.</p>
+
+<!-- GAMBAR 1: DIAGRAM ISHIKAWA FISHBONE SEJATI (EKOR PROPORSIONAL + TULANG PUNGGUNG + 4 RUSUK DIAGONAL MUNDUR DARI PANAH + KEPALA IKAN BERLENGKUNG) -->
+<div class="fig-box">
+  <svg viewBox="-18 0 522 206" style="width: 73%;" xmlns="http://www.w3.org/2000/svg" font-family="Plus Jakarta Sans, sans-serif">
+    <defs>
+      <marker id="arrFish" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="5.2" markerHeight="5.2" orient="auto">
+        <path d="M0 1 L7 4 L0 7 Z" fill="#0F294A"/>
+      </marker>
+    </defs>
+
+    <!-- Proportional Swept Forked Fish Tail Fin on Far Left (82px tall matching Fish Head) -->
+    <path d="M -15 62 C -2 77 7 91 16 103 C 7 115 -2 129 -15 144 Q -1 103 -15 62 Z" fill="#0F294A"/>
+    <path d="M -9 76 L 8 98 M -7 103 L 9 103 M -9 130 L 8 108" fill="none" stroke="#60A5FA" stroke-opacity="0.32" stroke-width="1.0" stroke-linecap="round"/>
+
+    <!-- Main Horizontal Fishbone Spine (clean bare shaft past ribs before arrowhead) -->
+    <line x1="12" y1="103" x2="393" y2="103" stroke="#0F294A" stroke-width="2.1" marker-end="url(#arrFish)"/>
+
+    <!-- Sculpted Fish Head Silhouette (#0F294A: gill curve + tapered snout + eye) -->
+    <path d="M 398 52 C 430 45 474 67 499 103 C 474 139 430 161 398 154 Q 411 103 398 52 Z" fill="#0F294A"/>
+    <path d="M 404 60 Q 415 103 404 146" fill="none" stroke="#60A5FA" stroke-opacity="0.35" stroke-width="1.15" stroke-linecap="round"/>
+    <circle cx="479" cy="92" r="2.7" fill="none" stroke="#93C5FD" stroke-width="1.1"/>
+    <circle cx="479.8" cy="92" r="1.1" fill="#FFFFFF"/>
+    <g transform="translate(429, 63)" fill="none" stroke="#FFFFFF" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round">
+      <circle cx="7" cy="7" r="5.2"/>
+      <polygon points="9.1,4.9 7.6,7.6 4.9,9.1 6.4,6.4"/>
+    </g>
+    <text x="437" y="90" fill="#FFFFFF" font-size="7.9" font-weight="700" text-anchor="middle">Disorientasi</text>
+    <text x="437" y="100.5" fill="#FFFFFF" font-size="7.9" font-weight="700" text-anchor="middle">Pengunjung &amp;</text>
+    <text x="437" y="111" fill="#FFFFFF" font-size="7.9" font-weight="700" text-anchor="middle">Eksklusi Ruang</text>
+    <text x="438" y="125" fill="#CBD5E1" font-size="6.7" text-anchor="middle">Gedung Bertingkat RI</text>
+
+    <!-- RIB 1 (TOP-LEFT): Infrastruktur Sinyal -->
+    <line x1="124" y1="26" x2="188" y2="103" stroke="#1D5B9E" stroke-width="1.85" stroke-linecap="round"/>
+    <circle cx="188" cy="103" r="2.3" fill="#1D5B9E"/>
+    <rect x="42" y="6" width="122" height="20" rx="5.5" fill="none" stroke="#1D5B9E" stroke-width="1.35"/>
+    <circle cx="54" cy="16" r="5.8" fill="#0F294A"/>
+    <text x="54" y="18.6" fill="#FFFFFF" font-size="7.1" font-weight="700" text-anchor="middle">1</text>
+    <text x="64" y="18.8" fill="#0F172A" font-size="8.2" font-weight="700">Infrastruktur Sinyal</text>
+    <g transform="translate(150, 9)" fill="none" stroke="#1D5B9E" stroke-width="1.1" stroke-linecap="round">
+      <path d="M1.2 5.8a5.5 5.5 0 0 1 7.6 0"/><path d="M2.8 7.8a3.2 3.2 0 0 1 4.4 0"/><circle cx="5" cy="9.8" r="0.85" fill="#1D5B9E" stroke="none"/>
+    </g>
+    <!-- Horizontal Sub-bones for Rib 1 -->
+    <line x1="18" y1="45" x2="140" y2="45" stroke="#64748B" stroke-width="0.95"/>
+    <circle cx="140" cy="45" r="1.7" fill="#1D5B9E"/>
+    <text x="20" y="42" fill="#1E293B" font-size="6.8">Redaman basemen 61 dB [1]</text>
+    <line x1="18" y1="66" x2="157" y2="66" stroke="#64748B" stroke-width="0.95"/>
+    <circle cx="157" cy="66" r="1.7" fill="#1D5B9E"/>
+    <text x="20" y="63" fill="#1E293B" font-size="6.8">Portal unggah Google ditutup</text>
+    <line x1="18" y1="87" x2="175" y2="87" stroke="#64748B" stroke-width="0.95"/>
+    <circle cx="175" cy="87" r="1.7" fill="#1D5B9E"/>
+    <text x="20" y="84" fill="#1E293B" font-size="6.8">Butuh 23 beacon/228 m&#178; [16]</text>
+
+    <!-- RIB 2 (TOP-RIGHT): Perangkat & Perilaku -->
+    <line x1="300" y1="26" x2="364" y2="103" stroke="#B91C1C" stroke-width="1.85" stroke-linecap="round"/>
+    <circle cx="364" cy="103" r="2.3" fill="#B91C1C"/>
+    <rect x="210" y="6" width="128" height="20" rx="5.5" fill="none" stroke="#B91C1C" stroke-width="1.35"/>
+    <circle cx="222" cy="16" r="5.8" fill="#0F294A"/>
+    <text x="222" y="18.6" fill="#FFFFFF" font-size="7.1" font-weight="700" text-anchor="middle">2</text>
+    <text x="232" y="18.8" fill="#0F172A" font-size="8.2" font-weight="700">Perangkat &amp; Perilaku</text>
+    <g transform="translate(324, 10)" fill="none" stroke="#B91C1C" stroke-width="1.05" stroke-linecap="round">
+      <rect x="2" y="0.8" width="6" height="10.4" rx="1.1"/>
+      <line x1="4.1" y1="2.2" x2="5.9" y2="2.2" stroke-width="0.85"/>
+      <line x1="2.2" y1="8.7" x2="7.8" y2="8.7" stroke-width="0.75"/>
+      <circle cx="5" cy="9.9" r="0.55" fill="#B91C1C" stroke="none"/>
+    </g>
+    <!-- Horizontal Sub-bones for Rib 2 -->
+    <line x1="194" y1="45" x2="316" y2="45" stroke="#64748B" stroke-width="0.95"/>
+    <circle cx="316" cy="45" r="1.7" fill="#B91C1C"/>
+    <text x="196" y="42" fill="#1E293B" font-size="6.8">78,68% pangsa Android RI [11]</text>
+    <line x1="194" y1="66" x2="333" y2="66" stroke="#64748B" stroke-width="0.95"/>
+    <circle cx="333" cy="66" r="1.7" fill="#B91C1C"/>
+    <text x="196" y="63" fill="#1E293B" font-size="6.6">0/13 barometer; kendala ARCore [17]</text>
+    <line x1="194" y1="87" x2="351" y2="87" stroke="#64748B" stroke-width="0.95"/>
+    <circle cx="351" cy="87" r="1.7" fill="#B91C1C"/>
+    <text x="196" y="84" fill="#1E293B" font-size="6.8">Enggan instal app; 90,8% WA [12]</text>
+
+    <!-- RIB 3 (BOTTOM-LEFT): Arsitektur & Biaya -->
+    <line x1="124" y1="180" x2="188" y2="103" stroke="#B45309" stroke-width="1.85" stroke-linecap="round"/>
+    <circle cx="188" cy="103" r="2.3" fill="#B45309"/>
+    <rect x="42" y="180" width="122" height="20" rx="5.5" fill="none" stroke="#B45309" stroke-width="1.35"/>
+    <circle cx="54" cy="190" r="5.8" fill="#0F294A"/>
+    <text x="54" y="192.6" fill="#FFFFFF" font-size="7.1" font-weight="700" text-anchor="middle">3</text>
+    <text x="64" y="192.8" fill="#0F172A" font-size="8.2" font-weight="700">Arsitektur &amp; Biaya</text>
+    <g transform="translate(150, 184)" fill="none" stroke="#B45309" stroke-width="1.05" stroke-linecap="round" stroke-linejoin="round">
+      <line x1="2.5" y1="1.1" x2="7.5" y2="1.1"/>
+      <rect x="1.2" y="2.0" width="7.6" height="9.0" rx="0.6"/>
+      <rect x="2.6" y="3.5" width="1.4" height="1.4" fill="#B45309" stroke="none"/>
+      <rect x="6.0" y="3.5" width="1.4" height="1.4" fill="#B45309" stroke="none"/>
+      <rect x="2.6" y="6.0" width="1.4" height="1.4" fill="#B45309" stroke="none"/>
+      <rect x="6.0" y="6.0" width="1.4" height="1.4" fill="#B45309" stroke="none"/>
+      <path d="M4.1 11V8.6h1.8V11"/>
+    </g>
+    <!-- Horizontal Sub-bones for Rib 3 -->
+    <line x1="18" y1="125" x2="170" y2="125" stroke="#64748B" stroke-width="0.95"/>
+    <circle cx="170" cy="125" r="1.7" fill="#B45309"/>
+    <text x="20" y="122" fill="#1E293B" font-size="7.0">Penunjuk lorong menumpuk</text>
+    <line x1="18" y1="146" x2="152" y2="146" stroke="#64748B" stroke-width="0.95"/>
+    <circle cx="152" cy="146" r="1.7" fill="#B45309"/>
+    <text x="20" y="143" fill="#1E293B" font-size="7.0">Visibilitas 38,4% sewa [19]</text>
+    <line x1="18" y1="167" x2="135" y2="167" stroke="#64748B" stroke-width="0.95"/>
+    <circle cx="135" cy="167" r="1.7" fill="#B45309"/>
+    <text x="20" y="164" fill="#1E293B" font-size="6.8">Vendor &gt;Rp2,64 jt/bln [15]</text>
+
+    <!-- RIB 4 (BOTTOM-RIGHT): Manusia & Inklusivitas -->
+    <line x1="300" y1="180" x2="364" y2="103" stroke="#15803D" stroke-width="1.85" stroke-linecap="round"/>
+    <circle cx="364" cy="103" r="2.3" fill="#15803D"/>
+    <rect x="208" y="180" width="132" height="20" rx="5.5" fill="none" stroke="#15803D" stroke-width="1.35"/>
+    <circle cx="220" cy="190" r="5.8" fill="#0F294A"/>
+    <text x="220" y="192.6" fill="#FFFFFF" font-size="7.1" font-weight="700" text-anchor="middle">4</text>
+    <text x="230" y="192.8" fill="#0F172A" font-size="8.2" font-weight="700">Manusia &amp; Inklusivitas</text>
+    <g transform="translate(326, 184)" fill="none" stroke="#15803D" stroke-width="1.15" stroke-linecap="round">
+      <circle cx="5" cy="3" r="1.8"/><path d="M1.5 10c0-2 1.6-3.2 3.5-3.2S8.5 8 8.5 10"/>
+    </g>
+    <!-- Horizontal Sub-bones for Rib 4 -->
+    <line x1="194" y1="125" x2="346" y2="125" stroke="#64748B" stroke-width="0.95"/>
+    <circle cx="346" cy="125" r="1.7" fill="#15803D"/>
+    <text x="196" y="122" fill="#1E293B" font-size="6.6">61,1% tanpa rambu; 58,3% cemas [3]</text>
+    <line x1="194" y1="146" x2="328" y2="146" stroke="#64748B" stroke-width="0.95"/>
+    <circle cx="328" cy="146" r="1.7" fill="#15803D"/>
+    <text x="196" y="143" fill="#1E293B" font-size="6.8">Rute bertangga +60% beban [7]</text>
+    <line x1="194" y1="167" x2="311" y2="167" stroke="#64748B" stroke-width="0.95"/>
+    <circle cx="311" cy="167" r="1.7" fill="#15803D"/>
+    <text x="196" y="164" fill="#1E293B" font-size="6.8">AR genggam TLX 51,48 [13]</text>
+  </svg>
+  <div class="fig-cap"><strong>Gambar 1.</strong> Diagram Fishbone akar masalah disorientasi pengunjung dan eksklusi ruang dalam di bangunan bertingkat Indonesia.</div>
+</div>
+
+<h2 class="subbab">2.3 Bukti Dampak, Realitas Perangkat, dan Persona Sintetis Inklusif</h2>
+<p>Selain temuan pada Gambar 1, tiga bukti empiris dan regulasi mempertegas urgensi masalah. Pertama, pada studi 49 partisipan disabilitas tak kasatmata dengan 36 pengisi kuesioner, 61,1 persen melaporkan ketiadaan penunjuk arah dan 58,3 persen kadang merasa tidak nyaman atau cemas di ruang publik<sup class="cite-sup"><a class="cite" href="#ref-3">[3]</a></sup>, sedangkan rute pejalan kaki bertangga, menanjak, dan berhambatan pada studi Kampus ITB Ganesha meningkatkan persepsi beban berjalan hingga 60 persen<sup class="cite-sup"><a class="cite" href="#ref-7">[7]</a></sup>. Kedua, petunjuk teknis penandaan arah rumah sakit lokus prioritas telah diterbitkan<sup class="cite-sup"><a class="cite" href="#ref-4">[4]</a></sup>, selaras Undang-Undang Nomor 8 Tahun 2016<sup class="cite-sup"><a class="cite" href="#ref-8">[8]</a></sup> dan Peraturan Menteri PUPR Nomor 14 Tahun 2017<sup class="cite-sup"><a class="cite" href="#ref-9">[9]</a></sup>. Ketiga, pengunjung baru yang belum mengenal denah berisiko salah memilih pintu evakuasi<sup class="cite-sup"><a class="cite" href="#ref-10">[10]</a></sup>. Rancangan sistem juga menyesuaikan pangsa Android 78,68 persen<sup class="cite-sup"><a class="cite" href="#ref-11">[11]</a></sup> tanpa barometer pada 13 model populer audit tim, adopsi WhatsApp 90,8 persen pengguna internet<sup class="cite-sup"><a class="cite" href="#ref-12">[12]</a></sup>, serta kelelahan lengan AR genggam<sup class="cite-sup"><a class="cite" href="#ref-13">[13]</a></sup>. <strong>Pra-validasi lapangan 6 Desember 2026</strong> pada dua narasumber terekam menguatkan masalah ini: seorang mahasiswa S1 TI ITS menilai konsep membantu orientasi di gedung besar yang baru dikunjungi seperti mal dengan banyak tujuan spesifik, sedangkan seorang pengemudi pesan-antar <em>ShopeeFood</em> mengonfirmasi aplikasi hanya memuat nama gedung dan gerai tanpa detail lokasi serta rambu mal sebatas nomor lantai; tanggapan akhir pengemudi terhadap konsep terekam kurang jelas akibat derau latar sehingga belum diklaim. Validasi lanjutan pada 8 pengunjung tambahan dan 3 pengelola gedung untuk uji kesediaan membayar dijadwalkan sebelum <em>Hacking Day</em>.</p>
+
+<p><strong>Contoh ilustrasi persona berbasis literatur.</strong> Ibu Sari, 64 tahun, pasien rawat jalan dengan keterbatasan lutut memakai ponsel Android nonbarometer serta menghindari rute bertangga yang turut menaikkan beban jalan hingga 60 persen pada studi Kampus ITB Ganesha<sup class="cite-sup"><a class="cite" href="#ref-7">[7]</a></sup>. Ia terbantu oleh fitur <em>Voice AI</em> dengan opsi bebas tangga serta perpindahan lantai satu ketukan. Sementara itu, Raka, 25 tahun, tamu perdana penyandang disabilitas tak kasatmata mengakses tautan melalui WhatsApp tanpa instalasi, lalu mengikuti peta 3D dan panduan audio patokan fisik untuk menghindari kehilangan waktu 8 hingga 12 menit maupun kecemasan di ruang publik<sup class="cite-sup"><a class="cite" href="#ref-2">[2]</a>,<a class="cite" href="#ref-3">[3]</a></sup>. Panduan audio berperan sebagai alat bantu orientasi ruang, bukan pengganti tongkat putih maupun ubin pemandu deteksi halangan fisik. Selaras wawancara, kurir pesan-antar mal juga membuka tautan gerai agar langsung melihat posisi lantai dan koridor.</p>
+
+<!-- ==================== BAB 3 ==================== -->
+<h1 class="bab">3. Deskripsi Solusi</h1>
+
+<h2 class="subbab">3.1 Pendekatan <em>Human-Centered</em> dan Pemetaan Kebutuhan</h2>
+<p>ARAHIN memetakan enam kebutuhan manusia ke kapabilitas <strong><em>Mobile-First Website</em></strong> pada <strong>Tabel 1</strong>.</p>
+
+<div class="tbl-cap">Tabel 1. Matriks Pemetaan Kebutuhan Manusia ke Kapabilitas ARAHIN</div>
 <table class="data">
   <thead>
     <tr>
-      <th style="width:24%;">Lapisan Sistem</th>
-      <th style="width:33%;">Teknologi Terpilih</th>
-      <th style="width:43%;">Peran dan Pertimbangan Kelayakan</th>
+      <th style="width: 7%;">Kode</th>
+      <th style="width: 24%;">Kebutuhan Manusia</th>
+      <th style="width: 34%;">Kapabilitas Inti ARAHIN</th>
+      <th style="width: 35%;">Bukti Riset dan Target Dampak</th>
     </tr>
   </thead>
   <tbody>
     <tr>
-      <td><strong>Mobile-First Web &amp; PWA</strong></td>
-      <td>Next.js / React, Tailwind CSS, Service Worker</td>
-      <td>Satu basis kode untuk pengelola dan pengunjung lintas Android serta iOS dengan penyimpanan luring <code>IndexedDB</code>.</td>
+      <td>K1</td>
+      <td>Akses cepat tanpa instalasi aplikasi</td>
+      <td>Tautan WhatsApp, pesanan gerai, atau QR disertai <em>cache</em> luring <em>IndexedDB</em></td>
+      <td>Adopsi WhatsApp 90,8 persen pengguna internet<sup class="cite-sup"><a class="cite" href="#ref-12">[12]</a></sup>; muat di bawah 3 detik pada jaringan lobi</td>
     </tr>
     <tr>
-      <td><strong>Peta Spasial 2D/3D</strong></td>
-      <td>MapLibre GL JS <code>fill-extrusion</code></td>
-      <td>Lisensi terbuka BSD; satu berkas GeoJSON ringan dirender sebagai peta 2D maupun ekstrusi dinding dan pintu 3D.</td>
+      <td>K2</td>
+      <td>Pencarian bahasa alami ramah aksesibilitas</td>
+      <td><em>Voice AI</em> bahasa Indonesia terikat katalog serta filter bebas tangga</td>
+      <td>61,1 persen melaporkan ketiadaan penunjuk arah<sup class="cite-sup"><a class="cite" href="#ref-3">[3]</a></sup>; rute bertangga dan berhambatan hingga 60 persen beban<sup class="cite-sup"><a class="cite" href="#ref-7">[7]</a></sup></td>
     </tr>
     <tr>
-      <td><strong>Kamera &amp; Sensor Web</strong></td>
-      <td>WebXR plus fallback <code>getUserMedia</code> &amp; <code>DeviceOrientationEvent</code></td>
-      <td>Menampilkan panah kamera dan transisi angkat-tunduk; absennya sensor langkah latar belakang di peramban diakui jujur dan diatasi lewat titik tautan, kompas layar aktif, serta konfirmasi lantai.</td>
+      <td>K3</td>
+      <td>Orientasi ruang mudah bagi awam</td>
+      <td>Peta 2D dan ekstrusi dinding pintu 3D disertai panah kamera AR</td>
+      <td>Lebih lama 8 hingga 12 menit tamu baru<sup class="cite-sup"><a class="cite" href="#ref-2">[2]</a></sup>; acuan studi AR gudang 54,6 persen<sup class="cite-sup"><a class="cite" href="#ref-14">[14]</a></sup></td>
     </tr>
     <tr>
-      <td><strong>AI Pihak Ketiga</strong></td>
-      <td>Google Gemini 2.5 Flash API atau Qwen DashScope</td>
-      <td>Ekstraksi gambar denah ke JSON dan pemahaman suara berbahasa Indonesia berbiaya rendah tanpa melatih model dari nol.</td>
+      <td>K4</td>
+      <td>Ergonomis di lengan dan kompatibel ponsel terjangkau</td>
+      <td>Mode angkat-tunduk jeda kamera serta tombol pindah lantai satu ketukan</td>
+      <td>Menekan beban NASA-TLX 51,48<sup class="cite-sup"><a class="cite" href="#ref-13">[13]</a></sup> serta kendala nonbarometer</td>
     </tr>
     <tr>
-      <td><strong>Rute &amp; Backend</strong></td>
-      <td>Algoritma A* TypeScript, FastAPI/Supabase, FCM</td>
-      <td>Pencarian rute lokal bebas halusinasi, manajemen tautan ruang, statistik anonim, dan siaran jalur darurat.</td>
+      <td>K5</td>
+      <td>Pemetaan efisien tanpa perangkat keras tambahan</td>
+      <td>Ekstraksi denah berbasis <em>Vision AI</em> disertai verifikasi cepat admin</td>
+      <td>Hemat 44 hingga 84 persen dari penyedia global<sup class="cite-sup"><a class="cite" href="#ref-15">[15]</a></sup>; tanpa 23 <em>beacon</em><sup class="cite-sup"><a class="cite" href="#ref-16">[16]</a></sup></td>
+    </tr>
+    <tr>
+      <td>K6</td>
+      <td>Jalur darurat dan pelindungan privasi</td>
+      <td>Mode tangga darurat bebas lift luring serta catatan agregat anonim</td>
+      <td>Menekan salah pilih pintu evakuasi<sup class="cite-sup"><a class="cite" href="#ref-10">[10]</a></sup>; patuh UU PDP<sup class="cite-sup"><a class="cite" href="#ref-5">[5]</a></sup></td>
     </tr>
   </tbody>
 </table>
 
-<p>Dengan satu basis kode web terpadu, prototipe fungsional dirancang tuntas selama <strong>24 jam Hacking Day</strong> melalui empat checkpoint: <strong>Jam 0 hingga 6</strong> membangun fondasi web dan modul Vision AI digitasi denah beserta verifikasi admin; <strong>Jam 6 hingga 12</strong> menyelesaikan peta 2D/3D MapLibre, rute A* antarlantai, tautan ruang, dan cache luring; <strong>Jam 12 hingga 18</strong> mengintegrasikan Voice AI terikat katalog serta layar terbelah kamera AR; <strong>Jam 18 hingga 24</strong> melengkapi layar tiba di tujuan, ringkasan analitik anonim, mode jalur keluar darurat, dan uji lintas ponsel. Pengembangan pembungkus <strong>Aplikasi Mobile Native</strong> dijadwalkan pada fase pasca-proposal untuk lokasi yang membutuhkan pelacakan langkah perangkat keras latar belakang.</p>
+<h2 class="subbab">3.2 Tinjauan <em>State-of-the-Art</em>, <em>Research Gap</em>, dan Kebaruan ARAHIN</h2>
+<p>Untuk menempatkan posisi kapabilitas tersebut terhadap solusi yang telah ada, <strong>Tabel 2</strong> membandingkan keterbatasan pendekatan navigasi eksisting di Indonesia dengan keunggulan ARAHIN.</p>
 
-<h2 class="subbab">7.2 Proyeksi Dampak dan Konsistensi Model Bisnis Lean Canvas</h2>
-<p>Penerapan panduan navigasi indoor terukur berpotensi menghemat 8 hingga 12 menit waktu pencarian pengunjung baru [Sampul dkk. 2025] atau efisiensi waktu sekitar 54,6 persen dan jarak jalan 54,2 persen [Agustia dkk. 2024], mengurangi kecemasan orientasi kelompok rentan [Harahap dkk. 2026], serta meningkatkan daya temu kios tersembunyi [Gamal dan Romadhon 2023].</p>
-<p>Konsisten dengan <strong>Lean Canvas</strong>, layanan gratis bagi pengunjung dan dimonetisasi melalui langganan B2B SaaS pengelola fasilitas yaitu <strong>Paket Starter Rp499.000 per lokasi per bulan</strong> hingga 5 lantai, <strong>Paket Pro Rp1.490.000 per lokasi per bulan</strong> hingga 15 lantai mencakup Voice AI kustom dan analitik anonim, serta <strong>Paket Event Rp1.500.000 per acara 3 hingga 7 hari</strong>. Karena pemrosesan Vision AI hanya berjalan sekali saat unggah denah dan rute A* berjalan lokal di peramban pengunjung, biaya variabel per lokasi aktif berkisar <strong>Rp95.000 hingga Rp220.000 per bulan</strong> dengan estimasi <strong>margin kotor 80 hingga 85 persen</strong> serta 50 hingga 80 persen lebih hemat dibandingkan Mappedin Pro seharga 165 hingga 200 dolar AS per lokasi per bulan.</p>
+<div class="tbl-cap">Tabel 2. Komparasi <em>State-of-the-Art</em> Solusi Navigasi <em>Indoor</em> di Indonesia</div>
+<table class="data">
+  <thead>
+    <tr>
+      <th style="width: 21%;">Pendekatan Eksisting</th>
+      <th style="width: 23%;">Mekanisme Utama</th>
+      <th style="width: 28%;">Keterbatasan di Indonesia</th>
+      <th style="width: 28%;">Keunggulan ARAHIN</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Peta Luar Ruang</td>
+      <td>GPS satelit dan teks alamat bisnis</td>
+      <td>Redaman beton dan basemen 61 dB<sup class="cite-sup"><a class="cite" href="#ref-1">[1]</a></sup>; portal unggah Google ditutup</td>
+      <td>Menutup kesenjangan luar ke dalam melalui tautan per lantai</td>
+    </tr>
+    <tr>
+      <td>Penyedia Mappedin atau Polycam</td>
+      <td>SDK korporasi atau pindai LiDAR iOS</td>
+      <td>Mappedin 165 hingga 200 dolar AS per bulan<sup class="cite-sup"><a class="cite" href="#ref-15">[15]</a></sup>; wajib LiDAR iOS</td>
+      <td>Mulai Rp499.000 per bulan tanpa LiDAR lintas OS</td>
+    </tr>
+    <tr>
+      <td><em>BLE Beacon</em> dan Wi-Fi</td>
+      <td>Triangulasi <em>beacon</em> fisik atau RSSI</td>
+      <td>Memerlukan 23 <em>beacon</em> per 228 m<sup>2</sup><sup class="cite-sup"><a class="cite" href="#ref-16">[16]</a></sup></td>
+      <td>Tanpa <em>beacon</em> fisik maupun pemeliharaan baterai koridor</td>
+    </tr>
+    <tr>
+      <td>AR SLAM Indonesia</td>
+      <td>Aplikasi khusus Immersal SDK dan ARCore</td>
+      <td>Kendala ARCore pada ponsel Android uji<sup class="cite-sup"><a class="cite" href="#ref-17">[17]</a></sup></td>
+      <td>Mekanisme cadangan lintas peramban serta jeda kamera otomatis</td>
+    </tr>
+    <tr>
+      <td>ARAHIN <em>Mobile-First Web</em></td>
+      <td><em>Vision AI</em> HITL, <em>Voice AI</em>, <em>A*</em> luring, 2D/3D</td>
+      <td>Pelacakan langkah memerlukan layar aktif; pindah lantai satu ketukan</td>
+      <td>Terjangkau, tanpa instalasi, tanpa perangkat tambahan, patuh UU PDP<sup class="cite-sup"><a class="cite" href="#ref-5">[5]</a></sup></td>
+    </tr>
+  </tbody>
+</table>
 
-<!-- DAFTAR PUSTAKA -->
-<h1 class="bab">Daftar Pustaka</h1>
-<ol class="ref-list">
-  <li>Adi dan Njo, 2025, Tenant retention factors in Surabaya trade centers, Journal of Facilities Management, DOI 10.1108/JFM-02-2023-0023.</li>
-  <li>Agustia dkk., 2024, Indoor route finding evaluation at UNIKOM Bandung, IEEE INCITEST 2024, DOI 10.1109/INCITEST64888.2024.11121513.</li>
-  <li>DataReportal, 2026, Digital 2026 Indonesia Report.</li>
-  <li>Dwijaksara dkk., 2025, Indoor disaster evacuation positioning research at Universitas Indonesia Depok, IEEE IAICT 2025, DOI 10.1109/IAICT65714.2025.11101401.</li>
-  <li>Gamal dan Romadhon, 2023, Retail store visibility and rent variation across 153 indoor stores in Jakarta, Journal of Property Investment and Finance, DOI 10.1108/JPIF-01-2022-0004.</li>
-  <li>Harahap, Widajanti, dan Suriastuti, 2026, Indoor spatial stress and anxiety survey on 49 respondents with non-visible disabilities in Jakarta, Sinergi Indonesia, DOI 10.22441/sinergi.2026.3.010.</li>
-  <li>Hidayati, Maulana, dan Sunardi, 2026, Ergonomic workload and NASA-TLX evaluation of mobile AR navigation at BINUS Jakarta, IEEE ICIMTech 2026, DOI 10.1109/ICIMTech202671078.2026.11699024.</li>
-  <li>Kementerian Kesehatan RI, 2026, Keputusan Dirjen Kesehatan Lanjutan Nomor HK.02.02/D/476/2026 tentang Standar Signage dan Wayfinding Rumah Sakit.</li>
-  <li>Khairunnisa dan Gamal, 2023, 3D indoor retail visibility across 150 units in Jakarta, Environment and Planning B, DOI 10.1177/23998083221123329.</li>
-  <li>Khairy dkk., 2023, Multi-building indoor navigation research at Politeknik Negeri Malang, IEEE ICTS 2023, DOI 10.1109/ICTS58770.2023.10330877.</li>
-  <li>Kim dkk., 2022, Building entry loss measurements up to 61 dB in concrete structures, IEEE Antennas and Wireless Propagation Letters, DOI 10.1109/LAWP.2021.3123278.</li>
-  <li>Putri dan Sardjono, 2025, Wayfinding analysis at Uptown Mall Semarang, Nature National Academic Journal of Architecture, DOI 10.24252/nature.v12i2a3.</li>
-  <li>Republik Indonesia, 2022, Undang-Undang Nomor 27 Tahun 2022 tentang Pelindungan Data Pribadi.</li>
-  <li>Sampul, Waani, dan Wuisang, 2025, First-time visitor wayfinding time delay at Manado Town Square, JAMBURA Journal of Architecture, DOI 10.37905/jjoa.v7i1.33241.</li>
-  <li>StatCounter Global Stats, Oktober 2026, Mobile Operating System Market Share Indonesia.</li>
-  <li>Suryawati dkk., 2023, Indoor navigation research at Gedung Pascasarjana PENS Surabaya, IEEE IES 2023, DOI 10.1109/IES59143.2023.10242543.</li>
-  <li>Syarlianti dkk., 2023, Shopping center fire evacuation drill with 70 participants in Bandung, Journal of Asian Architecture and Building Engineering, DOI 10.1080/13467581.2022.2145213.</li>
+<p>ARAHIN menutup tiga <em>research gap</em>: digitasi <strong><em>Vision AI</em> berbantuan admin dari satu GeoJSON ke peta 2D dan 3D</strong>; akses <strong>tautan web serta <em>Voice AI</em> bebas tangga</strong>; dan <strong>rute <em>A*</em> luring serta mode angkat-tunduk</strong>. Posisi ini dipertahankan terhadap peniru maupun pembukaan ulang peta global lewat tiga lapis: alur vertikal khusus Kemenkes 2026 dan UU PDP tanpa iklan, tautan ruang langsung untuk WhatsApp antrean maupun pesanan gerai, serta <em>switching cost</em> dari dataset GeoJSON terverifikasi dan QR terpasang.</p>
+
+<h2 class="subbab">3.3 Batasan Ruang Lingkup <em>In-Scope</em> dan <em>Out-of-Scope</em></h2>
+<p><strong>Cakupan MVP 24 jam:</strong> portal unggah denah <em>Vision AI</em> beserta koreksi simpul admin, peta 2D/3D <em>MapLibre GL JS</em>, tautan ruang tersimpan di <em>cache</em> luring, <em>Voice AI</em> terikat katalog serta filter bebas tangga, kamera AR angkat-tunduk non-ARCore, tombol pindah lantai satu ketukan, analitik anonim, dan mode darurat. <strong>Di luar MVP:</strong> deteksi lantai otomatis tanpa interaksi, pelacakan langkah saat layar mati pada <strong>Aplikasi Mobile <em>Native</em> pascakompetisi</strong>, serta pemindaian papan penanda ruang otomatis sebagai opsi pasca-MVP.</p>
+
+<!-- ==================== BAB 4 ==================== -->
+<h1 class="bab">4. Implementasi AI</h1>
+
+<h2 class="subbab">4.1 Validasi Batas Kritis AI dan Algoritma Deterministik</h2>
+<p>Selaras dengan tema Hackvidia mengenai batas rasional kecerdasan buatan, tidak seluruh fungsi sistem diserahkan kepada model generatif; pembagian peran antara AI dan algoritma deterministik ditetapkan pada <strong>Tabel 3</strong>.</p>
+
+<div class="tbl-cap">Tabel 3. Validasi Batas Teknis Peran AI, Algoritma Deterministik, dan Di Luar Cakupan</div>
+<table class="data">
+  <thead>
+    <tr>
+      <th style="width: 26%;">Fungsi Sistem</th>
+      <th style="width: 24%;">Metode Terpilih</th>
+      <th class="center" style="width: 17%;">Status AI</th>
+      <th style="width: 33%;">Alasan Rekayasa <em>Human-Centered</em></th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Ekstraksi ruang, pintu, lift, dan tangga dari foto denah</td>
+      <td>Multimodal <em>Vision API</em> disertai verifikasi admin</td>
+      <td class="center"><span class="pill pill-biru">AI Esensial HITL</span></td>
+      <td>Format gambar denah beragam; verifikasi admin mencegah cacat geometri</td>
+    </tr>
+    <tr>
+      <td>Pemahaman ujaran bahasa Indonesia dan filter kursi roda</td>
+      <td><em>Voice AI</em> JSON terikat katalog <em>room_id</em></td>
+      <td class="center"><span class="pill pill-biru">AI Terbatas Katalog</span></td>
+      <td>Pengguna awam menyebut nama layanan; penguncian katalog mencegah halusinasi</td>
+    </tr>
+    <tr>
+      <td>Komputasi rute terpendek antarlantai dan jalur darurat</td>
+      <td>Algoritma graf <em>A*</em> lokal TypeScript</td>
+      <td class="center"><span class="pill pill-kunyit">Deterministik</span></td>
+      <td>Bebas halusinasi rute buntu, beroperasi luring, dan tanpa biaya inferensi</td>
+    </tr>
+    <tr>
+      <td><em>Rendering</em> peta 2D/3D, angkat-tunduk, dan pindah lantai</td>
+      <td><em>MapLibre GL JS</em>, orientasi web, satu ketukan</td>
+      <td class="center"><span class="pill pill-kunyit">Deterministik</span></td>
+      <td>Stabil pada ponsel terjangkau tanpa LiDAR maupun sensor barometer</td>
+    </tr>
+    <tr>
+      <td>Deteksi lantai otomatis murni dan pelacakan saat layar mati</td>
+      <td>Di luar MVP web; pelacakan latar ke aplikasi <em>native</em></td>
+      <td class="center"><span class="pill pill-beton">Di Luar Cakupan</span></td>
+      <td>Literatur menyimpulkan belum ada deteksi lantai bebas infrastruktur gedung yang stabil<sup class="cite-sup"><a class="cite" href="#ref-18">[18]</a></sup></td>
+    </tr>
+  </tbody>
+</table>
+
+<h2 class="subbab">4.2 Arsitektur Dua Pilar AI Inti</h2>
+<p>Dari pemilahan peran pada tabel tersebut, kecerdasan buatan difokuskan secara terukur pada dua pilar inti berikut:</p>
+<ol class="prose-list">
+  <li><strong>Pilar 1 <em>Computer Vision Floorplan Digitizer</em>:</strong> Foto denah dinormalisasi lalu diproses <strong>Gemini Flash Vision API seri 3.x</strong> atau <strong>Alibaba Qwen-VL</strong> lewat adaptor modular dengan estimasi di bawah Rp3.000 per lantai sekali ekstrak. Dalam 6 jam, model mengeluarkan JSON ketat skala 0 hingga 1000 berisi <em>field bbox</em> empat koordinat normalisasi, <em>centroid</em>, <em>label</em>, <em>type</em>, dan daftar sisi <em>edges</em>. Admin menetapkan satu garis skala meter untuk jarak koridor, lalu validator topologi graf menandai ruang terisolasi, label kosong, atau lift tak tertaut sebelum disetujui di editor <em>human-in-the-loop</em>. OCR aturan geometri serta pelatihan ulang YOLO atau Mask R-CNN ditolak karena gaya denah beragam dan butuh ribuan anotasi komersial.</li>
+  <li><strong>Pilar 2 <em>Voice AI Concierge</em> Terikat Katalog:</strong> Audio direkam memakai <em>MediaRecorder</em> dengan deteksi format otomatis termasuk <em>audio/mp4</em> iOS Safari ke <strong>Gemini Flash Multimodal Audio</strong>, dengan <em>timeout</em> 4 detik dan estimasi sekitar Rp15 per kueri sehingga 1.000 kueri setara Rp15.000 dan 3.000 kueri Rp45.000. <em>Web Speech API</em> ditolak karena kurang stabil di iOS Safari dan logat lokal. Keluaran dikunci pada skema JSON <em>room_id</em>, <em>avoid_stairs</em>, <em>status</em> cocok atau ditolak, <em>fallback_ids</em>, serta <em>reply_text</em> yang dibacakan sintesis suara lokal <em>speechSynthesis</em>, atau beralih ke pencarian teks lokal saat luring. Selaras Pasal 56 UU PDP<sup class="cite-sup"><a class="cite" href="#ref-5">[5]</a></sup>, mikrofon aktif setelah persetujuan eksplisit ke API berbayar <em>zero-data-retention</em>, rekaman dihapus seketika, dan migrasi ke model lokal <em>self-hosted</em> di Indonesia disiapkan saat skala membesar.</li>
 </ol>
 
-<!-- LAMPIRAN WIREFRAME LOW-FIDELITY (DI LUAR KUOTA 10 HALAMAN TEKS) -->
-<section class="appendix">
-  <h1 class="bab first">Lampiran: Wireframe Low-Fidelity ARAHIN</h1>
-  <p>Sketsa kerangka antarmuka berikut menggambarkan alur utama pengunjung dari membuka tautan hingga tiba di lokasi tujuan, alur verifikasi denah pengelola, serta mode pendukung jalur keluar darurat sesuai ketentuan <em>wireframe low-fidelity</em> Hackvidia 11.0.</p>
-  <img class="wf-img" src="../assets/wireframes/wireframe-01-alur-pengunjung.png" alt="Wireframe Low-Fidelity Alur Utama Pengunjung ARAHIN" />
-  <div class="wf-caption">Lampiran 1. Wireframe Low-Fidelity Layar 1 hingga 4: Akses tautan tanpa instalasi, pencarian Voice AI, peta spasial 2D/3D, dan kamera AR layar terbelah.</div>
-  <img class="wf-img" src="../assets/wireframes/wireframe-02-pengelola-dan-darurat.png" alt="Wireframe Low-Fidelity Transisi Lantai, Pengelola, dan Darurat ARAHIN" />
-  <div class="wf-caption">Lampiran 2. Wireframe Low-Fidelity Layar 5 hingga 8: Mode peta penuh hemat daya dan pindah lantai, konfirmasi tiba di tujuan, portal pengelola Vision AI, dan mode pendukung jalur keluar darurat.</div>
-</section>
+<h2 class="subbab">4.3 Alur Sistem <em>End-to-End</em> dan Kendali Pengaman</h2>
+
+<!-- GAMBAR 2: DIAGRAM ARSITEKTUR HIBRIDA END-TO-END IDENTIK POLA FIGURE 4.1 OVERSEAS -->
+<div class="fig-box">
+  <svg viewBox="0 0 500 264" xmlns="http://www.w3.org/2000/svg" font-family="Plus Jakarta Sans, sans-serif">
+    <defs>
+      <marker id="arrOv" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="5.5" markerHeight="5.5" orient="auto">
+        <path d="M0 1 L7 4 L0 7 Z" fill="#334155"/>
+      </marker>
+      <marker id="arrGrn" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="5.0" markerHeight="5.0" orient="auto">
+        <path d="M0 1 L7 4 L0 7 Z" fill="#15803D"/>
+      </marker>
+    </defs>
+
+    <!-- Dashed Server Group Container (transparent split-top path, no opaque mask rect) -->
+    <path d="M 232 14 H 484 A 10 10 0 0 1 494 24 V 166 A 10 10 0 0 1 484 176 H 104 A 10 10 0 0 1 94 166 V 24 A 10 10 0 0 1 104 14 H 107" fill="none" stroke="#64748B" stroke-width="1.15" stroke-dasharray="4 3"/>
+    <text x="111" y="15.5" fill="#475569" font-size="8.0" font-weight="600">Berjalan di server &amp; cloud</text>
+    <g transform="translate(215, 6)" fill="none" stroke="#64748B" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M9.5 10H3.5a2.5 2.5 0 0 1-.4-4.96 3.5 3.5 0 0 1 6.72-.94A2.2 2.2 0 0 1 9.5 10Z"/>
+    </g>
+
+    <!-- Left Top Card: Peramban Pengunjung -->
+    <rect x="4" y="26" width="80" height="84" rx="9" fill="none" stroke="#1D5B9E" stroke-width="1.4"/>
+    <text x="12" y="42" fill="#0F172A" font-size="9.0" font-weight="700">Peramban</text>
+    <text x="12" y="56" fill="#334155" font-size="7.5">Next.js PWA.</text>
+    <text x="12" y="68" fill="#334155" font-size="7.5">Tanpa unduh;</text>
+    <text x="12" y="80" fill="#334155" font-size="7.5">cache IndexedDB.</text>
+    <g transform="translate(64, 90)" fill="none" stroke="#1D5B9E" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round">
+      <rect x="1.5" y="2" width="12" height="8.5" rx="1.2"/>
+      <line x1="5" y1="13" x2="10" y2="13"/><line x1="7.5" y1="10.5" x2="7.5" y2="13"/>
+    </g>
+
+    <!-- Left Bottom Card: Mode Darurat Luring (aligned beside bottom visitor bar, leaving middle channel clean) -->
+    <rect x="4" y="189" width="80" height="70" rx="9" fill="none" stroke="#15803D" stroke-width="1.4"/>
+    <text x="12" y="204" fill="#0F172A" font-size="8.6" font-weight="700">Jalur Darurat</text>
+    <rect x="12" y="209" width="54" height="12.5" rx="3.5" fill="#DCFCE7" fill-opacity="0.7" stroke="#15803D" stroke-width="0.75"/>
+    <text x="39" y="217.8" fill="#166534" font-size="6.8" font-weight="700" text-anchor="middle">Blokir Lift</text>
+    <text x="12" y="233.5" fill="#334155" font-size="7.4">SSE &amp; tombol</text>
+    <text x="12" y="244" fill="#334155" font-size="7.4">tangga luring.</text>
+    <g transform="translate(64, 241)" fill="none" stroke="#15803D" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M7 1.5 12 3.5v4c0 3-2.1 5.2-5 6-2.9-.8-5-3-5-6v-4L7 1.5Z"/>
+    </g>
+
+    <!-- Flow Arrow Left -> Server -->
+    <line x1="84" y1="64" x2="103" y2="64" stroke="#334155" stroke-width="1.3" marker-end="url(#arrOv)"/>
+
+    <!-- Server Row 1 Box 1: Portal & API -->
+    <rect x="105" y="26" width="114" height="72" rx="9" fill="none" stroke="#15803D" stroke-width="1.4"/>
+    <text x="114" y="42" fill="#0F172A" font-size="8.9" font-weight="700">Server Portal</text>
+    <text x="114" y="55.5" fill="#334155" font-size="7.5">Normalisasi denah; proksi</text>
+    <text x="114" y="67.5" fill="#334155" font-size="7.5">suara ke Gemini Audio;</text>
+    <text x="114" y="79.5" fill="#334155" font-size="7.5">siaran SSE; hapus audio.</text>
+    <g transform="translate(199, 79)" fill="none" stroke="#15803D" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round">
+      <rect x="2" y="2" width="11" height="4.5" rx="1"/><rect x="2" y="8" width="11" height="4.5" rx="1"/>
+      <line x1="4.5" y1="4.2" x2="4.51" y2="4.2"/><line x1="4.5" y1="10.2" x2="4.51" y2="10.2"/>
+    </g>
+
+    <line x1="219" y1="62" x2="230" y2="62" stroke="#334155" stroke-width="1.3" marker-end="url(#arrOv)"/>
+
+    <!-- Server Row 1 Box 2: Gemini Vision -->
+    <rect x="232" y="26" width="122" height="72" rx="9" fill="none" stroke="#15803D" stroke-width="1.4"/>
+    <text x="241" y="42" fill="#0F172A" font-size="8.9" font-weight="700">Ekstraksi Vision</text>
+    <text x="241" y="55.5" fill="#334155" font-size="7.5">Gemini Flash Vision.</text>
+    <text x="241" y="67.5" fill="#334155" font-size="7.5">Ekstrak kotak 0 s.d. 1000,</text>
+    <text x="241" y="79.5" fill="#334155" font-size="7.5">pintu, lift, dan tangga.</text>
+    <g transform="translate(334, 79)" fill="none" stroke="#15803D" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M2 5V3.5A1.5 1.5 0 0 1 3.5 2H5"/><path d="M10 2h1.5A1.5 1.5 0 0 1 13 3.5V5"/>
+      <path d="M13 10v1.5a1.5 1.5 0 0 1-1.5 1.5H10"/><path d="M5 13H3.5A1.5 1.5 0 0 1 2 11.5V10"/>
+      <line x1="4.5" y1="7.5" x2="10.5" y2="7.5"/>
+    </g>
+
+    <line x1="354" y1="62" x2="365" y2="62" stroke="#334155" stroke-width="1.3" marker-end="url(#arrOv)"/>
+
+    <!-- Server Row 1 Box 3: HITL Verification (Solid Guardrail Pill like Overseas Rules Engine) -->
+    <rect x="367" y="26" width="117" height="72" rx="9" fill="none" stroke="#B45309" stroke-width="1.4"/>
+    <text x="376" y="41" fill="#0F172A" font-size="8.8" font-weight="700">Gerbang HITL</text>
+    <rect x="376" y="46.5" width="84" height="13.5" rx="3.5" fill="#C27803"/>
+    <text x="418" y="55.8" fill="#FFFFFF" font-size="6.9" font-weight="700" text-anchor="middle">Wajib Koreksi Admin</text>
+    <text x="376" y="71.5" fill="#334155" font-size="7.5">Sesuaikan simpul bergeser;</text>
+    <text x="376" y="83" fill="#334155" font-size="7.5">cegah cacat geometri.</text>
+    <g transform="translate(465, 80)" fill="none" stroke="#B45309" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M1.5 7.5S4 3.5 7.5 3.5 13.5 7.5 13.5 7.5 11 11.5 7.5 11.5 1.5 7.5 1.5 7.5Z"/>
+      <circle cx="7.5" cy="7.5" r="2"/>
+    </g>
+
+    <!-- Server Row 2 Box 1: Supabase GeoJSON Dataset -->
+    <rect x="105" y="108" width="188" height="60" rx="9" fill="none" stroke="#475569" stroke-width="1.35"/>
+    <text x="114" y="123" fill="#0F172A" font-size="8.8" font-weight="700">Dataset GeoJSON &amp; Katalog</text>
+    <text x="114" y="137" fill="#334155" font-size="7.5">GeoJSON 5 lt 150 s.d. 400 KB;</text>
+    <text x="114" y="149.5" fill="#334155" font-size="7.5">kunci skema room_id cegah halusinasi.</text>
+    <g transform="translate(274, 150)" fill="none" stroke="#475569" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round">
+      <ellipse cx="7" cy="3.5" rx="5" ry="2"/>
+      <path d="M2 3.5v4c0 1.1 2.2 2 5 2s5-.9 5-2v-4"/>
+      <path d="M2 7.5v4c0 1.1 2.2 2 5 2s5-.9 5-2v-4"/>
+    </g>
+
+    <!-- Server Row 2 Box 2: Log Anonim UU PDP -->
+    <rect x="304" y="108" width="180" height="60" rx="9" fill="none" stroke="#475569" stroke-width="1.35"/>
+    <text x="313" y="123" fill="#0F172A" font-size="8.8" font-weight="700">Analitik Anonim UU PDP</text>
+    <text x="313" y="137" fill="#334155" font-size="7.5">Hitung agregat tujuan per room_id;</text>
+    <text x="313" y="149.5" fill="#334155" font-size="7.5">tanpa login, tanpa simpan video wajah.</text>
+    <g transform="translate(465, 150)" fill="none" stroke="#475569" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round">
+      <rect x="2.5" y="6.5" width="9" height="6.5" rx="1.2"/>
+      <path d="M4.5 6.5V4.5a2.5 2.5 0 0 1 5 0v2"/>
+    </g>
+
+    <!-- Orthogonal Flow Arrows connecting Server Row 1 -> Row 2 -> Client Layer -> Peramban -->
+    <path d="M425 98 L425 103 L199 103 L199 106" stroke="#334155" stroke-width="1.2" fill="none" marker-end="url(#arrOv)"/>
+    <path d="M199 168 L199 187" stroke="#334155" stroke-width="1.3" fill="none" marker-end="url(#arrOv)"/>
+    <text x="206" y="183" fill="#475569" font-size="7.1" font-weight="600">peta &amp; katalog</text>
+    <path d="M394 189 L394 170" stroke="#475569" stroke-width="1.2" stroke-dasharray="3 2" fill="none" marker-end="url(#arrOv)"/>
+    <text x="401" y="183" fill="#475569" font-size="6.9" font-weight="600">log agregat</text>
+    <path d="M105 86 L89 86 L89 199 L85 199" stroke="#15803D" stroke-width="1.15" stroke-dasharray="2.5 2" fill="none" marker-end="url(#arrGrn)"/>
+    <text x="86" y="172" fill="#166534" font-size="6.1" font-weight="700" text-anchor="end">SSE</text>
+    <line x1="84" y1="224" x2="92" y2="224" stroke="#15803D" stroke-width="1.3" stroke-dasharray="2.5 2" marker-end="url(#arrOv)"/>
+    <path d="M106 189 L106 181 L20 181 L20 112" stroke="#334155" stroke-width="1.25" fill="none" marker-end="url(#arrOv)"/>
+    <text x="27" y="139" fill="#475569" font-size="6.9" font-weight="500">paket peta</text>
+    <text x="27" y="149" fill="#475569" font-size="6.9" font-weight="500">dimuat</text>
+    <text x="27" y="159" fill="#475569" font-size="6.9" font-weight="500">ke peramban</text>
+
+    <!-- Bottom Full-Width Visitor Runtime Layer (Exact Overseas AI Layer Style, Transparent) -->
+    <rect x="94" y="189" width="400" height="70" rx="10" fill="none" stroke="#1D5B9E" stroke-width="1.45"/>
+    <text x="105" y="205" fill="#0F172A" font-size="8.9" font-weight="700">Lapisan Eksekusi Pengunjung: Voice AI Terkunci &amp; Mesin Rute Luring</text>
+
+    <circle cx="110" cy="218" r="1.7" fill="#1D5B9E"/><text x="116" y="220.5" fill="#475569" font-size="7.5">Tahap 1</text>
+    <rect x="160" y="211" width="90" height="15" rx="3.5" fill="none" stroke="#94A3B8" stroke-width="0.75"/>
+    <text x="205" y="221" fill="#0F172A" font-size="7.2" font-weight="600" text-anchor="middle">Suara Proksi API</text>
+    <rect x="256" y="211" width="76" height="15" rx="3.5" fill="none" stroke="#94A3B8" stroke-width="0.75"/>
+    <text x="294" y="221" fill="#0F172A" font-size="7.3" font-weight="600" text-anchor="middle">Filter Lift</text>
+
+    <circle cx="110" cy="234" r="1.7" fill="#1D5B9E"/><text x="116" y="236.5" fill="#475569" font-size="7.5">Tahap 2</text>
+    <rect x="160" y="228" width="90" height="15" rx="3.5" fill="#FFFBEB" fill-opacity="0.7" stroke="#B45309" stroke-width="0.8"/>
+    <text x="205" y="238" fill="#92400E" font-size="7.3" font-weight="700" text-anchor="middle">Mesin A* Luring</text>
+    <rect x="256" y="228" width="92" height="15" rx="3.5" fill="none" stroke="#94A3B8" stroke-width="0.75"/>
+    <text x="302" y="238" fill="#0F172A" font-size="7.3" font-weight="600" text-anchor="middle">MapLibre 2D/3D</text>
+    <rect x="354" y="228" width="112" height="15" rx="3.5" fill="none" stroke="#94A3B8" stroke-width="0.75"/>
+    <text x="410" y="238" fill="#0F172A" font-size="7.3" font-weight="600" text-anchor="middle">AR Angkat-Tunduk</text>
+
+    <text x="105" y="253" fill="#1D5B9E" font-size="7.3" font-weight="600">AI hanya memetakan ucapan ke room_id; algoritma A* lokal menentukan rute bebas halusinasi.</text>
+    <g transform="translate(473, 240)" fill="none" stroke="#1D5B9E" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M7.5 1.5 9 5.5l4 1.5-4 1.5-1.5 4-1.5-4-4-1.5 4-1.5Z"/>
+    </g>
+  </svg>
+  <div class="fig-cap"><strong>Gambar 2.</strong> Diagram arsitektur hibrida <em>end-to-end</em> ARAHIN memisahkan pemrosesan <em>Vision</em> dan <em>Voice AI</em> dari mesin graf <em>A*</em> luring.</div>
+</div>
+
+<p>Kendali pengaman berlapis menjaga navigasi dasar tetap aktif bila AI gagal: validasi skema ketat menolak <em>room_id</em> tak terdaftar sebelum mesin <em>A*</em>, dan saat AI lambat atau sinyal putus peta luring, pencarian teks, serta jalur darurat tetap berjalan.</p>
+<p><strong>Model posisi dan batas akurasi.</strong> Tanpa GPS, <em>beacon</em>, maupun barometer, posisi diestimasi dari titik awal tautan atau QR, orientasi peramban, dan langkah saat layar aktif, diselaraskan ke jalur koridor serta dikalibrasi lewat tombol patokan fisik. Akurasi dibatasi pada tingkat segmen koridor dan patokan ruang, bukan meter; tanpa sensor, penanda manual tetap memandu.</p>
+
+<!-- ==================== BAB 5 ==================== -->
+<h1 class="bab">5. Desain UX dan <em>Wireframe</em></h1>
+
+<h2 class="subbab">5.1 Prinsip Desain Inklusif dan Skenario Perjalanan Pengguna</h2>
+<p>Antarmuka ARAHIN mengutamakan keterbacaan rambu publik dengan kontras WCAG AA 4,5 banding 1, bidang sentuh minimal 44 piksel, label <em>ARIA live region</em> untuk <em>screen reader</em>, serta mode angkat-tunduk guna menekan kelelahan lengan<sup class="cite-sup"><a class="cite" href="#ref-13">[13]</a></sup>. Jika izin kamera atau mikrofon ditolak, alur otomatis beralih ke pencarian teks lokal dan peta 2D luring tanpa memutus panduan bagi pasien, tamu baru, maupun kurir gerai. Perjalanan pengguna dirangkum pada <strong>Tabel 4</strong>, dengan delapan <em>wireframe</em> konseptual praimplementasi pada <strong>Lampiran 1 dan 2</strong>.</p>
+
+<h2 class="subbab">5.2 Pemetaan 8 Layar <em>Wireframe Low-Fidelity</em></h2>
+
+<div class="tbl-cap">Tabel 4. Ringkasan Perjalanan <em>As-Is vs To-Be</em> dan Peta 8 Layar <em>Wireframe Low-Fidelity</em></div>
+<table class="data">
+  <thead>
+    <tr>
+      <th style="width: 17%;">Layar</th>
+      <th style="width: 24%;">Kondisi <em>As-Is</em></th>
+      <th style="width: 33%;">Alur <em>To-Be</em> dengan ARAHIN</th>
+      <th style="width: 26%;">Prinsip Inklusif</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Layar 1 Tautan</td>
+      <td>Kendala unduh aplikasi saat GPS terputus</td>
+      <td>Akses tautan web atau QR, <em>cache</em> luring, titik mulai</td>
+      <td>Tanpa instalasi; sentuh 44 px; Lampiran 1</td>
+    </tr>
+    <tr>
+      <td>Layar 2 <em>Voice AI</em></td>
+      <td>Lansia kesulitan mengetik nama poli</td>
+      <td>Aktifkan mikrofon, ucapkan tujuan, filter lift</td>
+      <td>WCAG AA 4,5:1; balasan audio; Lampiran 1</td>
+    </tr>
+    <tr>
+      <td>Layar 3 Peta 2D/3D</td>
+      <td>Awam kesulitan membaca denah teknis</td>
+      <td>Pratinjau rute <em>A*</em> 2D dan ekstrusi 3D</td>
+      <td>Menurunkan beban kognitif; Lampiran 1</td>
+    </tr>
+    <tr>
+      <td>Layar 4 Kamera AR</td>
+      <td>Kebingungan arah di persimpangan</td>
+      <td>Angkat ponsel ikuti panah dan peta mini</td>
+      <td>Non-ARCore; pindai pasca-MVP; Lampiran 1</td>
+    </tr>
+    <tr>
+      <td>Layar 5 Lantai</td>
+      <td>Kelelahan lengan; ponsel nonbarometer</td>
+      <td>Tundukkan ponsel; satu ketukan ganti lantai</td>
+      <td>Tekan NASA-TLX 51,48<sup class="cite-sup"><a class="cite" href="#ref-13">[13]</a></sup>; Lampiran 2</td>
+    </tr>
+    <tr>
+      <td>Layar 6 Tiba</td>
+      <td>Keraguan mengenali pintu tujuan</td>
+      <td>Konfirmasi tiba, fasilitas, bagikan tautan</td>
+      <td>Tekan kecemasan orientasi; Lampiran 2</td>
+    </tr>
+    <tr>
+      <td>Layar 7 Pengelola</td>
+      <td>Digitasi manual lambat atau mahal</td>
+      <td>Unggah denah, cek <em>Vision AI</em>, QR, log</td>
+      <td>Verifikasi HITL dan UU PDP<sup class="cite-sup"><a class="cite" href="#ref-5">[5]</a></sup>; Lampiran 2</td>
+    </tr>
+    <tr>
+      <td>Layar 8 Darurat</td>
+      <td>Pengunjung berisiko memilih lift</td>
+      <td>Kontras tinggi blokir lift, rute ke tangga</td>
+      <td>Dukungan keselamatan luring; Lampiran 2</td>
+    </tr>
+  </tbody>
+</table>
+
+<!-- ==================== BAB 6 ==================== -->
+<h1 class="bab">6. Rencana Data</h1>
+
+<h2 class="subbab">6.1 Sumber Data Bersih dan Kepatuhan Lisensi</h2>
+<p>Demi kepatuhan lisensi terbuka dan kelayakan komersial, ARAHIN tidak melatih ulang model memakai himpunan data nonkomersial. Data bersumber dari tiga jalur bersih: <strong>denah pihak pertama pengelola</strong>, <strong>denah uji sintetis terbuka buatan tim</strong>, serta <strong>API model <em>pretrained</em> resmi</strong> seperti Gemini Flash atau Qwen DashScope.</p>
+
+<h2 class="subbab">6.2 Prapemrosesan HITL, <em>Cache</em> Luring, dan Privasi UU PDP</h2>
+<p>Ketiga sumber diolah berurutan sebelum dimuat ke perangkat pengunjung. Gambar denah dinormalisasi, diekstrak ke draf koordinat, dan disetujui admin sebelum diterbitkan sebagai paket GeoJSON 5 lantai 150 hingga 400 KB di <em>IndexedDB</em>. Patuh <strong>UU Nomor 27 Tahun 2022 tentang Pelindungan Data Pribadi</strong><sup class="cite-sup"><a class="cite" href="#ref-5">[5]</a></sup>, umpan kamera AR diproses lokal tanpa penyimpanan video wajah, pengunjung masuk tanpa akun, dan portal hanya mencatat agregat anonim per <em>room_id</em> sesuai alur <strong>Gambar 3</strong>.</p>
+<h2 class="subbab">6.3 Evaluasi Kualitas Data dan Model</h2>
+<p>Secara objektif, <em>Vision AI</em> dievaluasi pada 20 denah uji, yakni 10 sintetis tim dan 10 mitra, menargetkan presisi serta <em>recall</em> kotak batas ruang minimal 80 persen pada IoU 0,5, keterhubungan koridor 90 persen, dan koreksi admin di bawah 8 menit per lantai. Sementara itu, <em>Voice AI</em> diuji pada 100 ujaran beragam logat menargetkan akurasi <em>room_id</em> minimal 92 persen dan penolakan tepat 95 persen; anomali dari validator topologi graf dan kelengkapan label ditandai di editor admin sebelum terbit.</p>
+
+<!-- GAMBAR 3: SIKLUS TATA KELOLA DATA & UU PDP IDENTIK POLA FIGURE 4.2 OVERSEAS -->
+<div class="fig-box">
+  <svg viewBox="0 0 500 218" style="width: 61%;" xmlns="http://www.w3.org/2000/svg" font-family="Plus Jakarta Sans, sans-serif">
+    <defs>
+      <marker id="arrP" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="5.5" markerHeight="5.5" orient="auto">
+        <path d="M0 1 L7 4 L0 7 Z" fill="#334155"/>
+      </marker>
+    </defs>
+
+    <!-- Transparent Dashed Container -->
+    <rect x="4" y="4" width="492" height="166" rx="12" fill="none" stroke="#CBD5E1" stroke-width="1.1" stroke-dasharray="4 3"/>
+
+    <!-- Card 1 (Top Left) -->
+    <rect x="14" y="14" width="144" height="72" rx="9" fill="none" stroke="#1D5B9E" stroke-width="1.4"/>
+    <circle cx="27" cy="27" r="6.5" fill="#0F294A"/>
+    <text x="27" y="29.8" fill="#FFFFFF" font-size="7.3" font-weight="700" text-anchor="middle">1</text>
+    <text x="38" y="29.8" fill="#0F172A" font-size="8.6" font-weight="700">Denah Pihak Pertama</text>
+    <text x="22" y="44" fill="#334155" font-size="7.4">Sumber resmi pengelola &amp;</text>
+    <text x="22" y="55" fill="#334155" font-size="7.4">denah uji sintetis terbuka;</text>
+    <text x="22" y="66" fill="#334155" font-size="7.4">patuh aset komersial.</text>
+    <g transform="translate(138, 66)" fill="none" stroke="#1D5B9E" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round">
+      <circle cx="7" cy="7" r="5.5"/>
+      <ellipse cx="7" cy="7" rx="2.4" ry="5.5"/>
+      <line x1="1.8" y1="7" x2="12.2" y2="7"/>
+    </g>
+
+    <line x1="158" y1="50" x2="174" y2="50" stroke="#334155" stroke-width="1.3" marker-end="url(#arrP)"/>
+
+    <!-- Card 2 (Top Mid) -->
+    <rect x="176" y="14" width="148" height="72" rx="9" fill="none" stroke="#1D5B9E" stroke-width="1.4"/>
+    <circle cx="189" cy="27" r="6.5" fill="#0F294A"/>
+    <text x="189" y="29.8" fill="#FFFFFF" font-size="7.3" font-weight="700" text-anchor="middle">2</text>
+    <text x="200" y="29.8" fill="#0F172A" font-size="8.6" font-weight="700">Normalisasi &amp; HITL</text>
+    <rect x="184" y="36" width="84" height="12.5" rx="3.5" fill="none" stroke="#94A3B8" stroke-width="0.7"/>
+    <text x="226" y="44.8" fill="#334155" font-size="6.8" font-weight="600" text-anchor="middle">Vision AI + Cek Admin</text>
+    <text x="184" y="60" fill="#334155" font-size="7.4">Koreksi simpul pintu &amp; lift</text>
+    <text x="184" y="71" fill="#334155" font-size="7.4">sebelum GeoJSON terbit.</text>
+    <g transform="translate(304, 66)" fill="none" stroke="#1D5B9E" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M12.5 7a5.5 5.5 0 0 1-9.4 3.9"/><path d="M1.5 7a5.5 5.5 0 0 1 9.4-3.9"/>
+      <polyline points="3.5 13 3.1 10.9 5.2 10.5"/>
+    </g>
+
+    <line x1="324" y1="50" x2="340" y2="50" stroke="#334155" stroke-width="1.3" marker-end="url(#arrP)"/>
+
+    <!-- Card 3 (Top Right) -->
+    <rect x="342" y="14" width="144" height="72" rx="9" fill="none" stroke="#475569" stroke-width="1.4"/>
+    <circle cx="355" cy="27" r="6.5" fill="#0F294A"/>
+    <text x="355" y="29.8" fill="#FFFFFF" font-size="7.3" font-weight="700" text-anchor="middle">3</text>
+    <text x="366" y="29.8" fill="#0F172A" font-size="8.6" font-weight="700">Cache IndexedDB</text>
+    <text x="350" y="44" fill="#334155" font-size="7.1">GeoJSON 5 lt 150 s.d. 400 KB</text>
+    <text x="350" y="55" fill="#334155" font-size="7.4">disimpan di peramban;</text>
+    <text x="350" y="66" fill="#334155" font-size="7.4">peta beroperasi luring.</text>
+    <g transform="translate(466, 66)" fill="none" stroke="#475569" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round">
+      <ellipse cx="7" cy="3.5" rx="5" ry="2"/>
+      <path d="M2 3.5v4c0 1.1 2.2 2 5 2s5-.9 5-2v-4"/>
+      <path d="M2 7.5v4c0 1.1 2.2 2 5 2s5-.9 5-2v-4"/>
+    </g>
+
+    <!-- Down Arrow Right -> Bottom Row -->
+    <line x1="414" y1="86" x2="414" y2="97" stroke="#334155" stroke-width="1.3" marker-end="url(#arrP)"/>
+
+    <!-- Card 4 (Bottom Right) -->
+    <rect x="266" y="99" width="194" height="63" rx="9" fill="none" stroke="#15803D" stroke-width="1.4"/>
+    <circle cx="279" cy="112" r="6.5" fill="#0F294A"/>
+    <text x="279" y="114.8" fill="#FFFFFF" font-size="7.3" font-weight="700" text-anchor="middle">4</text>
+    <text x="290" y="114.8" fill="#0F172A" font-size="8.6" font-weight="700">Kamera AR Lokal 100%</text>
+    <text x="274" y="129" fill="#334155" font-size="7.4">Umpan video tidak pernah keluar ponsel;</text>
+    <text x="274" y="140.5" fill="#334155" font-size="7.4">nol unggah wajah bagi pasien RS.</text>
+    <g transform="translate(440, 143)" fill="none" stroke="#15803D" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M7 1.5 12 3.5v4c0 3-2.1 5.2-5 6-2.9-.8-5-3-5-6v-4L7 1.5Z"/>
+      <polyline points="5 7.5 6.6 9 9.5 6"/>
+    </g>
+
+    <!-- Arrow Left from 4 -> 5 -->
+    <line x1="266" y1="130" x2="246" y2="130" stroke="#334155" stroke-width="1.3" marker-end="url(#arrP)"/>
+
+    <!-- Card 5 (Bottom Left) -->
+    <rect x="44" y="99" width="198" height="63" rx="9" fill="none" stroke="#15803D" stroke-width="1.4"/>
+    <circle cx="57" cy="112" r="6.5" fill="#0F294A"/>
+    <text x="57" y="114.8" fill="#FFFFFF" font-size="7.3" font-weight="700" text-anchor="middle">5</text>
+    <text x="68" y="114.8" fill="#0F172A" font-size="8.6" font-weight="700">Suara &amp; Agregat Anonim</text>
+    <text x="52" y="128" fill="#334155" font-size="7.4">Audio ke API zero-retention,</text>
+    <text x="52" y="139" fill="#334155" font-size="7.4">dihapus; log hanya agregat.</text>
+    <rect x="52" y="144" width="66" height="12" rx="3.5" fill="#F0FDF4" fill-opacity="0.7" stroke="#15803D" stroke-width="0.7"/>
+    <text x="85" y="152.4" fill="#166534" font-size="6.7" font-weight="700" text-anchor="middle">Selaras UU PDP</text>
+    <g transform="translate(222, 143)" fill="none" stroke="#15803D" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round">
+      <circle cx="7" cy="7" r="5.5"/><polyline points="4.5 7 6.3 8.8 9.8 5.2"/>
+    </g>
+
+    <!-- Loop Back Arrow to 1 -->
+    <path d="M44 130 L24 130 L24 88" stroke="#334155" stroke-width="1.2" fill="none" marker-end="url(#arrP)"/>
+    <text x="31" y="96" fill="#475569" font-size="6.9" font-weight="600">revisi denah</text>
+
+    <!-- Bottom Guardrail Banner (Translucent amber highlight) -->
+    <rect x="4" y="176" width="492" height="38" rx="9" fill="#FFFBEB" fill-opacity="0.55" stroke="#B45309" stroke-width="1.35"/>
+    <text x="14" y="189.5" fill="#0F172A" font-size="8.4" font-weight="700">Gerbang Privasi Sebelum Tautan Aktif</text>
+    <text x="14" y="200.5" fill="#334155" font-size="7.3">Pengunjung masuk tanpa akun, nama, maupun telepon; pelacakan individu lintas gedung ditolak secara sistem.</text>
+    <rect x="414" y="180" width="72" height="12.5" rx="3.5" fill="#FEF3C7" fill-opacity="0.75" stroke="#B45309" stroke-width="0.7"/>
+    <text x="450" y="188.6" fill="#92400E" font-size="6.8" font-weight="700" text-anchor="middle">Tanpa Akun</text>
+    <g transform="translate(476, 197)" fill="none" stroke="#B45309" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M7 1.5 13 12H1L7 1.5Z"/>
+      <line x1="7" y1="5.5" x2="7" y2="8.2"/><line x1="7" y1="10" x2="7.01" y2="10"/>
+    </g>
+  </svg>
+  <div class="fig-cap"><strong>Gambar 3.</strong> Siklus tata kelola data lima tahap, gerbang verifikasi HITL, dan kepatuhan privasi UU PDP 2022<sup class="cite-sup"><a class="cite" href="#ref-5">[5]</a></sup>.</div>
+</div>
+
+<!-- ==================== BAB 7 ==================== -->
+<h1 class="bab">7. Rancangan Implementasi, Dampak, dan Keberlanjutan</h1>
+
+<h2 class="subbab">7.1 Arsitektur Eksekusi 24 Jam <em>Hacking Day</em> dan Mitigasi Lintas OS</h2>
+<p>Bertumpu pada tata kelola data tersebut, satu basis kode Next.js, <em>MapLibre GL JS</em>, dan Supabase memungkinkan prototipe diselesaikan dalam <strong>24 jam <em>Hacking Day</em></strong> sesuai <strong>Gambar 4</strong>. Tiga keputusan menjaga keandalan lintas Android dan iOS Safari: siaran darurat memakai <strong><em>WebSocket</em> atau <em>Server-Sent Events</em></strong> serta tombol pemicu luring menggantikan notifikasi <em>push</em> yang diblokir iOS; izin orientasi iOS dipicu saat mengetuk <em>Buka Kamera AR</em>; serta <strong>Aplikasi Mobile <em>Native</em></strong> dijadwalkan pascakompetisi bagi gedung yang memerlukan pelacakan langkah latar belakang.</p>
+
+<!-- GAMBAR 4: LINIMASA U-SNAKE 2 BARIS IDENTIK POLA FIGURE 3.1 OVERSEAS -->
+<div class="fig-box">
+  <svg viewBox="0 0 500 212" xmlns="http://www.w3.org/2000/svg" font-family="Plus Jakarta Sans, sans-serif">
+    <defs>
+      <marker id="arrT" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="5.5" markerHeight="5.5" orient="auto">
+        <path d="M0 1 L7 4 L0 7 Z" fill="#334155"/>
+      </marker>
+    </defs>
+
+    <!-- Transparent Dashed Container -->
+    <rect x="4" y="4" width="492" height="204" rx="12" fill="none" stroke="#CBD5E1" stroke-width="1.1" stroke-dasharray="4 3"/>
+
+    <!-- Top Row: Start Dark Anchor -> CP1 -> CP2 -> CP3 -->
+    <rect x="14" y="14" width="76" height="78" rx="9" fill="#0F294A"/>
+    <g transform="translate(45, 24)" fill="none" stroke="#FFFFFF" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round">
+      <circle cx="7" cy="7" r="5.5"/><polyline points="7 4 7 7 9.2 8.2"/>
+    </g>
+    <text x="52" y="52" fill="#FFFFFF" font-size="8.4" font-weight="700" text-anchor="middle">Karantina</text>
+    <text x="52" y="64" fill="#FFFFFF" font-size="8.4" font-weight="700" text-anchor="middle">24 Jam</text>
+    <text x="52" y="77" fill="#CBD5E1" font-size="7.1" text-anchor="middle">Nol pra-kode</text>
+
+    <line x1="90" y1="53" x2="104" y2="53" stroke="#334155" stroke-width="1.3" marker-end="url(#arrT)"/>
+
+    <!-- CP 1 -->
+    <rect x="106" y="14" width="114" height="78" rx="9" fill="none" stroke="#1D5B9E" stroke-width="1.4"/>
+    <circle cx="119" cy="27" r="6.5" fill="#0F294A"/>
+    <text x="119" y="29.8" fill="#FFFFFF" font-size="7.3" font-weight="700" text-anchor="middle">1</text>
+    <text x="130" y="29.8" fill="#0F172A" font-size="8.6" font-weight="700">CP1 Jam 0-6</text>
+    <text x="114" y="44" fill="#334155" font-size="7.4">Monorepo Next.js,</text>
+    <text x="114" y="55.5" fill="#334155" font-size="7.4">Vision AI 0-1000 &amp;</text>
+    <text x="114" y="67" fill="#334155" font-size="7.4">editor admin HITL.</text>
+    <g transform="translate(200, 72)" fill="none" stroke="#1D5B9E" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M9.5 2.5a1.5 1.5 0 0 1 2.1 2.1L5 11.2 2.5 11.8 3.1 9.3Z"/>
+    </g>
+
+    <line x1="220" y1="53" x2="234" y2="53" stroke="#334155" stroke-width="1.3" marker-end="url(#arrT)"/>
+
+    <!-- CP 2 -->
+    <rect x="236" y="14" width="118" height="78" rx="9" fill="none" stroke="#1D5B9E" stroke-width="1.4"/>
+    <circle cx="249" cy="27" r="6.5" fill="#0F294A"/>
+    <text x="249" y="29.8" fill="#FFFFFF" font-size="7.3" font-weight="700" text-anchor="middle">2</text>
+    <text x="260" y="29.8" fill="#0F172A" font-size="8.6" font-weight="700">CP2 Jam 6-12</text>
+    <text x="244" y="44" fill="#334155" font-size="7.4">Peta 2D/3D MapLibre,</text>
+    <text x="244" y="55.5" fill="#334155" font-size="7.4">rute A* antarlantai</text>
+    <text x="244" y="67" fill="#334155" font-size="7.4">&amp; cache IndexedDB.</text>
+    <g transform="translate(334, 72)" fill="none" stroke="#1D5B9E" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round">
+      <polygon points="1.5 3.5 5.5 1.8 9.5 3.5 13 1.8 13 11.2 9.5 12.8 5.5 11.2 1.5 12.8"/>
+    </g>
+
+    <line x1="354" y1="53" x2="368" y2="53" stroke="#334155" stroke-width="1.3" marker-end="url(#arrT)"/>
+
+    <!-- CP 3 -->
+    <rect x="370" y="14" width="116" height="78" rx="9" fill="none" stroke="#B45309" stroke-width="1.4"/>
+    <circle cx="383" cy="27" r="6.5" fill="#0F294A"/>
+    <text x="383" y="29.8" fill="#FFFFFF" font-size="7.3" font-weight="700" text-anchor="middle">3</text>
+    <text x="394" y="29.8" fill="#0F172A" font-size="8.6" font-weight="700">CP3 Jam 12-18</text>
+    <text x="378" y="44" fill="#334155" font-size="7.4">Voice AI Gemini,</text>
+    <text x="378" y="55.5" fill="#334155" font-size="7.4">kamera layar terbelah</text>
+    <text x="378" y="67" fill="#334155" font-size="7.4">&amp; jeda angkat-tunduk.</text>
+    <g transform="translate(466, 72)" fill="none" stroke="#B45309" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round">
+      <rect x="5" y="1.5" width="4" height="7" rx="2"/>
+      <path d="M2.8 7a4.2 4.2 0 0 0 8.4 0"/><line x1="7" y1="11.2" x2="7" y2="13.5"/>
+    </g>
+
+    <!-- Middle Strip Note + Turn Down Arrow -->
+    <rect x="114" y="99" width="234" height="14" rx="4" fill="none" stroke="#94A3B8" stroke-width="0.75"/>
+    <text x="231" y="108.5" fill="#475569" font-size="7.2" font-weight="600" text-anchor="middle">4 Checkpoint Commit GitHub Panitia · Setiap 6 Jam</text>
+    <line x1="428" y1="92" x2="428" y2="118" stroke="#334155" stroke-width="1.3" marker-end="url(#arrT)"/>
+
+    <!-- Bottom Row (Right -> Left): CP4 -> Prototipe Final Siap Demo ITB -> Ekspansi Pascakompetisi -->
+    <!-- CP 4 -->
+    <rect x="336" y="120" width="150" height="78" rx="9" fill="none" stroke="#B45309" stroke-width="1.4"/>
+    <circle cx="349" cy="133" r="6.5" fill="#0F294A"/>
+    <text x="349" y="135.8" fill="#FFFFFF" font-size="7.3" font-weight="700" text-anchor="middle">4</text>
+    <text x="360" y="135.8" fill="#0F172A" font-size="8.6" font-weight="700">CP4 Jam 18-24</text>
+    <text x="344" y="150" fill="#334155" font-size="7.4">Konfirmasi tiba, log UU PDP,</text>
+    <text x="344" y="161.5" fill="#334155" font-size="7.4">darurat SSE + tombol luring,</text>
+    <text x="344" y="173" fill="#334155" font-size="7.4">uji Android &amp; iOS Safari.</text>
+    <g transform="translate(466, 178)" fill="none" stroke="#B45309" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round">
+      <circle cx="7" cy="7" r="5.5"/><polyline points="4.5 7 6.3 8.8 9.8 5.2"/>
+    </g>
+
+    <line x1="336" y1="159" x2="320" y2="159" stroke="#334155" stroke-width="1.3" marker-end="url(#arrT)"/>
+
+    <!-- Final Target Dark Anchor (#0F294A) — Jam 24 Demo ITB -->
+    <rect x="184" y="120" width="134" height="78" rx="9" fill="#0F294A"/>
+    <g transform="translate(244, 130)" fill="none" stroke="#FFFFFF" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M2 13V2.5h8l-1.5 2.5L10 7.5H2"/>
+    </g>
+    <text x="251" y="158" fill="#FFFFFF" font-size="8.6" font-weight="700" text-anchor="middle">Prototipe Final</text>
+    <text x="251" y="170" fill="#FFFFFF" font-size="8.6" font-weight="700" text-anchor="middle">Siap Demo ITB</text>
+    <text x="251" y="183" fill="#CBD5E1" font-size="7.0" text-anchor="middle">Video 5 menit &amp; Pitch</text>
+
+    <line x1="184" y1="159" x2="168" y2="159" stroke="#334155" stroke-width="1.3" stroke-dasharray="3 2" marker-end="url(#arrT)"/>
+
+    <!-- Step 5: Ekspansi Pascakompetisi -->
+    <rect x="14" y="120" width="152" height="78" rx="9" fill="none" stroke="#15803D" stroke-width="1.4" stroke-dasharray="4 2.5"/>
+    <circle cx="27" cy="133" r="6.5" fill="#15803D"/>
+    <text x="27" y="135.8" fill="#FFFFFF" font-size="7.3" font-weight="700" text-anchor="middle">5</text>
+    <text x="37" y="135.8" fill="#0F172A" font-size="8.0" font-weight="700">Ekspansi Pascakompetisi</text>
+    <text x="22" y="150" fill="#334155" font-size="7.3">Pilot RS &amp; kampus, pindai</text>
+    <text x="22" y="161.5" fill="#334155" font-size="7.3">papan ruang, &amp; rilis</text>
+    <text x="22" y="173" fill="#15803D" font-size="7.3" font-weight="700">Aplikasi Mobile Native.</text>
+    <g transform="translate(148, 178)" fill="none" stroke="#15803D" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round">
+      <rect x="3" y="1" width="8" height="13" rx="1.5"/>
+      <line x1="7" y1="11.5" x2="7.01" y2="11.5"/>
+    </g>
+  </svg>
+  <div class="fig-cap"><strong>Gambar 4.</strong> Linimasa empat <em>checkpoint</em> 24 jam <em>Hacking Day</em> Hackvidia 11.0 hingga tahap ekspansi pascakompetisi.</div>
+</div>
+
+<h2 class="subbab">7.2 Analisis Kelayakan dan Skalabilitas</h2>
+<p>Kelayakan teknis bertumpu pada komponen matang, yakni API <em>Vision</em> dan <em>Voice AI</em> pihak ketiga tanpa pelatihan model, peta vektor GeoJSON, serta mesin rute <em>A*</em> di peramban yang menghitung graf lima lantai dalam milidetik tanpa beban server. Satu paket gedung 5 lantai tersimpan sebagai GeoJSON 150 hingga 400 KB, sekitar 30 hingga 80 KB per lantai, dalam <em>cache</em> statis sehingga ekspansi gedung cukup menambah berkas lantai. Sementara itu, biaya inferensi variabel hanya timbul saat kueri <em>Voice AI</em> sesuai kuota paket dan otomatis dialihkan ke pencarian teks lokal apabila kuota terlampaui.</p>
+
+<h2 class="subbab">7.3 Indikator Keberhasilan Terukur dan Protokol Validasi</h2>
+<p><strong>Tabel 5</strong> memetakan <em>baseline</em> literatur, target MVP 24 jam, dan target produksi hasil uji pilot mitra.</p>
+
+<div class="tbl-cap">Tabel 5. Indikator Keberhasilan Utama: <em>Baseline</em> Lapangan vs Target MVP 24 Jam vs Target Produksi</div>
+<table class="data">
+  <thead>
+    <tr>
+      <th style="width: 21%;">Indikator Keberhasilan</th>
+      <th style="width: 26%;"><em>Baseline</em> Lapangan</th>
+      <th style="width: 26%;">Target MVP 24 Jam</th>
+      <th style="width: 27%;">Target Produksi Mitra</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Waktu digitasi per lantai</td>
+      <td>Manual jam hingga harian</td>
+      <td>Di bawah 10 menit unggah ke tautan</td>
+      <td>Di bawah 8 menit termasuk revisi</td>
+    </tr>
+    <tr>
+      <td>Efisiensi waktu cari</td>
+      <td>Tambahan 8 hingga 12 menit<sup class="cite-sup"><a class="cite" href="#ref-2">[2]</a></sup></td>
+      <td>Waktu tiba uji lapangan dicatat; rute 5 lantai <em>A*</em> di bawah 50 ms</td>
+      <td>Target hemat 40 hingga 50 persen, acuan studi AR gudang<sup class="cite-sup"><a class="cite" href="#ref-14">[14]</a></sup></td>
+    </tr>
+    <tr>
+      <td>Akurasi katalog <em>Voice AI</em></td>
+      <td>Kata kunci gagal sinonim</td>
+      <td>100 persen patuh skema <em>room_id</em> uji</td>
+      <td>Minimal 92 persen akurasi suara lokal</td>
+    </tr>
+    <tr>
+      <td>Ketersediaan luring peta</td>
+      <td>Peta daring terputus di gedung beton<sup class="cite-sup"><a class="cite" href="#ref-1">[1]</a></sup></td>
+      <td>Paket 5 lantai di bawah 400 KB luring</td>
+      <td>Retensi <em>cache</em> luring 99 persen sesi</td>
+    </tr>
+    <tr>
+      <td>Kompatibilitas dan ergonomi</td>
+      <td>Kendala ARCore pada ponsel uji<sup class="cite-sup"><a class="cite" href="#ref-17">[17]</a></sup>; NASA-TLX 51,48<sup class="cite-sup"><a class="cite" href="#ref-13">[13]</a></sup></td>
+      <td>Responsif vektor GeoJSON mode 2D hemat daya</td>
+      <td>Skor SUS minimal 75, melampaui standar 68</td>
+    </tr>
+    <tr>
+      <td>Rasio tiba di tujuan</td>
+      <td>Tanpa metrik rambu statis</td>
+      <td>Log agregat <em>room_id</em> aktif di portal</td>
+      <td>Minimal 80 persen sesi konfirmasi tiba</td>
+    </tr>
+  </tbody>
+</table>
+
+<h2 class="subbab">7.4 Model Bisnis B2B2C SaaS, Ekonomi Unit, dan Potensi Pasar</h2>
+<p>Selaras <strong><em>Lean Canvas</em></strong>, layanan pengunjung <strong>gratis penuh</strong> dengan monetisasi B2B SaaS pada <strong>Tabel 6</strong>. Mengatasi siklus pengadaan rumah sakit 3 hingga 9 bulan, akuisisi memakai tiga tahap: uji coba mandiri 1 lantai gratis, <strong>Paket Event</strong> pameran untuk arus kas awal, serta efek viral tautan WhatsApp. Retensi dijaga lewat pembaruan denah rutin, QR terpasang, dan analitik anonim bulanan dengan target <strong><em>churn</em> bulanan di bawah 1,3 persen atau retensi tahunan minimal 85 persen</strong>; kelebihan kueri <em>Voice AI</em> jatuh ke pencarian teks lokal Rp0 sehingga margin tetap terlindungi. Pada biaya tetap Rp4 juta hingga Rp6 juta per bulan, titik impas tercapai pada <strong>4 hingga 5 lokasi Pro atau 10 hingga 15 Starter</strong>; pada uji stres biaya tetap Rp8 juta, impas berada di 7 Pro atau 20 Starter. Kurs Rp16.000 per dolar AS dan acuan Mappedin Pro<sup class="cite-sup"><a class="cite" href="#ref-15">[15]</a></sup> tahunan maupun bulanan dipakai karena paket korporasi memakai kuotasi langsung, sehingga penghematan bersifat indikatif.</p>
+
+<div class="tbl-cap">Tabel 6. Struktur Ekonomi Unit dan Potensi Pasar <em>Bottom-Up</em> TAM, SAM, dan SOM Indonesia</div>
+<table class="data">
+  <thead>
+    <tr>
+      <th style="width: 21%;">Parameter Bisnis</th>
+      <th style="width: 31%;">Dasar Data dan Asumsi Transparan</th>
+      <th style="width: 24%;">Perhitungan <em>Bottom-Up</em></th>
+      <th style="width: 24%;">Nilai Estimasi</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Paket Starter 5 Lantai</td>
+      <td>Rp499.000/bulan termasuk <em>Voice AI</em> 1.000 kueri; variabel Rp95.000 termasuk pemantauan Rp20.000</td>
+      <td>Kontribusi Rp404.000 dibagi Rp499.000</td>
+      <td>Margin <strong>81,0 persen</strong>; hemat 81,1 hingga 84,4 persen</td>
+    </tr>
+    <tr>
+      <td>Paket Pro 15 Lantai</td>
+      <td>Rp1.490.000/bulan termasuk <em>Voice AI</em> 3.000 kueri dan Analitik; variabel Rp220.000</td>
+      <td>Kontribusi Rp1.270.000 dibagi Rp1.490.000</td>
+      <td>Margin <strong>85,2 persen</strong>; hemat 43,6 hingga 53,4 persen</td>
+    </tr>
+    <tr>
+      <td>Paket Event 3 hingga 7 Hari</td>
+      <td>Rp1.500.000/acara dengan opsi penyiapan awal Rp1.000.000 sekali bayar</td>
+      <td>Layanan pengunjung tetap gratis penuh</td>
+      <td>Arus kas cepat pameran dan seminar</td>
+    </tr>
+    <tr>
+      <td>TAM Konservatif</td>
+      <td>7.541 fasilitas: 3.300 rumah sakit, 3.841 kampus, dan 400 pusat perbelanjaan<sup class="cite-sup"><a class="cite" href="#ref-6">[6]</a></sup></td>
+      <td>7.541 lokasi dikali tarif dasar Rp499.000</td>
+      <td><strong>Rp3,76 miliar/bulan</strong> atau <strong>Rp45,16 miliar/tahun</strong></td>
+    </tr>
+    <tr>
+      <td>SAM Gedung Multilantai</td>
+      <td>30 persen rumah sakit 990 Pro, 50 persen pusat belanja 200 Pro, 20 persen kampus 768 Starter</td>
+      <td>1.190 paket Pro dan 768 Starter/bulan</td>
+      <td><strong>1.958 fasilitas</strong> senilai <strong>Rp2,16 miliar/bulan</strong></td>
+    </tr>
+    <tr>
+      <td>SOM Pendapatan Rata-rata Tahun 1</td>
+      <td>Penetrasi 1,3 persen SAM pada rumah sakit<sup class="cite-sup"><a class="cite" href="#ref-4">[4]</a></sup>, kampus, dan acara</td>
+      <td>10 Pro, 15 Starter, dan 3 acara/bulan</td>
+      <td><strong>Rp26,89 juta/bulan</strong> atau <strong>Rp322,62 juta/tahun</strong></td>
+    </tr>
+  </tbody>
+</table>
+
+<h2 class="subbab">7.5 Pemodelan Sensitivitas Kelayakan ROI Klien dan Dampak Inklusif</h2>
+<p><strong>Tabel 7</strong> menyajikan <strong>pemodelan sensitivitas kelayakan, bukan klaim empiris</strong>, atas <strong>Paket Pro Rp1.490.000 per bulan</strong> terhadap beban staf informasi dan rambu <strong>Rp10.000.000 per bulan</strong> setara dua sif petugas yang dikalibrasi saat pilot. Klien berpotensi menghemat Rp1,15 juta hingga Rp1,71 juta pada Pro atau Rp2,14 juta hingga Rp2,70 juta pada Starter dibanding Mappedin Pro Rp2,64 juta hingga Rp3,20 juta tanpa <em>beacon</em><sup class="cite-sup"><a class="cite" href="#ref-15">[15]</a></sup>. Dampak inklusif mencakup penurunan kecemasan<sup class="cite-sup"><a class="cite" href="#ref-3">[3]</a></sup>, standar rumah sakit<sup class="cite-sup"><a class="cite" href="#ref-4">[4]</a></sup>, kemudahan mencari gerai bagi kurir pesan-antar, acuan studi AR gudang kasus tersulit 54,6 persen waktu dan 54,2 persen jarak<sup class="cite-sup"><a class="cite" href="#ref-14">[14]</a></sup>, pengurangan cetak rambu sementara, serta daya temu kios terkait 38,4 persen variasi sewa ritel<sup class="cite-sup"><a class="cite" href="#ref-19">[19]</a></sup> selaras <strong>SDGs target 10.2 dan 11.7</strong>. Dampak pilot diukur lewat waktu tempuh sebelum-sesudah, skor SUS, dan rasio tiba. Pada 25 lokasi dengan 300 sesi navigasi harian, mayoritas lewat tautan lokal, tercapai 225.000 sesi atau hemat 7.500 jam per bulan dengan asumsi konservatif 2 menit per sesi.</p>
+
+<div class="tbl-cap">Tabel 7. Pemodelan Sensitivitas Kelayakan ROI Klien Paket Pro terhadap Beban Operasional Rp10.000.000 per Bulan</div>
+<table class="data">
+  <thead>
+    <tr>
+      <th style="width: 18%;">Skenario Sensitivitas</th>
+      <th class="center" style="width: 16%;">Asumsi Efisiensi</th>
+      <th class="center" style="width: 19%;">Manfaat per Bulan</th>
+      <th class="center" style="width: 18%;">Bersih per Bulan</th>
+      <th class="center" style="width: 29%;">BCR dan ROI</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Konservatif</td>
+      <td class="center">20 persen</td>
+      <td class="center">Rp2.000.000</td>
+      <td class="center"><strong>Rp510.000</strong></td>
+      <td class="center">BCR <strong>1,34 kali</strong>; ROI <strong>34 persen</strong></td>
+    </tr>
+    <tr>
+      <td>Moderat</td>
+      <td class="center">35 persen</td>
+      <td class="center">Rp3.500.000</td>
+      <td class="center"><strong>Rp2.010.000</strong></td>
+      <td class="center">BCR <strong>2,35 kali</strong>; ROI <strong>135 persen</strong></td>
+    </tr>
+    <tr>
+      <td>Optimistis</td>
+      <td class="center">50 persen</td>
+      <td class="center">Rp5.000.000</td>
+      <td class="center"><strong>Rp3.510.000</strong></td>
+      <td class="center">BCR <strong>3,36 kali</strong>; ROI <strong>236 persen</strong></td>
+    </tr>
+  </tbody>
+</table>
+
+<h2 class="subbab">7.6 Tata Kelola AI, <em>Failure Modes</em>, dan <em>Risk Register</em></h2>
+<p>Sesuai prinsip <em>Responsible AI</em>, kendali manusia dijaga melalui mitigasi risiko operasional pada <strong>Tabel 8</strong>.</p>
+
+<div class="tbl-cap">Tabel 8. Matriks Tata Kelola AI, <em>Failure Modes</em>, dan <em>Risk Register</em> R01 hingga R06</div>
+<table class="data">
+  <thead>
+    <tr>
+      <th style="width: 7%;">Kode</th>
+      <th style="width: 33%;">Dimensi dan Mode Kegagalan</th>
+      <th class="center" style="width: 16%;">Peluang / Dampak</th>
+      <th style="width: 44%;">Kendali Pengaman dan Mitigasi Terpasang</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>R01</td>
+      <td>Halusinasi <em>Voice AI</em> ruang fiktif atau mengabaikan filter kursi roda</td>
+      <td class="center"><span class="pill pill-bata">Sedang / Tinggi</span></td>
+      <td>JSON terkunci <em>room_id</em> katalog; penolakan eksplisit; cadangan ketik serta filter manual</td>
+    </tr>
+    <tr>
+      <td>R02</td>
+      <td>Akurasi ekstraksi <em>Vision AI</em> pada denah resolusi rendah dan ketergantungan berlebih</td>
+      <td class="center"><span class="pill pill-bata">Sedang / Tinggi</span></td>
+      <td>Verifikasi <em>human-in-the-loop</em> wajib; keluaran AI sekadar draf awal</td>
+    </tr>
+    <tr>
+      <td>R03</td>
+      <td>Anomali kompas akibat rangka baja beton dan ponsel nonbarometer</td>
+      <td class="center"><span class="pill pill-kunyit">Tinggi / Sedang</span></td>
+      <td>Cadangan kamera lintas OS, kalibrasi manual, pindah lantai satu ketukan</td>
+    </tr>
+    <tr>
+      <td>R04</td>
+      <td>Sinyal ruang bawah tanah terputus atau lonjakan biaya kuota API</td>
+      <td class="center"><span class="pill pill-kunyit">Sedang / Tinggi</span></td>
+      <td><em>IndexedDB</em>, <em>A*</em>, dan darurat luring; <em>timeout</em> 4 detik; pembatasan kuota API</td>
+    </tr>
+    <tr>
+      <td>R05</td>
+      <td>Kekhawatiran privasi kamera AR, audio lintas batas, dan pelacakan pasien</td>
+      <td class="center"><span class="pill pill-daun">Rendah / Tinggi</span></td>
+      <td>Proses lokal tanpa penyimpanan video; hapus audio seketika Pasal 56 UU PDP<sup class="cite-sup"><a class="cite" href="#ref-5">[5]</a></sup>; tanpa akun</td>
+    </tr>
+    <tr>
+      <td>R06</td>
+      <td>Ketergantungan vendor API atau kenaikan tarif model AI pihak ketiga</td>
+      <td class="center"><span class="pill pill-daun">Rendah / Sedang</span></td>
+      <td>Adaptor modular Gemini ke Qwen; <em>cache</em> GeoJSON; jalur migrasi <em>self-hosted</em> domestik</td>
+    </tr>
+  </tbody>
+</table>
+
+<h2 class="subbab">7.7 Penutup dan Penegasan Keselarasan Tema</h2>
+<p>ARAHIN membuktikan rekayasa berpusat pada manusia memadukan AI secara terukur bersama algoritma <em>A*</em> luring deterministik agar seluruh pengunjung memperoleh akses ruang dalam setara tanpa aplikasi maupun perangkat tambahan.</p>
+
+<!-- ==================== DAFTAR PUSTAKA (IEEE NUMERIC BERNOMOR [1]..[19], 12PT SPASI 1.5 ASLI!) ==================== -->
+<h1 class="bab" style="margin-top: 2pt;">Daftar Pustaka</h1>
+<ul class="ref-list">
+  <li id="ref-1"><span class="ref-num">[1]</span> D.-W. Kim, J.-B. Jin, dan S.-S. Oh, Empirical Analysis of Building Entry Loss From Outside of Office Building With Large Lobby Into a Basement at 1.5 and 3 GHz, <em>IEEE Antennas Wireless Propag. Lett.</em>, vol. 21, no. 1, hlm. 173-177, 2022, <a class="ref-link" href="https://doi.org/10.1109/LAWP.2021.3123278">10.1109/LAWP.2021.3123278</a>.</li>
+  <li id="ref-2"><span class="ref-num">[2]</span> D. S. Sampul, J. O. Waani, dan C. E. V. Wuisang, Efektivitas Sistem Wayfinding Mall Berdasarkan Persepsi Pengunjung di Manado Town Square, Kota Manado, <em>JAMBURA J. Archit.</em>, vol. 7, no. 1, hlm. 23-32, 2025, <a class="ref-link" href="https://doi.org/10.37905/jjoa.v7i1.33241">10.37905/jjoa.v7i1.33241</a>.</li>
+  <li id="ref-3"><span class="ref-num">[3]</span> R. M. Harahap, A. Widajanti, dan M. Z. Suriastuti, Co-designing neuro-inclusive public interiors: a mixed-methods study on non-visible disabilities in Indonesia, <em>SINERGI</em>, vol. 30, no. 3, hlm. 815-826, 2026, <a class="ref-link" href="https://doi.org/10.22441/sinergi.2026.3.010">10.22441/sinergi.2026.3.010</a>.</li>
+  <li id="ref-4"><span class="ref-num">[4]</span> Dirjen Kesehatan Lanjutan Kemenkes RI, Keputusan Nomor HK.02.02/D/476/2026 tentang Petunjuk Teknis Standar Signage dan Wayfinding di Rumah Sakit Lokus PHTC, 2026.</li>
+  <li id="ref-5"><span class="ref-num">[5]</span> Republik Indonesia, Undang-Undang Nomor 27 Tahun 2022 tentang Pelindungan Data Pribadi, 2022.</li>
+  <li id="ref-6"><span class="ref-num">[6]</span> APPBI, Kemenkes RI, PDDikti, dan BPS, Statistik Rumah Sakit, Perguruan Tinggi, dan Pusat Perbelanjaan Indonesia, 2023 hingga 2026.</li>
+  <li id="ref-7"><span class="ref-num">[7]</span> S. S. Wibowo, C. E. Kautsar, dan S. R. Fadilah, A Multi-Method Evaluation of Pedestrian Infrastructure in Higher Education Environments: A Case Study of Institut Teknologi Bandung Ganesha Campus, <em>Civil Eng. Archit.</em>, vol. 14, no. 5, hlm. 3572-3592, 2026, <a class="ref-link" href="https://doi.org/10.13189/cea.2026.140511">10.13189/cea.2026.140511</a>.</li>
+  <li id="ref-8"><span class="ref-num">[8]</span> Republik Indonesia, Undang-Undang Nomor 8 Tahun 2016 tentang Penyandang Disabilitas, 2016.</li>
+  <li id="ref-9"><span class="ref-num">[9]</span> Kementerian PUPR RI, Peraturan Menteri PUPR Nomor 14/PRT/M/2017 tentang Persyaratan Kemudahan Bangunan Gedung, 2017.</li>
+  <li id="ref-10"><span class="ref-num">[10]</span> D. Syarlianti, H. Hanan, H. E. Kusuma, dan L. Tambunan, Experience with the circulation path as a determinant factor in evacuation exit selection, <em>J. Asian Archit. Build. Eng.</em>, vol. 22, no. 4, hlm. 1878-1888, 2023, <a class="ref-link" href="https://doi.org/10.1080/13467581.2022.2145213">10.1080/13467581.2022.2145213</a>.</li>
+  <li id="ref-11"><span class="ref-num">[11]</span> StatCounter Global Stats, <em>Mobile Operating System Market Share Indonesia</em>, Okt. 2026.</li>
+  <li id="ref-12"><span class="ref-num">[12]</span> DataReportal, <em>Digital 2026: Indonesia</em>, 2026.</li>
+  <li id="ref-13"><span class="ref-num">[13]</span> N. R. Hidayati, M. H. Maulana, dan Sunardi, Evaluating Handheld Augmented Reality for Pedestrian Wayfinding: Performance, Mental Workload, and User Experience, <em>Proc. IEEE ICIMTech</em>, hlm. 364-369, 2026, <a class="ref-link" href="https://doi.org/10.1109/ICIMTech202671078.2026.11699024">10.1109/ICIMTech202671078.2026.11699024</a>.</li>
+  <li id="ref-14"><span class="ref-num">[14]</span> R. D. Agustia, L. B. Hermanto, dan H. Maulana, Augmented Reality Based Indoor Navigation System using Point Cloud Localization for Efficient Item Search in Warehouse, <em>Proc. IEEE INCITEST</em>, hlm. 1-8, 2024, <a class="ref-link" href="https://doi.org/10.1109/INCITEST64888.2024.11121513">10.1109/INCITEST64888.2024.11121513</a>.</li>
+  <li id="ref-15"><span class="ref-num">[15]</span> Capterra dan G2, <em>Mappedin Pro Software Pricing</em>, <a class="ref-link" href="https://www.capterra.com/">capterra.com</a>, 2026.</li>
+  <li id="ref-16"><span class="ref-num">[16]</span> A. Riady dan G. P. Kusuma, Indoor positioning system using hybrid method of fingerprinting and pedestrian dead reckoning, <em>J. King Saud Univ. Comput. Inf. Sci.</em>, vol. 34, no. 9, hlm. 7101-7110, 2022, <a class="ref-link" href="https://doi.org/10.1016/j.jksuci.2021.09.005">10.1016/j.jksuci.2021.09.005</a>.</li>
+  <li id="ref-17"><span class="ref-num">[17]</span> P. L. T. Irawan dan C. A. Yonathan, Augmented Reality Indoor Navigation Using Immersal SDK: Implementation in Ma Chung University, <em>IC-ITECHS</em>, vol. 6, no. 1, hlm. 309-320, 2026, <a class="ref-link" href="https://doi.org/10.32664/95x6rf53">10.32664/95x6rf53</a>.</li>
+  <li id="ref-18"><span class="ref-num">[18]</span> I. Ashraf, Y. B. Zikria, S. Garg, S. Hur, Y. Park, dan M. Guizani, Enabling Technologies and Techniques for Floor Identification, <em>ACM Comput. Surv.</em>, vol. 57, no. 1, hlm. 1-48, Jan. 2025, <a class="ref-link" href="https://doi.org/10.1145/3678878">10.1145/3678878</a>.</li>
+  <li id="ref-19"><span class="ref-num">[19]</span> A. Gamal dan M. J. Romadhon, Impact of visibility on indoor retail store rent, <em>J. Prop. Invest. Finance</em>, vol. 41, no. 1, hlm. 106-123, 2023, <a class="ref-link" href="https://doi.org/10.1108/JPIF-01-2022-0004">10.1108/JPIF-01-2022-0004</a>.</li>
+</ul>
 
 </body>
 </html>
