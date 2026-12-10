@@ -1,4 +1,4 @@
-# Project Living Memory: ARAHIN untuk Hackvidia Arkavidia 11.0
+# Project Living Memory: ARAHIN untuk ARAHIN
 
 > **Terakhir Diperbarui:** 2026-12-06 20:31 WIB
 > **Fungsi Dokumen:** Menyimpan status aktif proyek, struktur berkas dan folder, keputusan produk yang sudah terkunci, serta agenda terbuka bagi seluruh anggota tim maupun AI Agent **Google Antigravity** dan **Claude Code**.
@@ -12,7 +12,7 @@
 | :--- | :--- |
 | **Nama & Judul Resmi Terpilih** | **ARAHIN: Sistem Navigasi Indoor Berbasis Computer Vision, Voice AI, dan Augmented Reality Guna Memudahkan Pengunjung Menemukan Lokasi Tujuan** |
 | **Identitas Tim & Institusi** | **Tim MBOYZ** · **Institut Teknologi Sepuluh Nopember** — M. Hikari Reiziq R sebagai Ketua Tim, bersama anggota Ahmad Syauqi Reza, Arya Bisma Putra Refman, dan Aditya Reza Daffansyah, Program Studi S1 Teknologi Informasi ITS. |
-| **Target Kompetisi & Subtema** | **Hackvidia Arkavidia 11.0 HMIF ITB**, Subtema **AI for Inclusive Access** |
+| **Target Kompetisi & Subtema** | **ARAHIN**, Subtema **AI for Inclusive Access** |
 | **Fokus Utama Sistem** | Membantu mengarahkan pengunjung di dalam ruangan hingga tiba di lokasi tujuan dengan mudah dan jujur tanpa overclaim; rute jalur keluar darurat berfungsi sebagai modul pendukung keselamatan. |
 | **Platform Utama Tahap Sekarang** | **Mobile-First Website / Progressive Web App Terpadu** agar tamu dapat membuka tautan lokasi tanpa instalasi dan seluruh fitur realistis dibangun dari nol dalam 24 jam Hacking Day. |
 | **Arsitektur Lintas OS & AI Terkunci** | Vision AI skala koordinat 0 hingga 1000 berformat JSON ketat `bbox`, `centroid`, `label`, `type`, dan `edges` di bawah Rp3.000 per lantai sekali ekstrak plus kalibrasi 1 garis skala meter dan validator topologi graf otomatis dengan verifikasi admin HITL; Voice AI lintas OS memakai `MediaRecorder` berdeteksi format otomatis termasuk `audio/mp4` iOS Safari ke Gemini Flash seri 3.x Multimodal Audio dengan batas tunggu 4 detik dan biaya sekitar Rp15 per kueri via API berbayar nirsimpan selaras Pasal 56 UU PDP terikat skema JSON `room_id`, `avoid_stairs`, `status`, `fallback_ids`, dan `reply_text`, plus sintesis suara lokal `speechSynthesis` serta jalur migrasi model *self-hosted* domestik; paket gedung 5 lantai GeoJSON 150 hingga 400 KB atau 30 hingga 80 KB per lantai di `IndexedDB`; algoritma rute `A*` deterministik luring; siaran darurat memakai WebSocket atau Server-Sent Events sesi tab aktif plus tombol darurat luring; izin orientasi iOS lewat `DeviceOrientationEvent.requestPermission`; dukungan label `ARIA live region` pembaca layar. |
@@ -33,8 +33,8 @@ ARAHIN/
 ├── CLAUDE.md                                           # Entrypoint konteks otomatis khusus pengguna Claude Code
 ├── README.md                                           # Halaman depan proyek ARAHIN beserta 8 desain High-Fidelity
 └── docs/
-    ├── Guidebook Hackvidia Arkavidia 11.0.pdf          # Guidebook resmi Hackvidia 11.0 dalam PDF asli
-    ├── HACKVIDIA_GUIDEBOOK.md                          # Konversi lengkap 17 halaman Guidebook beserta analisis
+    ├── Guidebook ARAHIN.pdf          # Guidebook resmi ARAHIN 11.0 dalam PDF asli
+    ├── ARAHIN_GUIDEBOOK.md                          # Konversi lengkap 17 halaman Guidebook beserta analisis
     ├── MEMORY.md                                       # Rekaman status terkini, peta direktori, & keputusan terkunci
     ├── HISTORY.md                                      # Log kronologis perubahan file, folder, & keputusan tim
     ├── PROJECT_CONCEPT.md                              # Konsep lengkap ARAHIN terbaru bergaya to the point
@@ -47,8 +47,8 @@ ARAHIN/
     │   ├── gsm/                                        # Aset vektor resmi GSM ARKAVVV.zip (Logo Tumpuk, 11 ikon pelat miring, vignette, & bands 300 DPI)
     │   │   ├── bands/                                  # Master band 300 DPI (cover-bg.png 3D Diorama, header-band*.png, footer-band.png)
     │   │   └── icons/                                  # Ikon pelat miring Simbol Aset resmi GSM
-    │   ├── logos/                                      # Emblem resmi transparan Hackvidia 11.0 & Logo ITS
-    │   │   ├── logo-hackvidia-crane.png
+    │   ├── logos/                                      # Emblem resmi transparan ARAHIN 11.0 & Logo ITS
+    │   │   ├── logo-arahin-crane.png
     │   │   ├── logo-hmif-itb.png
     │   │   ├── logo-itb.png
     │   │   └── logo-its.png
@@ -64,7 +64,7 @@ ARAHIN/
     │   │   ├── wireframe-01-alur-pengunjung.png
     │   │   └── wireframe-02-pengelola-dan-darurat.png
     │   └── arahin-*.png                                # 3 infografis ringkas ARAHIN: alur dua sisi, arsitektur, & layar AR
-    ├── deliverables/                                   # Paket lengkap berkas submisi Preliminary Stage Hackvidia
+    ├── deliverables/                                   # Paket lengkap berkas submisi Preliminary Stage ARAHIN
     │   ├── build_cover_diorama.py                      # Generator Sampul v8 Final: Kertas 4-Arc 3D + Balon Udara 3D & Burung Origami + Awan Kertas 3D Bertingkat Asimetris hingga Bawah + Potret Bulat Tim + Kapsul Pill Kertas Logo
     │   ├── build_gsm_bands.py                          # Generator 300 DPI Header, Footer, & integrasi Cover resmi GSM berbasis arsitektur Proposal Overseas
     │   ├── build_gsm_wireframes.py                     # Generator Wireframe Low-Fidelity 300 DPI berbingkai ponsel tema Cover/Header/Footer/GSM ARAHIN
@@ -77,7 +77,7 @@ ARAHIN/
     │   ├── NamaTim_LeanCanvas.html                     # Sumber HTML cetak 1 halaman selaras GSM ARKAVVV.zip (tanpa placeholder)
     │   ├── MBOYZ_LeanCanvas.pdf                        # PDF Lean Canvas resmi siap kumpul tepat 1 halaman A4 Landscape
     │   ├── WIREFRAME_LOW_FI.md                         # Dokumentasi 8 layar Wireframe Low-Fidelity
-    │   ├── PROPOSAL_HACKVIDIA.md                       # Naskah lengkap 7 bab Proposal Juara terkalibrasi QA 10 halaman
+    │   ├── PROPOSAL_ARAHIN.md                       # Naskah lengkap 7 bab Proposal Juara terkalibrasi QA 10 halaman
     │   ├── NamaTim_Proposal.html                       # Sumber HTML cetak body 10 halaman Times New Roman 12pt spasi 1.5 asli berpalet GSM (tanpa placeholder)
     │   ├── MBOYZ_Proposal.pdf                          # PDF Proposal resmi siap kumpul 13 hal (1 Cover 4-Arc 3D + Foto Asli + 10 Teks Inti + Header/Footer 3D Paper-Cut + 2 Lampiran L-1/L-2)
     │   └── VIDEO_SCRIPT_AND_CHECKLIST.md               # Naskah video 4,5 menit & daftar periksa unggah tersinkronisasi
@@ -98,11 +98,11 @@ ARAHIN/
 | No | Deliverable Wajib | Lokasi Berkas | Status Saat Ini |
 | :-: | :--- | :--- | :--- |
 | 1 | **Lean Canvas 1 Halaman PDF** | `docs/deliverables/MBOYZ_LeanCanvas.pdf` & `NamaTim_LeanCanvas.html` | **Siap Kumpul v60, bebas placeholder, ukuran `330.756` byte** : selaras GSM resmi `ARKAVVV.zip` tepat 1 halaman A4 Landscape `297,01 x 209,89 mm` bertajuk `Tim: MBOYZ · ITS`, diksi natural (`melaporkan ketiadaan rambu`, `sebagian besar ponsel`, `ekstraksi awal <Rp3 ribu`), `228 m²`, target metrik `>=80%` tiba, akurasi `room_id >=92%`, retensi tahunan `>=85%` atau *churn* bulanan `<1,3%`, segmen `kurir pesan-antar`, estimasi `~Rp15/kueri`, serta footer mencakup `APPBI/PDDikti/BPS`, `Capterra/G2 Mappedin 2026`, dan `Pra-validasi wawancara 6 Des 2026`. |
-| 2 | **Proposal Maksimal 10 Halaman Teks PDF** | `docs/deliverables/MBOYZ_Proposal.pdf`, `NamaTim_Proposal.html`, `templates/{cover,appendix}.html`, `build_cover_diorama.py`, `build_gsm_bands.py`, `build_deliverables.py` | **Siap Kumpul v60 Final, lulus QA independen `business-ops-manager` dengan skor `95,0 / 100,0`, ukuran `15.599.882` byte** : tepat 13 halaman mencakup 1 Cover Final berlogo ITS, 4 busur bangunan 3D bersih tanpa air terjun, dan keranjang balon anyaman rotan 3D; 10 halaman teks inti `1..10` seimbang berhenti aman di `240,61 mm` dengan sisa ruang `30,99 mm`, warna teks hitam murni `#000000` kecuali `67` tautan biru `#1D4ED8`, `32` bookmark, serta teks putih header tabel gelap `#0F294A`, hierarki **Bab `14pt`**, **Subbab `13pt`**, **Isi Prosa dan Daftar Pustaka `12pt` spasi `1,5` asli**, **tabel `9pt`**, `0` LiberationSerif, margin `25,4 mm`; memuat pra-validasi wawancara lapangan nyata 6 Desember 2026 anti-overclaim, diksi natural bebas frasa terjemahan kaku dengan penyeragaman istilah Inggris familier bercetak miring (`cache`, `field bbox`, `zero-data-retention`, `switching cost`, `timeout`, `screen reader`, `pretrained`, `non-visible disabilities`), pertahanan kompetitif 3 lapis, kontrak JSON ketat Pilar 1 dan 2, biaya token transparan, GTM 3 tahap, target *churn* `<1,3%/bulan` atau retensi tahunan `>=85%`, uji stres BEP Rp8 juta, risiko `R06` *vendor lock-in*, **SDGs target 10.2 dan 11.7**, urutan IEEE naik `[1]..[19]`, serta **seluruh 19 entri Daftar Pustaka memakai daftar penulis penuh tanpa `dkk.`, singkatan jurnal baku IEEE, judul asli CrossRef, dan `padding-left: 26pt`**. Catatan: arsip Markdown `PROPOSAL_HACKVIDIA.md` dan `LEAN_CANVAS.md` adalah draf awal; master submisi adalah berkas HTML dan PDF terverifikasi. |
+| 2 | **Proposal Maksimal 10 Halaman Teks PDF** | `docs/deliverables/MBOYZ_Proposal.pdf`, `NamaTim_Proposal.html`, `templates/{cover,appendix}.html`, `build_cover_diorama.py`, `build_gsm_bands.py`, `build_deliverables.py` | **Siap Kumpul v60 Final, lulus QA independen `business-ops-manager` dengan skor `95,0 / 100,0`, ukuran `15.599.882` byte** : tepat 13 halaman mencakup 1 Cover Final berlogo ITS, 4 busur bangunan 3D bersih tanpa air terjun, dan keranjang balon anyaman rotan 3D; 10 halaman teks inti `1..10` seimbang berhenti aman di `240,61 mm` dengan sisa ruang `30,99 mm`, warna teks hitam murni `#000000` kecuali `67` tautan biru `#1D4ED8`, `32` bookmark, serta teks putih header tabel gelap `#0F294A`, hierarki **Bab `14pt`**, **Subbab `13pt`**, **Isi Prosa dan Daftar Pustaka `12pt` spasi `1,5` asli**, **tabel `9pt`**, `0` LiberationSerif, margin `25,4 mm`; memuat pra-validasi wawancara lapangan nyata 6 Desember 2026 anti-overclaim, diksi natural bebas frasa terjemahan kaku dengan penyeragaman istilah Inggris familier bercetak miring (`cache`, `field bbox`, `zero-data-retention`, `switching cost`, `timeout`, `screen reader`, `pretrained`, `non-visible disabilities`), pertahanan kompetitif 3 lapis, kontrak JSON ketat Pilar 1 dan 2, biaya token transparan, GTM 3 tahap, target *churn* `<1,3%/bulan` atau retensi tahunan `>=85%`, uji stres BEP Rp8 juta, risiko `R06` *vendor lock-in*, **SDGs target 10.2 dan 11.7**, urutan IEEE naik `[1]..[19]`, serta **seluruh 19 entri Daftar Pustaka memakai daftar penulis penuh tanpa `dkk.`, singkatan jurnal baku IEEE, judul asli CrossRef, dan `padding-left: 26pt`**. Catatan: arsip Markdown `PROPOSAL_ARAHIN.md` dan `LEAN_CANVAS.md` adalah draf awal; master submisi adalah berkas HTML dan PDF terverifikasi. |
 | 3 | **Wireframe Low-Fidelity** | `docs/assets/wireframes/` & tersemat penuh di Lampiran `L-1` dan `L-2` Proposal | **Selesai v58, diperbarui `ui-designer`, lulus QA independen `business-ops-manager` dengan `exact_pixel_match=True` dan `max_rgba_diff=0` pada p12 dan p13** : 2 lembar mockup `2960 x 1520` px berbingkai logam iPhone 3D, font lokal **Google Sans**, satu sistem desain editorial ARAHIN seragam, pita rute solid ber-chevron arah, pita lantai perspektif 3D hijau Layar 6 seragam Layar 4 atas, sinkronisasi spasial Lantai 4 penuh, matematika jarak dan analitik `154 Sesi` tepat, serta **badge Layar 8 diperbarui dari `Bebas Asap` menjadi `Jalur Tangga`** demi kepatuhan anti-overclaim tanpa sensor asap IoT. Lampiran `appendix.html` telah diseragamkan cetak miring istilah asing dan memperbaiki frasa `wireframe low-fidelity`. |
 | 4 | **8 Desain High-Fidelity Mobile-First Web** | `docs/assets/ui-hifi/` & tersemat di `README.md` + `PROJECT_CONCEPT.md` | **Selesai** 8 layar plus 1 gambar galeri |
 | 5 | **Video Penjelasan YouTube Unlisted Maks. 5 Menit** | Panduan di `docs/deliverables/VIDEO_SCRIPT_AND_CHECKLIST.md` | **Naskah selesai dan tersinkronisasi**; menunggu perekaman & unggah YouTube oleh tim |
-| 6 | **Surat Pernyataan Orisinalitas Bermaterai** | Template resmi `https://s.hmif.dev/TemplateOrisinalitasHackvidia11.0` | **Menunggu unduh template resmi, tanda tangan basah Ketua Tim di atas materai fisik Rp10.000**, & tanda tangan anggota |
+| 6 | **Surat Pernyataan Orisinalitas Bermaterai** | Template resmi `https://s.hmif.dev/TemplateOrisinalitasARAHIN11.0` | **Menunggu unduh template resmi, tanda tangan basah Ketua Tim di atas materai fisik Rp10.000**, & tanda tangan anggota |
 
 ---
 
@@ -115,9 +115,9 @@ ARAHIN/
 
 ## 4. Agenda Mendesak Sebelum Pengumpulan (6 Desember 2026 Pukul 23.59 WIB)
 
-1. Memeriksa tautan resmi `https://s.hmif.dev/DokumenPendukungArkavidia11.0` untuk memastikan tidak ada template kop khusus panitia.
+1. Memeriksa tautan resmi `https://s.hmif.dev/DokumenPendukungARAHIN11.0` untuk memastikan tidak ada template kop khusus panitia.
 2. Melakukan tinjauan visual akhir atas `MBOYZ_Proposal.pdf` (13 halaman) dan `MBOYZ_LeanCanvas.pdf` (1 halaman) yang sudah bebas placeholder dan siap unggah.
-3. Merekam video penjelasan maksimal 5 menit mengikuti `VIDEO_SCRIPT_AND_CHECKLIST.md` (judul YouTube Unlisted `MBOYZ - ARAHIN - Hackvidia 11.0`) serta menandatangani `MBOYZ_SuratOrisinalitas.pdf` secara basah di atas materai fisik.
+3. Merekam video penjelasan maksimal 5 menit mengikuti `VIDEO_SCRIPT_AND_CHECKLIST.md` (judul YouTube Unlisted `MBOYZ - ARAHIN - ARAHIN 11.0`) serta menandatangani `MBOYZ_SuratOrisinalitas.pdf` secara basah di atas materai fisik.
 4. Pascakompetisi: memulai pengembangan pembungkus **Aplikasi Mobile Native** sambil mematuhi aturan bersih tanpa kode pra-sesi untuk repositori Hacking Day Final 29 hingga 31 Januari 2027.
 
 > Catatan 2026-12-06 v59: seluruh 11 dari 11 DOI pada Daftar Pustaka terverifikasi aktif `HTTP 200 OK` pada CrossRef API dan seluruh 19 rujukan kini memakai daftar penulis penuh tanpa `dkk.`, singkatan jurnal baku IEEE, serta judul asli verbatim. Dua wawancara primer nyata 6 Desember 2026 diarsipkan verbatim di `docs/riset-masalah/04-transkrip-pravalidasi-wawancara.md` dengan penandaan jujur pada segmen `[kurang jelas]`; validasi lanjutan 8 pengunjung tambahan dan 3 pengelola gedung dijadwalkan sebelum *Hacking Day*.

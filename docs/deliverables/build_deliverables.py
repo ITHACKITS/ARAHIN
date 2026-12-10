@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """
 ARAHIN Editorial 3-Pass PDF Build & Compliance Verification Engine (Official GSM Edition)
-Kompetisi : Hackvidia Arkavidia 11.0 HMIF ITB
+Kompetisi : ARAHIN
 Subtema   : AI for Inclusive Access
 
 100% Patuh Graphic Standard Manual (ARKAVVV.zip):
@@ -331,9 +331,9 @@ def merge_pdfs(pdf_paths: list[Path], output_path: Path) -> None:
 
     merged.set_metadata(
         {
-            "title": "ARAHIN - Proposal Hackvidia Arkavidia 11.0 HMIF ITB",
+            "title": "ARAHIN - Proposal ARAHIN",
             "subject": "Sistem Navigasi Ruang Dalam Berbasis Computer Vision, Voice AI, dan Augmented Reality",
-            "keywords": "ARAHIN, Hackvidia, Arkavidia 11.0, HMIF ITB, AI for Inclusive Access",
+            "keywords": "ARAHIN, ARAHIN, ARAHIN, HMIF ITB, AI for Inclusive Access",
         }
     )
     merged.save(str(output_path), garbage=3, deflate=True)

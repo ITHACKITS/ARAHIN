@@ -1,7 +1,7 @@
 # Lean Canvas: ARAHIN
 
 **Judul Karya:** ARAHIN: Sistem Navigasi Indoor Berbasis Computer Vision, Voice AI, dan Augmented Reality Guna Memudahkan Pengunjung Menemukan Lokasi Tujuan
-**Kompetisi:** Hackvidia Arkavidia 11.0 HMIF ITB
+**Kompetisi:** ARAHIN
 **Subtema:** AI for Inclusive Access
 **Tim:** MBOYZ · Institut Teknologi Sepuluh Nopember (ITS)
 **Berkas Cetak 1 Halaman:** [MBOYZ_LeanCanvas.pdf](MBOYZ_LeanCanvas.pdf) · Sumber edit: [NamaTim_LeanCanvas.html](NamaTim_LeanCanvas.html)

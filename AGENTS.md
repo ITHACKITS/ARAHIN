@@ -1,4 +1,4 @@
-# Workspace Rules & Context — Proyek ARAHIN (Hackvidia Arkavidia 11.0 ITB)
+# Workspace Rules & Context — Proyek ARAHIN (ARAHIN ITB)
 
 Dokumen ini menjadi panduan konteks wajib dan otomatis bagi setiap AI Agent (**Google Antigravity**, **Claude Code**, maupun agent lainnya) serta kolaborator tim pada repositori ini.
 
@@ -10,7 +10,7 @@ Setiap kali percakapan baru dimulai atau pekerjaan dilanjutkan oleh anggota tim 
 
 1. **`docs/MEMORY.md`** — Memuat *snapshot* kondisi terkini proyek, peta file/folder aktif, status *deliverables*, serta daftar keputusan/agenda terbuka tim.
 2. **`docs/HISTORY.md`** *(beserta `git status` / `git log -n 5`)* — Memuat catatan kronologis perubahan file, folder, dan alasan keputusan yang telah diambil sebelumnya.
-3. **`docs/HACKVIDIA_GUIDEBOOK.md`** — Konversi lengkap dan analisis objektif dari seluruh 17 halaman Guidebook resmi Hackvidia Arkavidia 11.0.
+3. **`docs/ARAHIN_GUIDEBOOK.md`** — Konversi lengkap dan analisis objektif dari seluruh 17 halaman Guidebook resmi ARAHIN.
 4. **`docs/PROJECT_CONCEPT.md`** — Rancangan konsep solusi **ARAHIN** yang sudah diselaraskan dengan kriteria lomba.
 
 ---
@@ -26,12 +26,12 @@ Agar konteks tidak pernah terputus antar-sesi maupun saat repositori diteruskan 
 
 ---
 
-## 3. Ringkasan Objektif Konteks Lomba Hackvidia — Arkavidia 11.0
+## 3. Ringkasan Objektif Konteks Lomba ARAHIN — ARAHIN
 
-*(Detail lengkap tersedia di `docs/HACKVIDIA_GUIDEBOOK.md`)*
+*(Detail lengkap tersedia di `docs/ARAHIN_GUIDEBOOK.md`)*
 
 - **Penyelenggara:** Himpunan Mahasiswa Informatika Institut Teknologi Bandung (HMIF ITB).
-- **Tema Utama Hackvidia:** ***Human-Centered Engineering in the AI Era*** — membangun solusi teknologi berbasis AI yang fungsional, *feasible*, relevan dengan masalah nyata manusia, serta mampu membuktikan secara kritis **kapan, bagaimana, dan sejauh mana AI perlu digunakan** (**bukan sekadar menjadikan AI sebagai fitur tambahan/kosmetik**).
+- **Tema Utama ARAHIN:** ***Human-Centered Engineering in the AI Era*** — membangun solusi teknologi berbasis AI yang fungsional, *feasible*, relevan dengan masalah nyata manusia, serta mampu membuktikan secara kritis **kapan, bagaimana, dan sejauh mana AI perlu digunakan** (**bukan sekadar menjadikan AI sebagai fitur tambahan/kosmetik**).
 - **5 Pilihan Subtema Resmi:**
   1. *AI for Daily Living*
   2. *AI for Health & Wellbeing*
@@ -40,13 +40,13 @@ Agar konteks tidak pernah terputus antar-sesi maupun saat repositori diteruskan 
   5. *AI for Community Impact*
 - **Aturan Kepesertaan & Orisinalitas Kunci:**
   - Tim terdiri atas **2–4 mahasiswa aktif D3/D4/S1** di Indonesia (boleh lintas institusi, bukan anggota biasa HMIF ITB).
-  - Karya wajib **orisinal**, dikembangkan khusus untuk Hackvidia Arkavidia 11.0, dan belum pernah dilombakan/memenangkan kompetisi sejenis. HKI tetap milik peserta.
+  - Karya wajib **orisinal**, dikembangkan khusus untuk ARAHIN, dan belum pernah dilombakan/memenangkan kompetisi sejenis. HKI tetap milik peserta.
 
 ### Tahap 1: Preliminary Stage (Tenggat Mutlak: 6 Desember 2026, 23.59 WIB — Tanpa Toleransi)
 Seluruh 4 *deliverables* berikut wajib lengkap agar tidak gugur:
 1. **Lean Canvas (`<Nama Tim>_LeanCanvas.pdf`):** PDF tepat **1 halaman** visual/tabel (ID/EN), memuat 9 komponen wajib (*Problem, Customer Segments, Unique Value Proposition, Solution, Channels, Revenue Streams, Cost Structure, Key Metrics, Unfair Advantage*).
 2. **Proposal (`<Nama Tim>_Proposal.pdf`):** Kertas **A4, Times New Roman 12pt, line spacing 1.5, margin 1 inci di semua sisi**, panjang **maksimal 10 halaman teks** *(di luar cover dan lampiran wireframe/prototype)*. Mencakup 7 bagian: (1) Ringkasan Eksekutif, (2) Latar Belakang & Analisis Masalah berbasis data/fakta, (3) Deskripsi Solusi *human-centered* & keunikan, (4) Implementasi AI (domain AI & alasan pemilihan), (5) Desain UX & *Wireframe Low-Fidelity*, (6) Rencana Data AI, (7) Rancangan Implementasi, Dampak, & Keberlanjutan (sinkron dengan *Lean Canvas*).
-3. **Video Penjelasan (YouTube Unlisted):** Durasi **maksimal 5 menit**, judul `<Nama Tim> - Nama Solusi - Hackvidia 11.0`, berisi perkenalan tim & masalah, solusi & cara kerja AI, *walkthrough wireframe low-fidelity*, serta *feasibility* & dampak.
+3. **Video Penjelasan (YouTube Unlisted):** Durasi **maksimal 5 menit**, judul `<Nama Tim> - Nama Solusi - ARAHIN 11.0`, berisi perkenalan tim & masalah, solusi & cara kerja AI, *walkthrough wireframe low-fidelity*, serta *feasibility* & dampak.
 4. **Surat Pernyataan Orisinalitas (`<Nama Tim>_SuratOrisinalitas.pdf`):** Sesuai template resmi panitia, ditandatangani seluruh anggota (**Ketua Tim wajib tanda tangan basah di atas materai**, anggota lain boleh tanda tangan digital).
 
 **Bobot Penilaian Preliminary Stage (100%):**

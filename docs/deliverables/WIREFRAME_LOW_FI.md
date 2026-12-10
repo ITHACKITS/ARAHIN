@@ -1,6 +1,6 @@
 # Desain UX dan Wireframe Low-Fidelity ARAHIN
 
-Dokumen ini merangkum alur kerja pengguna dan kerangka *wireframe low-fidelity* untuk kebutuhan Bab 5 dan Lampiran Proposal resmi Hackvidia Arkavidia 11.0 sesuai ketentuan Guidebook halaman 9.
+Dokumen ini merangkum alur kerja pengguna dan kerangka *wireframe low-fidelity* untuk kebutuhan Bab 5 dan Lampiran Proposal resmi ARAHIN sesuai ketentuan Guidebook halaman 9.
 
 ## 1. Alur Utama Pengunjung Menemukan Lokasi Tujuan
 

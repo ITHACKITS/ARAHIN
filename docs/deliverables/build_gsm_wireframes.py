@@ -1273,7 +1273,7 @@ def qr_matrix_svg(size_px: int = 90) -> str:
 # OFFICIAL ARAHIN GSM HEADER BAND & UNCLIPPED POP-OUT BALLOON FOOTER BAND
 # =============================================================================
 def gsm_header_band(title: str, subtitle: str, badge_label: str) -> str:
-    crane_b64 = b64_file(LOGOS_DIR / "logo-hackvidia-crane.png")
+    crane_b64 = b64_file(LOGOS_DIR / "logo-arahin-crane.png")
     return f"""
     <header class="gsm-hdr">
       <svg class="hdr-bg-svg" viewBox="0 0 2960 144" preserveAspectRatio="xMidYMid slice">
@@ -1329,7 +1329,7 @@ def gsm_header_band(title: str, subtitle: str, badge_label: str) -> str:
         <div class="hdr-right">
           <span class="hdr-mono">{html.escape(badge_label)}</span>
           <div class="hdr-crane-medallion">
-            <img src="{crane_b64}" alt="Hackvidia" />
+            <img src="{crane_b64}" alt="ARAHIN" />
           </div>
         </div>
       </div>
@@ -1377,7 +1377,7 @@ def gsm_footer_band(balloon_file: str = "balloon-0.png") -> str:
         <rect x="2068" y="48" width="10" height="10" fill="{KERTAS}"/>
 
         <text x="2752" y="65" text-anchor="end" font-family="Atkinson Hyperlegible Mono, monospace" font-size="18.5" font-weight="700" letter-spacing="1.5" fill="{KERTAS}">
-          ARAHIN · HACKVIDIA 11.0 · AI FOR INCLUSIVE ACCESS
+          ARAHIN · ARAHIN 11.0 · AI FOR INCLUSIVE ACCESS
         </text>
 
         <g transform="translate(2798, 18)">

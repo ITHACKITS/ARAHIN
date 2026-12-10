@@ -601,7 +601,7 @@ def build_sky_balloons_and_birds() -> str:
             c_top=LANGIT_LIT, c_lit=LANGIT_BRIGHT, c_mid=LANGIT_DARK, c_shade=BIRU, c_deep=BIRU_700,
         ),
 
-        # --- SOARING GEOMETRIC ORIGAMI BIRDS (Gambar 2 Wunder Faire style, echoing Hackvidia Crane!) ---
+        # --- SOARING GEOMETRIC ORIGAMI BIRDS (Gambar 2 Wunder Faire style, echoing ARAHIN Crane!) ---
         # Bird 1: Bold Biru & Langit origami bird soaring high in the open sky beside ARAHIN (clear of subtitle!)
         origami_bird_3d(
             14.85, 2.85, sc=0.78, rot=-14.0,
@@ -1281,7 +1281,7 @@ def build_creative_3d_skyline_footer() -> str:
     hmif_im = Image.open(LOGOS_DIR / "logo-hmif-itb.png")
     hmif_h = 1.06
     hmif_w = hmif_h * (hmif_im.width / hmif_im.height)
-    crane_im = Image.open(LOGOS_DIR / "logo-hackvidia-crane.png")
+    crane_im = Image.open(LOGOS_DIR / "logo-arahin-crane.png")
     crane_h = 1.24
     crane_w = crane_h * (crane_im.width / crane_im.height)
 
@@ -1306,7 +1306,7 @@ def build_creative_3d_skyline_footer() -> str:
     xc += hmif_w + gap
     p.append(f'<rect x="{xc:.3f}" y="{py0+0.34:.3f}" width="{div_w:.3f}" height="{ph-0.68:.3f}" fill="{KERTAS_300}"/>')
     xc += div_w + gap
-    p.append(f'<image href="{_b64(LOGOS_DIR / "logo-hackvidia-crane.png")}" x="{xc:.3f}" y="{py0 + (ph-crane_h)/2.0:.3f}" width="{crane_w:.3f}" height="{crane_h:.3f}"/>')
+    p.append(f'<image href="{_b64(LOGOS_DIR / "logo-arahin-crane.png")}" x="{xc:.3f}" y="{py0 + (ph-crane_h)/2.0:.3f}" width="{crane_w:.3f}" height="{crane_h:.3f}"/>')
     p.append("</g>")
 
     return "\n".join(p)

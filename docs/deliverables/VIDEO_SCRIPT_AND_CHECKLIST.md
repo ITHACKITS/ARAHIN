@@ -1,7 +1,7 @@
 # Panduan Naskah Video 5 Menit dan Daftar Periksa Submisi Preliminary Stage
 
 **Target Durasi Video:** 4 menit 30 detik agar aman di bawah batas maksimal 5 menit.
-**Format Unggah YouTube:** Link **Unlisted** dengan judul wajib `MBOYZ - ARAHIN - Hackvidia 11.0`.
+**Format Unggah YouTube:** Link **Unlisted** dengan judul wajib `MBOYZ - ARAHIN - ARAHIN 11.0`.
 **Batas Akhir Pengumpulan:** Minggu, 6 Desember 2026, pukul 23.59 WIB tanpa toleransi keterlambatan.
 
 ---
@@ -11,7 +11,7 @@
 ### Segmen 1: Perkenalan Tim dan Masalah Nyata · 0.00 sampai 0.45
 - **Visual:** Kamera anggota tim dilanjutkan slide ringkas data lapangan Indonesia dan Diagram Fishbone Bab 2.
 - **Poin Bicara:**
-  Halo dewan juri Hackvidia Arkavidia 11.0. Kami dari tim MBOYZ dari Institut Teknologi Sepuluh Nopember memperkenalkan **ARAHIN**, sistem navigasi indoor berbasis Computer Vision, Voice AI, dan Augmented Reality guna memudahkan pengunjung menemukan lokasi tujuan. Masalahnya nyata di sekitar kita: begitu memasuki bangunan bertingkat, sinyal GPS melemah hingga 61 dB di beton sehingga pengunjung baru di mal Indonesia menghabiskan tambahan 8 hingga 12 menit mencari ruangan, 61,1 persen penyandang disabilitas non-kasat mata menunjuk minimnya penunjuk arah sebagai masalah dan 58,3 persen merasa cemas di ruang publik, dan riset di Kampus ITB Ganesha menunjukkan rute tangga menambah beban jalan terasa hingga 60 persen. Sementara itu, solusi pemetaan global berbiaya jutaan rupiah per bulan dan masyarakat Indonesia enggan menginstal aplikasi khusus hanya untuk sekali berkunjung.
+  Halo dewan juri ARAHIN. Kami dari tim MBOYZ dari Institut Teknologi Sepuluh Nopember memperkenalkan **ARAHIN**, sistem navigasi indoor berbasis Computer Vision, Voice AI, dan Augmented Reality guna memudahkan pengunjung menemukan lokasi tujuan. Masalahnya nyata di sekitar kita: begitu memasuki bangunan bertingkat, sinyal GPS melemah hingga 61 dB di beton sehingga pengunjung baru di mal Indonesia menghabiskan tambahan 8 hingga 12 menit mencari ruangan, 61,1 persen penyandang disabilitas non-kasat mata menunjuk minimnya penunjuk arah sebagai masalah dan 58,3 persen merasa cemas di ruang publik, dan riset di Kampus ITB Ganesha menunjukkan rute tangga menambah beban jalan terasa hingga 60 persen. Sementara itu, solusi pemetaan global berbiaya jutaan rupiah per bulan dan masyarakat Indonesia enggan menginstal aplikasi khusus hanya untuk sekali berkunjung.
 
 ### Segmen 2: Solusi dan Cara Kerja Dua Pilar AI · 0.45 sampai 2.00
 - **Visual:** Tampilkan Diagram Arsitektur Hibrida End-to-End Gambar 2 dan Tabel Validasi Batas AI Bab 4.
@@ -37,10 +37,10 @@
 
 ## 2. Daftar Periksa Akhir Sebelum Unggah Submisi
 
-- [ ] Periksa tautan resmi panitia `https://s.hmif.dev/DokumenPendukungArkavidia11.0` untuk memastikan tidak ada ketentuan kop tambahan.
+- [ ] Periksa tautan resmi panitia `https://s.hmif.dev/DokumenPendukungARAHIN11.0` untuk memastikan tidak ada ketentuan kop tambahan.
 - [x] Ganti identitas tim, nama anggota, foto, dan institusi menjadi **Tim MBOYZ (ITS)** pada Cover, Proposal, dan Lean Canvas, lalu ekspor sebagai `MBOYZ_Proposal.pdf` dan `MBOYZ_LeanCanvas.pdf`.
 - [x] Verifikasi `MBOYZ_LeanCanvas.pdf` berjumlah tepat **1 halaman** A4 Landscape dan seluruh angka sinkron dengan Proposal.
 - [x] Verifikasi `MBOYZ_Proposal.pdf` berukuran A4, **Times New Roman 12pt asli bukan LiberationSerif**, spasi 1,5 termasuk Daftar Pustaka 19 rujukan, margin 1 inci, maksimal **10 halaman teks** di luar sampul dan 2 halaman lampiran wireframe ukuran penuh.
-- [ ] Unggah video ke YouTube berstatus **Unlisted**, durasi di bawah 5 menit, judul `MBOYZ - ARAHIN - Hackvidia 11.0`, lalu uji buka pada mode penyamaran.
-- [ ] Unduh template resmi `https://s.hmif.dev/TemplateOrisinalitasHackvidia11.0`, lengkapi **tanda tangan basah Ketua Tim di atas materai** serta tanda tangan anggota lain, lalu simpan sebagai `MBOYZ_SuratOrisinalitas.pdf`.
+- [ ] Unggah video ke YouTube berstatus **Unlisted**, durasi di bawah 5 menit, judul `MBOYZ - ARAHIN - ARAHIN 11.0`, lalu uji buka pada mode penyamaran.
+- [ ] Unduh template resmi `https://s.hmif.dev/TemplateOrisinalitasARAHIN11.0`, lengkapi **tanda tangan basah Ketua Tim di atas materai** serta tanda tangan anggota lain, lalu simpan sebagai `MBOYZ_SuratOrisinalitas.pdf`.
 - [ ] Unggah seluruh berkas melalui tautan resmi panitia sebelum **6 Desember 2026 pukul 21.00 WIB** agar aman dari kendala jaringan menjelang penutupan 23.59 WIB.

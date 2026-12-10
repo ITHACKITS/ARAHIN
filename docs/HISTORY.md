@@ -1,4 +1,4 @@
-# Project Change & Decision History — ARAHIN (Hackvidia Arkavidia 11.0)
+# Project Change & Decision History — ARAHIN (ARAHIN)
 
 > **Fungsi Dokumen:** Mencatat jejak kronologis (*append-only changelog*) atas setiap penambahan, perubahan, pemindahan, atau penghapusan file/folder serta keputusan penting tim. Dokumen ini memastikan siapa pun anggota tim atau AI Agent (**Antigravity** maupun **Claude Code**) yang melanjutkan pekerjaan selalu memahami riwayat konteks secara utuh.
 
@@ -36,7 +36,7 @@ Setiap kali ada perubahan file/folder atau keputusan baru, tambahkan entri terba
 - **Ringkasan & Alasan Objektif:**
   1. Mengarsipkan transkrip verbatim dua wawancara lapangan nyata 6 Desember 2026 ke `docs/riset-masalah/04-transkrip-pravalidasi-wawancara.md` beserta matriks anti-overclaim yang memisahkan temuan sahih dari segmen `[kurang jelas]` akibat derau latar.
   2. Mengintegrasikan pra-validasi primer tersebut secara jujur ke Bab 2.3 tanpa menebak nama mal dari ASR `TV` dan tanpa mengklaim persetujuan konsep pada menit `02:04` Video 2 yang kurang jelas, sekaligus memperluas skenario pengguna frekuensi tinggi kurir pesan-antar mal pada Bab 2.1, 2.3, Tabel 1 K1, Bab 5.1, Bab 7.5, dan *Lean Canvas*. Validasi lanjutan 8 pengunjung tambahan dan 3 pengelola gedung untuk uji kesediaan membayar tetap dijadwalkan sebelum *Hacking Day*.
-  3. Menutup seluruh celah substansi rubrik Hackvidia 11.0 pada `NamaTim_Proposal.html`: pertahanan kompetitif 3 lapis Bab 3.2; skema JSON ketat Pilar 1 dan 2, estimasi biaya token `<Rp3.000/lantai` dan `~Rp15/kueri` setara Rp15.000/1.000 kueri dan Rp45.000/3.000 kueri, *timeout* 4 detik, alasan penolakan OCR/YOLO/Mask R-CNN dan *Web Speech API*, serta jalur migrasi model *self-hosted* domestik pada Bab 4.2; label `ARIA live region` pada Bab 5.1; GTM 3 tahap, target *churn* bulanan `<1,3 persen` atau retensi tahunan `>=85 persen`, dan uji stres BEP biaya tetap Rp8 juta pada `7 Pro` atau `20 Starter` di Bab 7.4; target spesifik **SDGs 10.2 dan 11.7**, efisiensi cetak rambu sementara, dan evaluasi waktu tempuh sebelum-sesudah di Bab 7.5; serta baris risiko baru `R06` *vendor lock-in* API pada Tabel 8.
+  3. Menutup seluruh celah substansi rubrik ARAHIN 11.0 pada `NamaTim_Proposal.html`: pertahanan kompetitif 3 lapis Bab 3.2; skema JSON ketat Pilar 1 dan 2, estimasi biaya token `<Rp3.000/lantai` dan `~Rp15/kueri` setara Rp15.000/1.000 kueri dan Rp45.000/3.000 kueri, *timeout* 4 detik, alasan penolakan OCR/YOLO/Mask R-CNN dan *Web Speech API*, serta jalur migrasi model *self-hosted* domestik pada Bab 4.2; label `ARIA live region` pada Bab 5.1; GTM 3 tahap, target *churn* bulanan `<1,3 persen` atau retensi tahunan `>=85 persen`, dan uji stres BEP biaya tetap Rp8 juta pada `7 Pro` atau `20 Starter` di Bab 7.4; target spesifik **SDGs 10.2 dan 11.7**, efisiensi cetak rambu sementara, dan evaluasi waktu tempuh sebelum-sesudah di Bab 7.5; serta baris risiko baru `R06` *vendor lock-in* API pada Tabel 8.
   4. Memulihkan **seluruh nama penulis penuh IEEE tanpa `dkk.`** termasuk 6 penulis Ashraf `[18]` beserta singkatan jurnal baku IEEE pada seluruh 19 entri Daftar Pustaka `Times New Roman 12pt` spasi `1,5` dengan `padding-left: 26pt`.
   5. Memperbaiki temuan mikro terakhir pada `NamaTim_LeanCanvas.html`: mengubah `menunjuk tanpa rambu` menjadi `melaporkan ketiadaan rambu`, menambahkan target retensi tahunan `>=85%` / *churn* `<1,3%`, segmen `kurir pesan-antar`, estimasi `sekitar Rp15/kueri`, dan atribusi `Pra-validasi wawancara 6 Des 2026`.
   6. Pemeriksa independen `business-ops-manager` menyelesaikan audit `v59` berstatus **`PASS`** dengan skor presisi 0,1 poin **`94,6 / 100,0`** melonjak `+10,0` poin dari baseline `84,6`: Pemahaman Masalah `19,2/20`, Inovasi & Solusi `18,8/20`, Implementasi AI `19,1/20`, Kelayakan Bisnis `13,7/15`, Potensi Dampak `14,0/15`, dan Format `9,8/10`. `MBOYZ_Proposal.pdf` `15.599.736` byte (`13` halaman, `Body=10`, halaman 11 berakhir `240,61 mm` dengan sisa `30,99 mm`, `toc_count=32`, `link_count=67`, `0` LiberationSerif, `0` non-black TNR, `0` `dkk.`, `exact_pixel_match=True` dengan `max_rgba_diff=0` pada p12 dan p13); `MBOYZ_LeanCanvas.pdf` `330.772` byte (`1` halaman A4 Landscape `297,01 x 209,89 mm`, `0` overflow).
@@ -67,7 +67,7 @@ Setiap kali ada perubahan file/folder atau keputusan baru, tambahkan entri terba
   - `~ docs/MEMORY.md`, `docs/HISTORY.md`
 - **Ringkasan & Alasan Objektif:**
   1. Mengubah seluruh warna teks judul bab, subbab, judul lampiran, prosa, keterangan tabel dan gambar, serta sel isi tabel pada `NamaTim_Proposal.html` dan `templates/appendix.html` menjadi hitam murni `#000000` dengan mempertahankan tautan klikabel biru `#1D4ED8`, bookmark PDF, serta teks putih header tabel gelap `#0F294A`.
-  2. Menerapkan hierarki ukuran judul akademik yang tegas yakni Induk Bab `14pt` tebal, Anak Subbab `13pt` tebal, dan Isi Prosa `12pt` spasi `1,5` asli, serta menguji empiris ukuran font tabel dengan hasil `9pt` pas 10 halaman pada `264,16 mm` sedangkan `9,5pt` hingga `12pt` meluber menjadi 11 sampai 12 halaman dan melanggar batas maksimal 10 halaman teks Guidebook Hackvidia 11.0.
+  2. Menerapkan hierarki ukuran judul akademik yang tegas yakni Induk Bab `14pt` tebal, Anak Subbab `13pt` tebal, dan Isi Prosa `12pt` spasi `1,5` asli, serta menguji empiris ukuran font tabel dengan hasil `9pt` pas 10 halaman pada `264,16 mm` sedangkan `9,5pt` hingga `12pt` meluber menjadi 11 sampai 12 halaman dan melanggar batas maksimal 10 halaman teks Guidebook ARAHIN 11.0.
   3. Subagen `ui-designer` merombak jalur lantai pada Layar 6 di `build_gsm_wireframes.py` agar bentukan pita dan 5 chevron perspektif 3D-nya seragam dengan Layar 4 atas dalam gradasi hijau kedatangan `#44C488` hingga `#1F6E4A` menuju cincin elips di lantai kayu `R. 402`, sekaligus menambahkan `fill="none"` pada path centang putih agar artefak segitiga hitam hilang sepenuhnya.
   4. Subagen `business-ops-manager` menyelesaikan audit QA independen akhir berstatus **PASS** pada `MBOYZ_Proposal.pdf` berukuran `15.484.628` byte dengan `total_pages=13`, `toc_count=32`, `link_count=67`, nol kebocoran warna nonhitam di luar 67 tautan biru dan header gelap pada halaman 2 hingga 13, `liberation_hits=[]`, `margin_violations=[]`, serta `exact_pixel_match=True` dengan `channel_max_diff=[0, 0, 0]` pada halaman 12 dan 13.
 
@@ -206,7 +206,7 @@ Setiap kali ada perubahan file/folder atau keputusan baru, tambahkan entri terba
   - `~ .agents/handoff/wireframe-gsm-phone/ui-designer.out.md`
   - `~ docs/MEMORY.md`, `docs/HISTORY.md`
 - **Ringkasan & Alasan Objektif:**
-  1. Merombak ulang `build_gsm_wireframes.py` mengikuti gaya editorial bersih referensi user dengan menyelaraskan total seluruh elemen visual terhadap `header-band.png` termasuk pita chevron `#EEF3FA`, gedung 3D GSM, chevron Kunyit-Bata, pita `#151B3C`, dan medali crane Hackvidia; `footer-band.png` termasuk blok Bauhaus 4 kuadran, identitas `Tim MBOYZ · Institut Teknologi Sepuluh Nopember`, siluet skyline 3D bertingkat, serta motif keranjang balon; dan `cover-bg.png` termasuk diorama 3D *Tower Sains*, bukit kertas berlapis, balon origami, serta 11 ikon resmi GSM `docs/assets/gsm/icons/*.svg`.
+  1. Merombak ulang `build_gsm_wireframes.py` mengikuti gaya editorial bersih referensi user dengan menyelaraskan total seluruh elemen visual terhadap `header-band.png` termasuk pita chevron `#EEF3FA`, gedung 3D GSM, chevron Kunyit-Bata, pita `#151B3C`, dan medali crane ARAHIN; `footer-band.png` termasuk blok Bauhaus 4 kuadran, identitas `Tim MBOYZ · Institut Teknologi Sepuluh Nopember`, siluet skyline 3D bertingkat, serta motif keranjang balon; dan `cover-bg.png` termasuk diorama 3D *Tower Sains*, bukit kertas berlapis, balon origami, serta 11 ikon resmi GSM `docs/assets/gsm/icons/*.svg`.
   2. Mengganti bingkai ponsel berat dan kartu bertepi tebal dengan bingkai `#121F3D` tipis minimalis, kartu tonal tanpa border, lembar bawah putih melengkung tumpang tindih pada Layar 1, 3, 4, 5, dan 6, kartu destinasi berilustrasi 3D pada Layar 2, serta grafik batang vertikal berkapsul pada Layar 1 dan Layar 7.
   3. Menguji render kedua PNG `2960 x 1520` px pada 300 DPI dan membangun ulang `MBOYZ_Proposal.pdf` terverifikasi `Cover=1, Body=10, Total=13`, `toc_count=32`, `link_count=67`, nol `LiberationSerif`, serta nol pelanggaran margin maupun ukuran kertas.
 
@@ -235,19 +235,19 @@ Setiap kali ada perubahan file/folder atau keputusan baru, tambahkan entri terba
 ### [2026-12-06 13:13 WIB] : `[KONSEP/KEPUTUSAN]` Perubahan Nama Tim Menjadi Tim MBOYZ di Seluruh Berkas & PDF Submisi (v41)
 - **Perubahan File/Folder:**
   - `+ docs/deliverables/MBOYZ_Proposal.pdf`, `+ docs/deliverables/MBOYZ_LeanCanvas.pdf`
-  - `- docs/deliverables/digendongtitut_Proposal.pdf`, `- docs/deliverables/digendongtitut_LeanCanvas.pdf`
-  - `~ docs/deliverables/{build_deliverables.py,build_gsm_bands.py,templates/cover.html,NamaTim_LeanCanvas.html,PROPOSAL_HACKVIDIA.md,LEAN_CANVAS.md,VIDEO_SCRIPT_AND_CHECKLIST.md}`
+  - `- docs/deliverables/overseas_Proposal.pdf`, `- docs/deliverables/overseas_LeanCanvas.pdf`
+  - `~ docs/deliverables/{build_deliverables.py,build_gsm_bands.py,templates/cover.html,NamaTim_LeanCanvas.html,PROPOSAL_ARAHIN.md,LEAN_CANVAS.md,VIDEO_SCRIPT_AND_CHECKLIST.md}`
   - `~ docs/assets/gsm/bands/{footer-band.svg,footer-band.png}`, `README.md`, `CATATAN_REVISI.md`, `docs/MEMORY.md`, `docs/HISTORY.md`
-- **Ringkasan & Alasan Objektif:** Mengubah seluruh identitas tim, default skrip generator, footer, cover, Lean Canvas, naskah panduan video, dan nama berkas PDF submisi dari `digendongtitut` menjadi `MBOYZ`, serta membangun ulang `MBOYZ_Proposal.pdf` terverifikasi `Cover=1, Body=10, Total=13`, `toc_count=32`, `link_count=67`, nol `LiberationSerif`, dan `MBOYZ_LeanCanvas.pdf` tepat 1 halaman.
+- **Ringkasan & Alasan Objektif:** Mengubah seluruh identitas tim, default skrip generator, footer, cover, Lean Canvas, naskah panduan video, dan nama berkas PDF submisi dari `overseas` menjadi `MBOYZ`, serta membangun ulang `MBOYZ_Proposal.pdf` terverifikasi `Cover=1, Body=10, Total=13`, `toc_count=32`, `link_count=67`, nol `LiberationSerif`, dan `MBOYZ_LeanCanvas.pdf` tepat 1 halaman.
 
 ### [2026-12-06 11:35 WIB] : `[DOKUMENTASI]` Penyesuaian Proporsi Sirip Ekor Ikan Fishbone (v40)
 - **Perubahan File/Folder:**
-  - `~ docs/deliverables/NamaTim_Proposal.html`, `docs/deliverables/digendongtitut_Proposal.pdf`, `docs/HISTORY.md`
+  - `~ docs/deliverables/NamaTim_Proposal.html`, `docs/deliverables/overseas_Proposal.pdf`, `docs/HISTORY.md`
 - **Ringkasan & Alasan Objektif:** Memperbesar tinggi sirip ekor bercabang menjadi `82px` lengkap dengan garis sirip halus agar seimbang proporsional terhadap kepala ikan `#0F294A` tanpa menabrak ranting horizontal; rebuild `v40` terverifikasi `Cover=1, Body=10, Total=13`, `toc_count=32`, `link_count=67`.
 
 ### [2026-12-06 11:32 WIB] : `[DOKUMENTASI]` Penyempurnaan Kepala Ikan & Jarak Panah Tulang Rusuk Fishbone (v39)
 - **Perubahan File/Folder:**
-  - `~ docs/deliverables/NamaTim_Proposal.html`, `docs/deliverables/digendongtitut_Proposal.pdf`, `docs/HISTORY.md`
+  - `~ docs/deliverables/NamaTim_Proposal.html`, `docs/deliverables/overseas_Proposal.pdf`, `docs/HISTORY.md`
 - **Ringkasan & Alasan Objektif:** Memundurkan pertemuan rusuk merah dan hijau ke `x=360` agar terpisah bersih dari mata panah tulang punggung, serta membentuk siluet kepala ikan `#0F294A` dengan lengkung insang kiri, moncong tirus kanan, dan mata geometris ringkas; rebuild `v39` terverifikasi `Cover=1, Body=10, Total=13`.
 
 ### [2026-12-06 11:28 WIB] : `[DOKUMENTASI]` Penyelarasan Warna Header Biru Gelap Sampul, Penghapusan Celah Tepi Kanan, dan Redesain Fishbone Sejati (v38)
@@ -255,61 +255,61 @@ Setiap kali ada perubahan file/folder atau keputusan baru, tambahkan entri terba
   - `~ docs/deliverables/build_gsm_bands.py`, `docs/assets/gsm/bands/header-band*.png`
   - `~ docs/deliverables/build_deliverables.py`
   - `~ docs/deliverables/NamaTim_Proposal.html`
-  - `~ docs/deliverables/digendongtitut_Proposal.pdf`
+  - `~ docs/deliverables/overseas_Proposal.pdf`
   - `~ docs/MEMORY.md`, `docs/HISTORY.md`
 - **Ringkasan & Alasan Objektif:**
   1. Menyesuaikan warna pita kanan `build_header_band_svg` dari `#22468C` menjadi `#151B3C` agar menyambung harmonis dengan warna awan bawah Sampul, serta menutup celah putih subpiksel tepi kanan dengan menambahkan `preserveAspectRatio="none"` pada `svg_open`, memperlebar bleed `.hdr-wrap img` dan `.ftr-wrap img`, dan menambahkan segel tepi kanan `page.draw_rect` di `stamp_per_page_balloons`.
   2. Mengubah `Gambar 1` di `NamaTim_Proposal.html` menjadi diagram Ishikawa *Fishbone* sejati berlatar transparan dengan sirip ekor kiri, tulang punggung horizontal, 4 tulang rusuk diagonal terbuka, 12 cabang horizontal beserta teks penyebab, pil kategori bernomor ringkas, serta kepala ikan `#0F294A`, dan mengatur lebar SVG ke `79%` agar akhir subbab `2.3` tetap utuh di halaman 2 isi sebelum Bab 3 di halaman 3 isi.
-  3. Membangun ulang `digendongtitut_Proposal.pdf` (`v38`) terverifikasi `Cover=1, Body=10, Total=13`, `toc_count=32`, `link_count=67`, nol `LiberationSerif`, dan nol celah putih kanan.
+  3. Membangun ulang `overseas_Proposal.pdf` (`v38`) terverifikasi `Cover=1, Body=10, Total=13`, `toc_count=32`, `link_count=67`, nol `LiberationSerif`, dan nol celah putih kanan.
 
 ### [2026-12-06 11:25 WIB] : `[DOKUMENTASI]` Gaya Sitasi IEEE Interaktif, Penghapusan Siluet Header, Penyelarasan KBBI/EYD V, dan Kohesi Naskah (v36)
 - **Perubahan File/Folder:**
   - `~ docs/deliverables/build_gsm_bands.py`, `docs/assets/gsm/bands/header-band*.png`
   - `~ docs/deliverables/build_deliverables.py`
-  - `~ docs/deliverables/NamaTim_Proposal.html`, `docs/deliverables/PROPOSAL_HACKVIDIA.md`, `docs/deliverables/templates/appendix.html`
-  - `~ docs/deliverables/digendongtitut_Proposal.pdf`
+  - `~ docs/deliverables/NamaTim_Proposal.html`, `docs/deliverables/PROPOSAL_ARAHIN.md`, `docs/deliverables/templates/appendix.html`
+  - `~ docs/deliverables/overseas_Proposal.pdf`
   - `~ docs/MEMORY.md`, `docs/HISTORY.md`
 - **Ringkasan & Alasan Objektif:**
   1. Menerapkan gaya sitasi bernomor IEEE standar proposal teknik berupa superskrip klikabel `[1]..[19]` bertaut ke `#ref-1..#ref-19` pada `Daftar Pustaka` dengan tautan DOI/URL aktif serta memperbarui `merge_pdfs` + `attach_pdf_bookmarks` di `build_deliverables.py` berbasis PyMuPDF agar 67 tautan internal/eksternal dan 32 PDF Outline Bookmarks terjaga utuh.
-  2. Menghapus siluet gelap bertingkat di belakang teks `PRELIMINARY PROPOSAL` dan emblem Hackvidia pada pita kanan `build_header_band_svg` (`build_gsm_bands.py`) sehingga pita kanan header tampil biru solid bersih.
+  2. Menghapus siluet gelap bertingkat di belakang teks `PRELIMINARY PROPOSAL` dan emblem ARAHIN pada pita kanan `build_header_band_svg` (`build_gsm_bands.py`) sehingga pita kanan header tampil biru solid bersih.
   3. Menyelaraskan penulisan kata majemuk dan serapan sesuai KBBI/EYD V (*tak kasatmata*, *nonbarometer*, *nonkomersial*, *pascafinalisasi*, *pascakompetisi*, *tembolok luring*, *kendali pengaman*, *penyiapan awal*, *pemantauan*, *pusat perbelanjaan*, serta huruf miring untuk istilah asing teknis) dan menambahkan frasa penghubung antarkalimat/antarsubbab di seluruh Bab 1 hingga 7.
-  4. Membangun ulang `digendongtitut_Proposal.pdf` (`v36`) terverifikasi tepat 13 halaman (`Cover=1, Body=10, Total=13`), `toc_count=32`, `link_count=67`, nol `LiberationSerif`, nol pelanggaran margin maupun karakter terlarang.
+  4. Membangun ulang `overseas_Proposal.pdf` (`v36`) terverifikasi tepat 13 halaman (`Cover=1, Body=10, Total=13`), `toc_count=32`, `link_count=67`, nol `LiberationSerif`, nol pelanggaran margin maupun karakter terlarang.
 
 ### [2026-12-06 11:02 WIB] : `[DOKUMENTASI]` Penyempurnaan Diksi Akademis Formal Menyeluruh pada Proposal dan Lampiran (v35)
 - **Perubahan File/Folder:**
   - `~ docs/deliverables/NamaTim_Proposal.html`
-  - `~ docs/deliverables/PROPOSAL_HACKVIDIA.md`
+  - `~ docs/deliverables/PROPOSAL_ARAHIN.md`
   - `~ docs/deliverables/templates/appendix.html`
-  - `~ docs/deliverables/digendongtitut_Proposal.pdf`
+  - `~ docs/deliverables/overseas_Proposal.pdf`
   - `~ docs/MEMORY.md`, `docs/HISTORY.md`
 - **Ringkasan & Alasan Objektif:**
-  1. Mengaudit serta memperbaiki seluruh kata dan frasa bernada kolokial atau kurang profesional di `NamaTim_Proposal.html`, `PROPOSAL_HACKVIDIA.md`, diagram SVG, dan `templates/appendix.html`, antara lain mengganti *Sinkron penuh dengan Lean Canvas* menjadi *Selaras dengan rancangan pada Lean Canvas*, *HP murah* menjadi *ponsel terjangkau*, *meleset/buram* menjadi *bergeser/resolusi rendah*, *tolak jujur/apa adanya* menjadi *penolakan eksplisit/secara transparan*, *juknis* menjadi *petunjuk teknis*, *lengan pegal* menjadi *kelelahan lengan*, serta *via/plus/lewat* menjadi kata hubung formal *melalui/serta/disertai*.
-  2. Membangun ulang `digendongtitut_Proposal.pdf` (`v35`) di Windows dengan hasil 13 halaman (`Cover=1, Body=10, Total=13`), nol `LiberationSerif`, nol pelanggaran margin maupun ukuran kertas, serta pratinjau halaman 1 hingga 10 tersusun rapi dan `Daftar Pustaka` selesai utuh di halaman 10.
+  1. Mengaudit serta memperbaiki seluruh kata dan frasa bernada kolokial atau kurang profesional di `NamaTim_Proposal.html`, `PROPOSAL_ARAHIN.md`, diagram SVG, dan `templates/appendix.html`, antara lain mengganti *Sinkron penuh dengan Lean Canvas* menjadi *Selaras dengan rancangan pada Lean Canvas*, *HP murah* menjadi *ponsel terjangkau*, *meleset/buram* menjadi *bergeser/resolusi rendah*, *tolak jujur/apa adanya* menjadi *penolakan eksplisit/secara transparan*, *juknis* menjadi *petunjuk teknis*, *lengan pegal* menjadi *kelelahan lengan*, serta *via/plus/lewat* menjadi kata hubung formal *melalui/serta/disertai*.
+  2. Membangun ulang `overseas_Proposal.pdf` (`v35`) di Windows dengan hasil 13 halaman (`Cover=1, Body=10, Total=13`), nol `LiberationSerif`, nol pelanggaran margin maupun ukuran kertas, serta pratinjau halaman 1 hingga 10 tersusun rapi dan `Daftar Pustaka` selesai utuh di halaman 10.
 
 ### [2026-12-06 10:48 WIB] : `[DOKUMENTASI]` Penggantian Card Callout Persona Menjadi Satu Paragraf Prosa Alami (v33)
 - **Perubahan File/Folder:**
   - `~ docs/deliverables/NamaTim_Proposal.html`
-  - `~ docs/deliverables/PROPOSAL_HACKVIDIA.md`
-  - `~ docs/deliverables/digendongtitut_Proposal.pdf`
+  - `~ docs/deliverables/PROPOSAL_ARAHIN.md`
+  - `~ docs/deliverables/overseas_Proposal.pdf`
   - `~ docs/MEMORY.md`, `docs/HISTORY.md`
 - **Ringkasan & Alasan Objektif:**
   1. Menghapus blok `.callout-persona` berbentuk card abu-abu bergaris kiri agar naskah tidak terkesan seperti kotak callout buatan AI maupun terpotong di peralihan halaman 2 ke 3, lalu menyajikannya sebagai satu paragraf prosa biasa `Contoh ilustrasi persona berbasis literatur.` di akhir subbab `2.3` berisi skenario Ibu Sari, Raka, serta batas fungsi audio sebagai alat bantu orientasi.
-  2. Menyelaraskan teks di `PROPOSAL_HACKVIDIA.md` dan membangun ulang `digendongtitut_Proposal.pdf` (`v33`), terverifikasi halaman 2 selesai utuh di subbab `2.3`, halaman 3 dibuka langsung oleh `3. Deskripsi Solusi`, total 13 halaman (`Cover=1, Body=10, Total=13`), dan nol pelanggaran audit font maupun margin.
+  2. Menyelaraskan teks di `PROPOSAL_ARAHIN.md` dan membangun ulang `overseas_Proposal.pdf` (`v33`), terverifikasi halaman 2 selesai utuh di subbab `2.3`, halaman 3 dibuka langsung oleh `3. Deskripsi Solusi`, total 13 halaman (`Cover=1, Body=10, Total=13`), dan nol pelanggaran audit font maupun margin.
 
 ### [2026-12-06 10:40 WIB] : `[DOKUMENTASI]` Integrasi Revisi ARAHIN-revisi-v2.zip, Penghapusan Latar Buram Diagram Menjadi Transparan Penuh, dan Build Windows Final (v32)
 - **Perubahan File/Folder:**
   - `+ CATATAN_REVISI.md`
   - `~ README.md`, `docs/PROJECT_CONCEPT.md`, `docs/MEMORY.md`, `docs/HISTORY.md`
-  - `~ docs/deliverables/{NamaTim_Proposal.html,NamaTim_LeanCanvas.html,PROPOSAL_HACKVIDIA.md,LEAN_CANVAS.md,VIDEO_SCRIPT_AND_CHECKLIST.md,build_deliverables.py}`
-  - `~ docs/deliverables/{digendongtitut_Proposal.pdf,digendongtitut_LeanCanvas.pdf}`
+  - `~ docs/deliverables/{NamaTim_Proposal.html,NamaTim_LeanCanvas.html,PROPOSAL_ARAHIN.md,LEAN_CANVAS.md,VIDEO_SCRIPT_AND_CHECKLIST.md,build_deliverables.py}`
+  - `~ docs/deliverables/{overseas_Proposal.pdf,overseas_LeanCanvas.pdf}`
 - **Ringkasan & Alasan Objektif:**
   1. Mengintegrasikan seluruh pembaruan berkas sumber dan naskah dari `ARAHIN-revisi-v2.zip` tanpa menimpa raster Windows GSM.
   2. Menghapus latar solid `#FFFFFF` pada seluruh kartu diagram (`Gambar 1..4`) maupun panel solid `#F2F6FA` pada `Gambar 3` dan `Gambar 4` serta kotak masker putih di `Gambar 2`, menggantinya menjadi transparan penuh `fill="none"` dengan batas tulang `Gambar 1` berhenti persis di tepi kartu dan jalur atas putus-putus `Gambar 2` terbelah rapi di kiri-kanan label sehingga tanda air halaman tembus serasi seperti `Proposal Overseas.pdf`.
-  3. Membangun ulang `digendongtitut_Proposal.pdf` dan `digendongtitut_LeanCanvas.pdf` di Windows tanpa `ALLOW_LIBERATION`; terverifikasi 13 halaman (`Cover=1, Body=10, Total=13`), nol `LiberationSerif`, nol pelanggaran margin maupun ukuran, serta seluruh halaman isi dan lampiran memakai `Times New Roman`.
+  3. Membangun ulang `overseas_Proposal.pdf` dan `overseas_LeanCanvas.pdf` di Windows tanpa `ALLOW_LIBERATION`; terverifikasi 13 halaman (`Cover=1, Body=10, Total=13`), nol `LiberationSerif`, nol pelanggaran margin maupun ukuran, serta seluruh halaman isi dan lampiran memakai `Times New Roman`.
 
 ### [2026-12-06 11:30 WIB] — `[PERBAIKAN]` Penyempurnaan Isi Proposal terhadap Rubrik Preliminary
 - **Perubahan File/Folder:**
-  - `~ docs/deliverables/NamaTim_Proposal.html`, `PROPOSAL_HACKVIDIA.md`, `NamaTim_LeanCanvas.html`, `LEAN_CANVAS.md`, `VIDEO_SCRIPT_AND_CHECKLIST.md`, `README.md`
+  - `~ docs/deliverables/NamaTim_Proposal.html`, `PROPOSAL_ARAHIN.md`, `NamaTim_LeanCanvas.html`, `LEAN_CANVAS.md`, `VIDEO_SCRIPT_AND_CHECKLIST.md`, `README.md`
 - **Ringkasan & Alasan Objektif:**
   Koreksi kutipan Harahap dkk. 2026 (61,1 persen menunjuk minimnya penunjuk arah, 58,3 persen tidak nyaman atau cemas, n 49), judul rujukan Harahap, Sampul, Gamal, dan Kemenkes disesuaikan dengan sumber asli, titik impas dikoreksi menjadi 4 sampai 5 lokasi Pro atau 10 sampai 15 lokasi Starter, kurs asumsi dinyatakan, SOM dilabeli pendapatan rata-rata. Ditambah paragraf pemangku kepentingan, subbab 6.3 Evaluasi Kualitas Data dan Model, subbab 7.2 Analisis Kelayakan dan Skalabilitas, serta proyeksi dampak tahun pertama. Subbab Bab 7 dinomori ulang 7.1 sampai 7.7. Tabel dipindah ke Times New Roman 9 pt dan boleh terbagi antar halaman agar tetap 10 halaman isi.
 
@@ -318,7 +318,7 @@ Setiap kali ada perubahan file/folder atau keputusan baru, tambahkan entri terba
 ### [2026-12-06 10:05 WIB] : `[DOKUMENTASI]` Perombakan Total Diagram Gambar 1 hingga Gambar 4 Setara Kualitas Proposal Overseas (v31)
 - **Perubahan File/Folder:**
   - `~ docs/deliverables/NamaTim_Proposal.html`
-  - `~ docs/deliverables/digendongtitut_Proposal.pdf`
+  - `~ docs/deliverables/overseas_Proposal.pdf`
   - `~ docs/MEMORY.md`, `docs/HISTORY.md`
 - **Ringkasan & Alasan Objektif:**
   1. Memperbesar proporsi tipografi SVG `Gambar 1..4` dengan menyelaraskan `viewBox` selebar `500`, mengubah isi kartu proses menjadi putih polos `#FFFFFF` rata kiri dengan jarak baris lega serta ikon garis tipis ala Lucide di sudut kanan bawah tiap kartu.
@@ -328,7 +328,7 @@ Setiap kali ada perubahan file/folder atau keputusan baru, tambahkan entri terba
 - **Perubahan File/Folder:**
   - `~ docs/deliverables/NamaTim_Proposal.html`
   - `~ docs/deliverables/templates/appendix.html`
-  - `~ docs/deliverables/digendongtitut_Proposal.pdf`
+  - `~ docs/deliverables/overseas_Proposal.pdf`
   - `~ docs/MEMORY.md`, `docs/HISTORY.md`
 - **Ringkasan & Alasan Objektif:**
   1. Merancang ulang seluruh 4 diagram SVG (`Gambar 1` Fishbone, `Gambar 2` Arsitektur Hibrida, `Gambar 3` Pipeline Data UU PDP, `Gambar 4` Linimasa 24 Jam Hacking Day) dan `.callout-persona` di `NamaTim_Proposal.html` agar seragam dan minimalis persis gaya `Proposal Overseas.pdf` tanpa kotak bingkai luar, memakai kartu membulat pastel lembut, garis tepi berwarna fungsional, grup putus-putus `#64748B`, kartu awal/akhir biru tua `#0F294A`, dan lencana status ringkas.
@@ -338,7 +338,7 @@ Setiap kali ada perubahan file/folder atau keputusan baru, tambahkan entri terba
 - **Perubahan File/Folder:**
   - `~ docs/deliverables/build_gsm_bands.py`
   - `~ docs/assets/gsm/bands/{header-band,header-band-appendix,footer-band}.png`
-  - `~ docs/deliverables/digendongtitut_Proposal.pdf`
+  - `~ docs/deliverables/overseas_Proposal.pdf`
   - `~ docs/MEMORY.md`, `docs/HISTORY.md`
 - **Ringkasan & Alasan Objektif:**
   1. Memanjangkan segmen biru tua header sampai tepat ke tepi kanan halaman tanpa potongan segitiga di ujung kanan, memperluas jarak antara slogan ARAHIN dan panah kiri serta antara ujung segitiga Bata dan tulisan tahap proposal, sekaligus mempertahankan jarak simetris 2,54 cm antara logo kiri dan lingkaran bangau kanan.
@@ -350,7 +350,7 @@ Setiap kali ada perubahan file/folder atau keputusan baru, tambahkan entri terba
 - **Perubahan File/Folder:**
   - `~ docs/deliverables/build_gsm_bands.py`
   - `~ docs/assets/gsm/bands/{header-band,header-band-appendix,footer-band}.png`
-  - `~ docs/deliverables/digendongtitut_Proposal.pdf`
+  - `~ docs/deliverables/overseas_Proposal.pdf`
   - `~ docs/MEMORY.md`, `docs/HISTORY.md`
 - **Ringkasan & Alasan Objektif:**
   1. Mengganti motif empat garis tangga dan tulisan vertikal `ITS 2026` di kiri footer pada `build_footer_band_svg` menjadi susunan mozaik geometris bergaya Bauhaus dengan seperempat lingkaran, lingkaran penuh, garis belang, serta segitiga diagonal dalam palet GSM.
@@ -365,7 +365,7 @@ Setiap kali ada perubahan file/folder atau keputusan baru, tambahkan entri terba
   - `~ docs/deliverables/templates/cover.html`
   - `~ docs/deliverables/NamaTim_Proposal.html`
   - `~ docs/assets/gsm/bands/{cover-bg,header-band,header-band-appendix}.png`
-  - `~ docs/deliverables/digendongtitut_Proposal.pdf`
+  - `~ docs/deliverables/overseas_Proposal.pdf`
   - `~ docs/MEMORY.md`, `docs/HISTORY.md`
 - **Ringkasan & Alasan Objektif:**
   1. Merancang ulang `build_header_band_svg` memakai gaya transisi segitiga Powerline terminal Linux tanpa bingkai penutup bawah, menyeimbangkan komposisi kiri-kanan antara blok merek ARAHIN, kota mini di atas garis dasar lurus penuh, segitiga transisi Kunyit dan Bata, label tahap proposal, serta membungkus logo bangau origami dalam lingkaran putih krem agar kontras terhadap latar biru.
@@ -378,11 +378,11 @@ Setiap kali ada perubahan file/folder atau keputusan baru, tambahkan entri terba
   - `~ docs/deliverables/build_cover_diorama.py`
   - `~ docs/deliverables/NamaTim_Proposal.html`
   - `~ docs/assets/gsm/bands/cover-bg.png`
-  - `~ docs/deliverables/digendongtitut_Proposal.pdf`
+  - `~ docs/deliverables/overseas_Proposal.pdf`
   - `~ docs/MEMORY.md`, `docs/HISTORY.md`
 - **Ringkasan & Alasan Objektif:**
   1. Memperkaya variasi bangunan pada keempat busur konsentris sampul dengan menambah wahana roller coaster lintasan melingkar 360 derajat berkereta 3 gerbong di busur keempat, wahana kursi terbang dan tenda karnaval di busur ketiga, komidi putar kuda-kudaan beratap belang di samping bianglala pada busur kedua, serta tenda karnaval mini di busur pertama.
-  2. Menghapus tabel kotak `Identitas Karya dan Tim` dan peta navigasi dari awal `NamaTim_Proposal.html` agar halaman pertama isi langsung dibuka bersih oleh `1. Ringkasan Eksekutif`, lalu membangun ulang `digendongtitut_Proposal.pdf` berukuran 13 halaman terdiri atas 1 Cover, 10 halaman isi, dan 2 Lampiran dengan hasil audit nol pelanggaran.
+  2. Menghapus tabel kotak `Identitas Karya dan Tim` dan peta navigasi dari awal `NamaTim_Proposal.html` agar halaman pertama isi langsung dibuka bersih oleh `1. Ringkasan Eksekutif`, lalu membangun ulang `overseas_Proposal.pdf` berukuran 13 halaman terdiri atas 1 Cover, 10 halaman isi, dan 2 Lampiran dengan hasil audit nol pelanggaran.
 
 ---
 
@@ -404,12 +404,12 @@ Setiap kali ada perubahan file/folder atau keputusan baru, tambahkan entri terba
   - `~ docs/deliverables/build_cover_diorama.py`
   - `~ docs/deliverables/templates/cover.html`
   - `~ docs/assets/gsm/bands/cover-bg.png`
-  - `~ docs/deliverables/digendongtitut_Proposal.pdf`
+  - `~ docs/deliverables/overseas_Proposal.pdf`
   - `~ docs/MEMORY.md`, `docs/HISTORY.md`
 - **Ringkasan & Alasan Objektif:**
   1. Memperjelas keempat tali gantungan balon menggunakan kontras gelap `BIRU_900` dengan serat terang agar terlihat tegas di atas awan biru maupun putih.
   2. Mengubah bentuk basket anggota menjadi keranjang anyaman bulat berkontur klasik lengkap dengan pinggiran bibir berwarna senada balon dan tekstur anyaman horizontal-vertikal yang terlihat jelas di keempat sisi mengitari kartu nama `Kertas Pure` di bagian tengah, selaras dengan desain keranjang balon udara langit atas dan footer.
-  3. Menghapus baris `Teknologi Informasi · ITS` pada keempat kartu anggota di `cover.html` sehingga hanya menampilkan nama dan peran 2 baris terpusat rapi di dalam plakat keranjang, lalu membangun ulang `digendongtitut_Proposal.pdf` berukuran 13 halaman dengan hasil audit nol pelanggaran.
+  3. Menghapus baris `Teknologi Informasi · ITS` pada keempat kartu anggota di `cover.html` sehingga hanya menampilkan nama dan peran 2 baris terpusat rapi di dalam plakat keranjang, lalu membangun ulang `overseas_Proposal.pdf` berukuran 13 halaman dengan hasil audit nol pelanggaran.
 
 ---
 
@@ -418,11 +418,11 @@ Setiap kali ada perubahan file/folder atau keputusan baru, tambahkan entri terba
   - `~ docs/deliverables/build_cover_diorama.py`
   - `~ docs/deliverables/templates/cover.html`
   - `~ docs/assets/gsm/bands/cover-bg.png`
-  - `~ docs/deliverables/digendongtitut_Proposal.pdf`
+  - `~ docs/deliverables/overseas_Proposal.pdf`
   - `~ docs/MEMORY.md`, `docs/HISTORY.md`
 - **Ringkasan & Alasan Objektif:**
   1. Menghapus lencana angka `01` hingga `04` pada keempat balon udara origami serta menghilangkan kartu gondola besar yang sebelumnya menggantung di bawah balon, lalu menggantinya dengan keranjang lipatan kertas origami kecil proporsional selaras gaya balon langit atas.
-  2. Menata puncak awan putih depan agar menopang langsung teks nama, peran, dan program studi anggota secara bersih tanpa kotak card tambahan pada `cover.html`, lalu membangun ulang `digendongtitut_Proposal.pdf` berukuran 13 halaman dengan hasil audit nol pelanggaran.
+  2. Menata puncak awan putih depan agar menopang langsung teks nama, peran, dan program studi anggota secara bersih tanpa kotak card tambahan pada `cover.html`, lalu membangun ulang `overseas_Proposal.pdf` berukuran 13 halaman dengan hasil audit nol pelanggaran.
 
 ---
 
@@ -431,22 +431,22 @@ Setiap kali ada perubahan file/folder atau keputusan baru, tambahkan entri terba
   - `~ docs/deliverables/build_cover_diorama.py`
   - `~ docs/deliverables/templates/cover.html`
   - `~ docs/assets/gsm/bands/cover-bg.png`
-  - `~ docs/deliverables/digendongtitut_Proposal.pdf`
+  - `~ docs/deliverables/overseas_Proposal.pdf`
   - `~ docs/MEMORY.md`, `docs/HISTORY.md`
 - **Ringkasan & Alasan Objektif:**
   1. Menghapus bingkai foto bulat polos, garis putus-putus horizontal penghubung antaranggota, dan pil teks terpisah, lalu menggantinya dengan 4 balon udara origami faset 3D bernuansa Biru, Bata, Kunyit, dan Daun pada ketinggian selang-seling yang membingkai tiap foto dalam jendela oktagon lipatan kertas serta lencana belah ketupat origami `01..04`.
-  2. Menghubungkan leher masing-masing balon origami dengan empat tali gantungan menuju kartu gondola lipatan origami 3D bersudut sayap samping dan lunas berwarna senada di bagian bawahnya, lengkap dengan penempatan teks vektor yang presisi terpusat di dalam kartu pada `cover.html`, lalu membangun ulang `digendongtitut_Proposal.pdf` berukuran 13 halaman dengan hasil audit nol pelanggaran.
+  2. Menghubungkan leher masing-masing balon origami dengan empat tali gantungan menuju kartu gondola lipatan origami 3D bersudut sayap samping dan lunas berwarna senada di bagian bawahnya, lengkap dengan penempatan teks vektor yang presisi terpusat di dalam kartu pada `cover.html`, lalu membangun ulang `overseas_Proposal.pdf` berukuran 13 halaman dengan hasil audit nol pelanggaran.
 
 ---
 
 ### [2026-12-06 02:25 WIB] : `[DOKUMENTASI]` Finalisasi v16, Pemisahan Judul Tim ke Ruang Kertas Bebas Awan dan Pil Label Anggota Membulat pada Sampul
 - **Perubahan File/Folder:**
   - `~ docs/deliverables/templates/cover.html`
-  - `~ docs/deliverables/digendongtitut_Proposal.pdf`
+  - `~ docs/deliverables/overseas_Proposal.pdf`
   - `~ docs/MEMORY.md`, `docs/HISTORY.md`
 - **Ringkasan & Alasan Objektif:**
-  1. Memindahkan blok `.team-header` ke `top: 196.2mm` pada ruang kertas krem di bawah angka `6` dan busur `L1` agar judul `Tim digendongtitut` dan `Institut Teknologi Sepuluh Nopember` 100 persen bebas dari kontur awan biru.
-  2. Membungkus nama, peran, dan program studi keempat anggota dengan kelas `.member-pill` membulat bernuansa `Kertas Pure` beserta warna peran yang diselaraskan dengan cincin potret masing-masing, menjaga kontras tinggi di atas awan bertingkat tanpa memotong lengkungan awan maupun menutupi bayangan kertas, lalu membangun ulang `digendongtitut_Proposal.pdf` dengan hasil audit nol pelanggaran.
+  1. Memindahkan blok `.team-header` ke `top: 196.2mm` pada ruang kertas krem di bawah angka `6` dan busur `L1` agar judul `Tim overseas` dan `Institut Teknologi Sepuluh Nopember` 100 persen bebas dari kontur awan biru.
+  2. Membungkus nama, peran, dan program studi keempat anggota dengan kelas `.member-pill` membulat bernuansa `Kertas Pure` beserta warna peran yang diselaraskan dengan cincin potret masing-masing, menjaga kontras tinggi di atas awan bertingkat tanpa memotong lengkungan awan maupun menutupi bayangan kertas, lalu membangun ulang `overseas_Proposal.pdf` dengan hasil audit nol pelanggaran.
 
 ---
 
@@ -454,11 +454,11 @@ Setiap kali ada perubahan file/folder atau keputusan baru, tambahkan entri terba
 - **Perubahan File/Folder:**
   - `~ docs/deliverables/build_cover_diorama.py`
   - `~ docs/assets/gsm/bands/cover-bg.png`
-  - `~ docs/deliverables/digendongtitut_Proposal.pdf`
+  - `~ docs/deliverables/overseas_Proposal.pdf`
   - `~ docs/MEMORY.md`, `docs/HISTORY.md`
 - **Ringkasan & Alasan Objektif:**
   1. Memecah ritme awan yang sebelumnya seragam menjadi 10 gugusan awan bervariasi dengan kontras radius besar hingga kecil secara tidak simetris serta menambahkan pulau awan tengah mandiri di antara anggota kedua dan ketiga, baik pada lapisan awan biru-putih maupun awan biru tua di dasar halaman.
-  2. Memperbaiki helper `_cloud_cluster` agar selalu mengurutkan koordinat lingkaran dari kiri ke kanan sebelum membentuk poligon pengisi sehingga gugus awan sisi kanan tidak lagi memunculkan celah segitiga terlipat di dekat label anggota keempat, lalu membangun ulang `digendongtitut_Proposal.pdf` dengan hasil audit nol pelanggaran.
+  2. Memperbaiki helper `_cloud_cluster` agar selalu mengurutkan koordinat lingkaran dari kiri ke kanan sebelum membentuk poligon pengisi sehingga gugus awan sisi kanan tidak lagi memunculkan celah segitiga terlipat di dekat label anggota keempat, lalu membangun ulang `overseas_Proposal.pdf` dengan hasil audit nol pelanggaran.
 
 ---
 
@@ -466,11 +466,11 @@ Setiap kali ada perubahan file/folder atau keputusan baru, tambahkan entri terba
 - **Perubahan File/Folder:**
   - `~ docs/deliverables/build_cover_diorama.py`
   - `~ docs/assets/gsm/bands/cover-bg.png`
-  - `~ docs/deliverables/digendongtitut_Proposal.pdf`
+  - `~ docs/deliverables/overseas_Proposal.pdf`
   - `~ docs/MEMORY.md`, `docs/HISTORY.md`
 - **Ringkasan & Alasan Objektif:**
   1. Memperbaiki efek bidang putih rata di bagian tengah belakang foto anggota dengan membatasi lebar dua awan putih terdepan agar hanya mengapung di kuadran bawah kiri dan kanan, sehingga empat lapisan awan biru menengah dan biru pucat saling menyilang membentuk lembah bertingkat tepat di tengah komposisi sesuai referensi.
-  2. Memperkuat filter `cloud_bank_sh` memakai bayangan ganda multiarah lembut serta menurunkan sedikit punggung awan kiri belakang agar seluruh baris judul `Tim digendongtitut` terbaca bersih di ruang kertas hangat, lalu membangun ulang `digendongtitut_Proposal.pdf` dengan hasil audit nol pelanggaran.
+  2. Memperkuat filter `cloud_bank_sh` memakai bayangan ganda multiarah lembut serta menurunkan sedikit punggung awan kiri belakang agar seluruh baris judul `Tim overseas` terbaca bersih di ruang kertas hangat, lalu membangun ulang `overseas_Proposal.pdf` dengan hasil audit nol pelanggaran.
 
 ---
 
@@ -479,12 +479,12 @@ Setiap kali ada perubahan file/folder atau keputusan baru, tambahkan entri terba
   - `~ docs/deliverables/build_cover_diorama.py`
   - `~ docs/deliverables/build_gsm_bands.py`
   - `~ docs/assets/gsm/bands/{cover-bg,header-band,header-band-appendix,footer-band}.png`
-  - `~ docs/deliverables/digendongtitut_Proposal.pdf`
+  - `~ docs/deliverables/overseas_Proposal.pdf`
   - `~ docs/MEMORY.md`, `docs/HISTORY.md`
 - **Ringkasan & Alasan Objektif:**
   1. Menata ulang `build_creative_team_stations` pada `build_cover_diorama.py` menjadi 8 lapisan awan kertas 3D bertingkat diagonal sehingga kontras dan kedalaman awan terasa alami mengalir di belakang 4 potret bulat anggota tanpa memaksa zona putih rata.
   2. Mengembalikan gaya header gedung 3D mini kotak-kotak dan blok kanan bersudut pada `build_header_band_svg` di `build_gsm_bands.py`, namun menyelaraskan seluruh bangunan dan pohon di atas satu garis dasar horizontal lurus yang solid serta menghapus tonjolan lengkung tengah dan garis putus-putus.
-  3. Menghapus kisi jendela 2x2 pada dinding gelap depan `deep_front` di `build_footer_band_svg` sesuai umpan balik visual agar area skyline footer tampil bersih di samping tulisan `ARAHIN · HACKVIDIA 11.0`, lalu membangun ulang seluruh PNG 300 DPI serta memverifikasi `digendongtitut_Proposal.pdf` berukuran 13 halaman tanpa temuan pelanggaran audit.
+  3. Menghapus kisi jendela 2x2 pada dinding gelap depan `deep_front` di `build_footer_band_svg` sesuai umpan balik visual agar area skyline footer tampil bersih di samping tulisan `ARAHIN · ARAHIN 11.0`, lalu membangun ulang seluruh PNG 300 DPI serta memverifikasi `overseas_Proposal.pdf` berukuran 13 halaman tanpa temuan pelanggaran audit.
 
 ---
 
@@ -493,10 +493,10 @@ Setiap kali ada perubahan file/folder atau keputusan baru, tambahkan entri terba
   - `+ docs/assets/gsm/bands/balloon-{0..5}.{svg,png}` (6 varian warna balon udara 3D alfa transparan 300 DPI)
   - `~ docs/deliverables/build_cover_diorama.py`, `docs/deliverables/templates/cover.html`
   - `~ docs/deliverables/build_gsm_bands.py`, `docs/deliverables/build_deliverables.py`
-  - `~ docs/assets/gsm/bands/{cover-bg,footer-band}.png`, `docs/deliverables/digendongtitut_Proposal.pdf`
+  - `~ docs/assets/gsm/bands/{cover-bg,footer-band}.png`, `docs/deliverables/overseas_Proposal.pdf`
   - `~ docs/MEMORY.md`, `docs/HISTORY.md`
 - **Ringkasan & Alasan Objektif:**
-  1. Menghapus seluruh siluet gedung vertikal di bawah sampul serta pita warna terputus, dan menyatukan seluruh bagian bawah sampul menjadi **hamparan awan kertas 3D bertingkat asimetris (tidak sejajar)** dari gradasi `Langit/Biru` menuju awan depan `Kertas Pure` (memeluk 4 potret bulat Tim `digendongtitut`) lalu bertingkat kembali ke awan biru `Biru 100 -> Langit -> Biru Lorong -> Biru 900` hingga dasar halaman lengkap dengan kapsul pill bernuansa hangat `Kertas` untuk logo `ITB | HMIF ITB | Hackvidia 11.0`.
+  1. Menghapus seluruh siluet gedung vertikal di bawah sampul serta pita warna terputus, dan menyatukan seluruh bagian bawah sampul menjadi **hamparan awan kertas 3D bertingkat asimetris (tidak sejajar)** dari gradasi `Langit/Biru` menuju awan depan `Kertas Pure` (memeluk 4 potret bulat Tim `overseas`) lalu bertingkat kembali ke awan biru `Biru 100 -> Langit -> Biru Lorong -> Biru 900` hingga dasar halaman lengkap dengan kapsul pill bernuansa hangat `Kertas` untuk logo `ITB | HMIF ITB | ARAHIN 11.0`.
   2. Menambahkan sistem stempel presisi PyMuPDF (`stamp_per_page_balloons`) terkunci ke koordinat aktual `footer-band.png` sehingga **setiap halaman isi dan lampiran (`1..10`, `L-1`, `L-2`) menampilkan balon udara 3D timbul dengan warna GSM berbeda** (`Bata`, `Kunyit`, `Langit`, `Daun`, `Jambu`, `Biru Lorong`) tanpa memengaruhi font Times New Roman 12pt maupun margin 25,4 mm.
 
 ---
@@ -505,11 +505,11 @@ Setiap kali ada perubahan file/folder atau keputusan baru, tambahkan entri terba
 - **Perubahan File/Folder:**
   - `~ docs/deliverables/build_cover_diorama.py`, `docs/deliverables/build_gsm_bands.py`, `docs/deliverables/build_deliverables.py`
   - `~ docs/assets/gsm/bands/{cover-bg,header-band,header-band-appendix,footer-band}.png`
-  - `~ docs/deliverables/digendongtitut_Proposal.pdf`
+  - `~ docs/deliverables/overseas_Proposal.pdf`
   - `~ docs/MEMORY.md`, `docs/HISTORY.md`
 - **Ringkasan & Alasan Objektif:**
   1. Memperbaiki pemisah Bomboland *V-valley* pada Cover agar setia pada teknik kertas monokrom referensi Bomboland: memakai warna dasar `Kertas #F4EDE0` yang seragam dengan bidang atas (menghapus blok krem kusam dan menghapus persegi biru yang menyembul), dibentuk murni lewat bayangan 3D paper-cut halus serta ceruk lengkung biru kecil yang tertutup rapi di dalam lekukan V.
-  2. Mengembalikan gaya arsitektur kotak-kotak 3D pada Running Header (mini-arc gedung 3D + blok sudut kanan ber-skyline gelap + Hackvidia Crane PNG murni tanpa card) dan Running Footer (skyline bertingkat 3 lapis kotak-kotak berjendela menyala).
+  2. Mengembalikan gaya arsitektur kotak-kotak 3D pada Running Header (mini-arc gedung 3D + blok sudut kanan ber-skyline gelap + ARAHIN Crane PNG murni tanpa card) dan Running Footer (skyline bertingkat 3 lapis kotak-kotak berjendela menyala).
   3. Menghapus pin tetesan air terbalik pada Running Footer dan menggantinya dengan ikon khas baru berupa **Balon Udara 3D poligonal yang menyembul keluar melewati batas atas pita footer** (berbasis PNG alfa transparan `21,0 x 2,15 cm` di dalam zona margin bawah `25,4 mm`) dengan keranjang anyaman `Kertas`/`Kunyit` di bagian bawah yang menampilkan nomor halaman dinamis (`1..10`, `L-1`, `L-2`) tepat di tengah.
 
 ---
@@ -518,10 +518,10 @@ Setiap kali ada perubahan file/folder atau keputusan baru, tambahkan entri terba
 - **Perubahan File/Folder:**
   - `~ docs/deliverables/build_cover_diorama.py`, `docs/deliverables/templates/cover.html`, `docs/deliverables/build_gsm_bands.py`
   - `~ docs/assets/gsm/bands/{cover-bg,header-band,header-band-appendix,footer-band}.png`
-  - `~ docs/deliverables/digendongtitut_Proposal.pdf`
+  - `~ docs/deliverables/overseas_Proposal.pdf`
   - `~ docs/MEMORY.md`, `docs/HISTORY.md`
 - **Ringkasan & Alasan Objektif:**
-  1. Mengisi ruang kosong langit pada Cover dengan 3 balon udara 3D poligonal kertas berkeranjang putih (`Bata`, `Kunyit`, `Langit`) dan 4 burung origami geometris (`Biru`, `Bata`, `Kunyit`, `Daun`) yang serasi dengan motif bangau origami Hackvidia 11.0.
+  1. Mengisi ruang kosong langit pada Cover dengan 3 balon udara 3D poligonal kertas berkeranjang putih (`Bata`, `Kunyit`, `Langit`) dan 4 burung origami geometris (`Biru`, `Bata`, `Kunyit`, `Daun`) yang serasi dengan motif bangau origami ARAHIN 11.0.
   2. Mengganti pemisah antara cityscape atas dan blok profil anggota menjadi lengkung kubah ganda *V-valley* ala Bomboland dengan riak kontur `Langit`/`Biru Lorong` di ceruk tengah, sekaligus menyatukan tangga warna dari atas ke bawah secara harmonis (`Kertas` -> gradasi lembut `Parchment-Gold` tanpa batas patah -> `Kunyit` -> `Bata` -> `Biru Lorong` -> `Biru 900`) tanpa pita putih pemutus.
   3. Menghadirkan kembali bangunan 3D mini berwarna GSM pada Running Header (mini-arc lengkung + gelombang kanan Overseas & Crane PNG murni tanpa card) serta Running Footer (deretan bangunan 3D mini mengintip di balik gelombang lengkung `Bata/Biru/Biru 900` + pil nomor halaman + pin lokasi tetesan terbalik).
 
@@ -531,10 +531,10 @@ Setiap kali ada perubahan file/folder atau keputusan baru, tambahkan entri terba
 - **Perubahan File/Folder:**
   - `~ docs/deliverables/build_cover_diorama.py`, `docs/deliverables/templates/cover.html`, `docs/deliverables/build_gsm_bands.py`
   - `~ docs/assets/gsm/bands/{cover-bg,header-band,header-band-appendix,footer-band}.png`
-  - `~ docs/deliverables/digendongtitut_Proposal.pdf`
+  - `~ docs/deliverables/overseas_Proposal.pdf`
   - `~ docs/MEMORY.md`, `docs/HISTORY.md`
 - **Ringkasan & Alasan Objektif:**
-  Menggabungkan elemen favorit final user: mempertahankan bagian atas dan 4 busur 3D paper-cut berlatar `Kertas` hangat (v3), mempertahankan blok tim bukit lengkung `Kunyit` dengan 4 potret bulat asli Tim `digendongtitut` (ITS) terhubung garis lengkung S (Gambar 1), serta mengadopsi bahasa desain gelombang lengkung elegan ala `Proposal Overseas.pdf` (Gambar 2) dalam palet GSM ARAHIN — mengganti siluet hiu menjadi siluet gedung transparan halus di dalam gelombang biru tua pada Cover Footer, Running Header, dan Running Footer, menggunakan kapsul pill putih bulat penuh untuk 3 logo penyelenggara pada Cover, meletakkan Hackvidia Crane sebagai PNG transparan murni langsung di atas gelombang gelap Header tanpa card, serta mempertahankan pil nomor halaman bersih plus pin lokasi tetesan terbalik pada Footer.
+  Menggabungkan elemen favorit final user: mempertahankan bagian atas dan 4 busur 3D paper-cut berlatar `Kertas` hangat (v3), mempertahankan blok tim bukit lengkung `Kunyit` dengan 4 potret bulat asli Tim `overseas` (ITS) terhubung garis lengkung S (Gambar 1), serta mengadopsi bahasa desain gelombang lengkung elegan ala `Proposal Overseas.pdf` (Gambar 2) dalam palet GSM ARAHIN — mengganti siluet hiu menjadi siluet gedung transparan halus di dalam gelombang biru tua pada Cover Footer, Running Header, dan Running Footer, menggunakan kapsul pill putih bulat penuh untuk 3 logo penyelenggara pada Cover, meletakkan ARAHIN Crane sebagai PNG transparan murni langsung di atas gelombang gelap Header tanpa card, serta mempertahankan pil nomor halaman bersih plus pin lokasi tetesan terbalik pada Footer.
 
 ---
 
@@ -542,27 +542,27 @@ Setiap kali ada perubahan file/folder atau keputusan baru, tambahkan entri terba
 - **Perubahan File/Folder:**
   - `~ docs/deliverables/build_cover_diorama.py`, `docs/deliverables/templates/cover.html`, `docs/deliverables/build_gsm_bands.py`
   - `~ docs/assets/gsm/bands/{cover-bg,header-band,header-band-appendix,footer-band}.png`
-  - `~ docs/deliverables/digendongtitut_Proposal.pdf`
+  - `~ docs/deliverables/overseas_Proposal.pdf`
   - `~ docs/MEMORY.md`, `docs/HISTORY.md`
 - **Ringkasan & Alasan Objektif:**
-  Mengikuti 8 catatan estetika final user secara utuh: mengembalikan latar sampul ke tekstur kertas kuning `Kunyit #F0B232` hangat, mengganti seluruh ornamen tajam/kotak pada Cover, Header, dan Footer menjadi gelombang dan kurva lengkung organik (*lengkung-lengkung*), mengisi ruang kosong kanan atas sampul dengan gelombang lengkung warna GSM + awan kumulus 3D berlapis (11 awan berparalaks) + pin lokasi tetesan terbalik `Bata`, mengganti kartu kotak tim menjadi bukit kuning bergelombang dengan 4 medali potret bulat asli Tim `digendongtitut` (ITS) terhubung garis lengkung S, melepaskan seluruh logo (`ITB`, `HMIF ITB`, `Hackvidia 11.0`) dari card/kotak menjadi PNG transparan murni langsung di atas gelombang lengkung `Kertas`, serta menyederhanakan penunjuk halaman footer menjadi pil bulat bersih disandingkan simbol pin lokasi tetesan terbalik klasik.
+  Mengikuti 8 catatan estetika final user secara utuh: mengembalikan latar sampul ke tekstur kertas kuning `Kunyit #F0B232` hangat, mengganti seluruh ornamen tajam/kotak pada Cover, Header, dan Footer menjadi gelombang dan kurva lengkung organik (*lengkung-lengkung*), mengisi ruang kosong kanan atas sampul dengan gelombang lengkung warna GSM + awan kumulus 3D berlapis (11 awan berparalaks) + pin lokasi tetesan terbalik `Bata`, mengganti kartu kotak tim menjadi bukit kuning bergelombang dengan 4 medali potret bulat asli Tim `overseas` (ITS) terhubung garis lengkung S, melepaskan seluruh logo (`ITB`, `HMIF ITB`, `ARAHIN 11.0`) dari card/kotak menjadi PNG transparan murni langsung di atas gelombang lengkung `Kertas`, serta menyederhanakan penunjuk halaman footer menjadi pil bulat bersih disandingkan simbol pin lokasi tetesan terbalik klasik.
 
 ---
 
-### [2026-12-06 00:58 WIB] — `[DOKUMENTASI]` & `[FILE/FOLDER]` Finalisasi Header/Footer 3D Paper-Cut Senada Cover, Foto Asli Tim digendongtitut (ITS), & Pembersihan Total Placeholder
+### [2026-12-06 00:58 WIB] — `[DOKUMENTASI]` & `[FILE/FOLDER]` Finalisasi Header/Footer 3D Paper-Cut Senada Cover, Foto Asli Tim overseas (ITS), & Pembersihan Total Placeholder
 - **Perubahan File/Folder:**
-  - `+ docs/assets/team/{arya.jpg,ica.jpg,nimah.jpg,aditya.jpg}` (4 potret 4:5 terkalibrasi dari `GDGOC-ITB`)
-  - `+ docs/deliverables/digendongtitut_Proposal.pdf`, `docs/deliverables/digendongtitut_LeanCanvas.pdf`
+  - `+ docs/assets/team/{arya.jpg,ica.jpg,nimah.jpg,aditya.jpg}` (4 potret 4:5 terkalibrasi dari `Overseas`)
+  - `+ docs/deliverables/overseas_Proposal.pdf`, `docs/deliverables/overseas_LeanCanvas.pdf`
   - `- docs/deliverables/NamaTim_Proposal.pdf`, `docs/deliverables/NamaTim_LeanCanvas.pdf` (menghapus PDF placeholder usang)
   - `~ docs/deliverables/build_gsm_bands.py`, `docs/deliverables/build_cover_diorama.py`, `docs/deliverables/build_deliverables.py`
   - `~ docs/deliverables/templates/cover.html`, `docs/deliverables/NamaTim_Proposal.html`, `docs/deliverables/NamaTim_LeanCanvas.html`
-  - `~ docs/deliverables/PROPOSAL_HACKVIDIA.md`, `docs/deliverables/LEAN_CANVAS.md`, `docs/deliverables/VIDEO_SCRIPT_AND_CHECKLIST.md`
+  - `~ docs/deliverables/PROPOSAL_ARAHIN.md`, `docs/deliverables/LEAN_CANVAS.md`, `docs/deliverables/VIDEO_SCRIPT_AND_CHECKLIST.md`
   - `~ docs/assets/gsm/bands/{cover-bg,header-band,header-band-appendix,footer-band}.png`
   - `~ README.md`, `docs/MEMORY.md`, `docs/HISTORY.md`
 - **Ringkasan & Alasan Objektif:**
-  1. Merancang ulang Running Header (`21,0 x 1,90 cm`, 300 DPI) agar menyatu erat dengan tema sampul 4-Arc 3D Paper-Cut: menghadirkan celah busur kertas 3D mini di bagian tengah memuat 7 massa gedung isometrik warna GSM bertumpuk dan pohon lipat `Daun`, rel putus-putus berujung simpul stasiun `Bata`, blok sudut kanan kertas 3D berlatar siluet skyline bertingkat, serta plakat miring `Kertas/Kunyit` untuk emblem Hackvidia 11.0.
-  2. Merancang ulang Running Footer (`21,0 x 1,50 cm`, 300 DPI) menjadi skyline kertas 3D bertingkat 3 lapis berjendela menyala senada pita bawah sampul, dengan 4 garis lantai arsitektur plus label vertikal `ITS 2026` dan `Tim digendongtitut` di kiri, `ARAHIN · HACKVIDIA 11.0` di tengah, serta pelat nomor halaman miring `Kertas/Kunyit` (`1..10`, `L-1`, `L-2`) yang terhubung garis rute `Bata` ke pin pintu lengkung `Tujuan` resmi ARAHIN di kanan.
-  3. Menyematkan 4 foto asli anggota **Tim digendongtitut (ITS)** ke dalam bingkai plakat stasiun sampul dan mengisi tuntas seluruh placeholder pada Cover, Proposal, Lean Canvas, naskah Markdown, dan default skrip build (0 placeholder tersisa, audit PyMuPDF bersih: tepat 10 halaman isi Times New Roman 12pt spasi 1,5, margin 25,4 mm, 0 LiberationSerif, Lean Canvas tepat 1 halaman).
+  1. Merancang ulang Running Header (`21,0 x 1,90 cm`, 300 DPI) agar menyatu erat dengan tema sampul 4-Arc 3D Paper-Cut: menghadirkan celah busur kertas 3D mini di bagian tengah memuat 7 massa gedung isometrik warna GSM bertumpuk dan pohon lipat `Daun`, rel putus-putus berujung simpul stasiun `Bata`, blok sudut kanan kertas 3D berlatar siluet skyline bertingkat, serta plakat miring `Kertas/Kunyit` untuk emblem ARAHIN 11.0.
+  2. Merancang ulang Running Footer (`21,0 x 1,50 cm`, 300 DPI) menjadi skyline kertas 3D bertingkat 3 lapis berjendela menyala senada pita bawah sampul, dengan 4 garis lantai arsitektur plus label vertikal `ITS 2026` dan `Tim overseas` di kiri, `ARAHIN · ARAHIN 11.0` di tengah, serta pelat nomor halaman miring `Kertas/Kunyit` (`1..10`, `L-1`, `L-2`) yang terhubung garis rute `Bata` ke pin pintu lengkung `Tujuan` resmi ARAHIN di kanan.
+  3. Menyematkan 4 foto asli anggota **Tim overseas (ITS)** ke dalam bingkai plakat stasiun sampul dan mengisi tuntas seluruh placeholder pada Cover, Proposal, Lean Canvas, naskah Markdown, dan default skrip build (0 placeholder tersisa, audit PyMuPDF bersih: tepat 10 halaman isi Times New Roman 12pt spasi 1,5, margin 25,4 mm, 0 LiberationSerif, Lean Canvas tepat 1 halaman).
 
 ---
 
@@ -573,7 +573,7 @@ Setiap kali ada perubahan file/folder atau keputusan baru, tambahkan entri terba
   - `- docs/assets/cover-arahin-atrium.jpg` (menghapus berkas sampul raster lama yang tidak lagi dipakai)
   - `~ docs/MEMORY.md`, `docs/HISTORY.md`
 - **Ringkasan & Alasan Objektif:**
-  Mengikuti arahan kreatif final user: menghapus garis rute depan dan panah diagonal kanan atas, memindahkan Logo `Tumpuk` keluar dari lingkaran ke posisi resmi di sisi kiri wordmark `ARAHIN`, menyelaraskan kolom `2 0 2 6` vertikal dengan 4 busur sinyal kertas 3D (`L4` sampai `L1`), memadatkan keempat busur dengan lebih dari 45 massa bangunan 3D bertumpuk dan bervariasi (lapisan belakang dan depan meliputi mal, menara kaca, rumah sakit, kampus, kubah atrium, bianglala rotunda, jembatan langit, dan pepohonan 3D), serta mengganti baris medali bulat polos bawah dengan 4 plakat stasiun direktori tim bergaya `Simbol Aset` berikon GSM resmi di atas skyline kertas 3D bertingkat dengan jendela menyala dan dok logo ITB, HMIF ITB, serta Hackvidia 11.0.
+  Mengikuti arahan kreatif final user: menghapus garis rute depan dan panah diagonal kanan atas, memindahkan Logo `Tumpuk` keluar dari lingkaran ke posisi resmi di sisi kiri wordmark `ARAHIN`, menyelaraskan kolom `2 0 2 6` vertikal dengan 4 busur sinyal kertas 3D (`L4` sampai `L1`), memadatkan keempat busur dengan lebih dari 45 massa bangunan 3D bertumpuk dan bervariasi (lapisan belakang dan depan meliputi mal, menara kaca, rumah sakit, kampus, kubah atrium, bianglala rotunda, jembatan langit, dan pepohonan 3D), serta mengganti baris medali bulat polos bawah dengan 4 plakat stasiun direktori tim bergaya `Simbol Aset` berikon GSM resmi di atas skyline kertas 3D bertingkat dengan jendela menyala dan dok logo ITB, HMIF ITB, serta ARAHIN 11.0.
 
 ---
 
@@ -589,7 +589,7 @@ Setiap kali ada perubahan file/folder atau keputusan baru, tambahkan entri terba
 - **Ringkasan & Alasan Objektif:**
   1. Menyelaraskan seluruh identitas visual Proposal dan Lean Canvas secara penuh terhadap GSM resmi `ARKAVVV.zip` (Logo **Tumpuk** murni datar tanpa bayangan/gradien, palet resmi `Biru Lorong`, `Bata`, `Kunyit`, `Kertas`, `Daun`, `Langit`, `Jambu`, `Beton`, 11 ikon pelat miring `Simbol Aset`, serta font lokal `Hubot Sans`, `Plus Jakarta Sans`, `Atkinson Hyperlegible Mono`).
   2. Membangun Running Header (`21,0 x 1,90 cm`, 300 DPI) dan Running Footer (`21,0 x 1,50 cm`, 300 DPI) menggunakan arsitektur pita 300 DPI Chromium-SVG hasil bedah forensik `Proposal Overseas.pdf` sehingga tipografi GSM asli terender tajam tanpa jatuh ke Arial, lengkap dengan perbaikan `background: transparent` agar isi 10 halaman tidak tertutup, serta motif khas ARAHIN berupa pelat miring `Kertas/Kunyit` penunjuk nomor halaman tersambung rute `Bata` ke panah kompas AR putih (`1..10`, `L-1`, `L-2`).
-  3. Merancang ulang Sampul Proposal menjadi **3D Layered Paper-Cut Architectural Diorama** (gaya diorama 3D bertingkat Bomboland di atas kertas `Kunyit #F0B232` bertekstur katun 300gsm) dengan bangunan mal dan fasilitas publik 3D isometrik bersisi miring plus jendela cekung, puncak atap kaca 3D origami berbendera `Tujuan`, patung graf 3D `A*` dan rotunda atrium, pepohonan kertas terlipat 3D, lembah cetak biru CAD tersembunyi di antara awan `Kunyit` depan dengan pita rute 3D `Bata/Kertas`, stempel bulat `Biru 900` kanan atas memuat Logo `Tumpuk` resmi, 4 medali tim melingkar, serta jangkar logo ITB, HMIF ITB, dan Hackvidia 11.0.
+  3. Merancang ulang Sampul Proposal menjadi **3D Layered Paper-Cut Architectural Diorama** (gaya diorama 3D bertingkat Bomboland di atas kertas `Kunyit #F0B232` bertekstur katun 300gsm) dengan bangunan mal dan fasilitas publik 3D isometrik bersisi miring plus jendela cekung, puncak atap kaca 3D origami berbendera `Tujuan`, patung graf 3D `A*` dan rotunda atrium, pepohonan kertas terlipat 3D, lembah cetak biru CAD tersembunyi di antara awan `Kunyit` depan dengan pita rute 3D `Bata/Kertas`, stempel bulat `Biru 900` kanan atas memuat Logo `Tumpuk` resmi, 4 medali tim melingkar, serta jangkar logo ITB, HMIF ITB, dan ARAHIN 11.0.
   4. Menyelaraskan `NamaTim_LeanCanvas.pdf` tepat 1 halaman A4 Landscape terhadap layout resmi `ARKAVVV.zip/Lean Canvas.png` dengan 4 vignette vektor flat serta mengoreksi kliping `Key Metrics`, label `GPS -61dB`, dan margin `81,0 hingga 85,2%`.
 
 ---
@@ -597,15 +597,15 @@ Setiap kali ada perubahan file/folder atau keputusan baru, tambahkan entri terba
 ### [2026-12-05 18:25 WIB] — `[DOKUMENTASI]` & `[KONSEP/KEPUTUSAN]` Perombakan Proposal Juara 10 Halaman, Sampul Kreatif Konsep Gambar 5, Header/Footer Editorial, dan Audit QA Independen
 - **Perubahan File/Folder:**
   - `+ docs/assets/cover-arahin-atrium.jpg` (artwork sampul full-bleed resolusi cetak 1792x2400 px berbasis perspektif worm's-eye fisheye Gambar 5 dengan transformasi cetak biru 2D ke atrium 3D)
-  - `+ docs/assets/logos/logo-hackvidia-crane.png`, `logo-hmif-itb.png`, `logo-itb.png` (ekstraksi emblem transparan resmi dari Guidebook Hackvidia 11.0)
+  - `+ docs/assets/logos/logo-arahin-crane.png`, `logo-hmif-itb.png`, `logo-itb.png` (ekstraksi emblem transparan resmi dari Guidebook ARAHIN 11.0)
   - `+ docs/deliverables/build_deliverables.py`, `docs/deliverables/templates/cover.html`, `docs/deliverables/templates/appendix.html`
-  - `~ docs/deliverables/PROPOSAL_HACKVIDIA.md`, `NamaTim_Proposal.html`, `NamaTim_Proposal.pdf`
+  - `~ docs/deliverables/PROPOSAL_ARAHIN.md`, `NamaTim_Proposal.html`, `NamaTim_Proposal.pdf`
   - `~ docs/deliverables/LEAN_CANVAS.md`, `NamaTim_LeanCanvas.html`, `NamaTim_LeanCanvas.pdf`
   - `~ docs/deliverables/VIDEO_SCRIPT_AND_CHECKLIST.md`, `WIREFRAME_LOW_FI.md`
   - `~ docs/PROJECT_CONCEPT.md`, `README.md`, `docs/MEMORY.md`, `docs/HISTORY.md` (termasuk perbaikan sisa judul lama `DIMANAI` pada baris 1)
 - **Ringkasan & Alasan Objektif:**
-  1. Meningkatkan struktur proposal berdasarkan analisis benchmark `4 IT 1 ELEKTRO_NUSAQC_PROPOSAL.pdf`, `Proposal Overseas.pdf`, dan pola pemenang Hackvidia/nasional menjadi tepat **10 halaman teks inti** pada **Times New Roman 12pt spasi 1,5 asli** (`C:\Windows\Fonts\times*.ttf`, `0` kemunculan `LiberationSerif`, margin tepat `25,4 mm` empat sisi) lengkap dengan 8 tabel editorial ramping, 4 diagram SVG vektor inline (`Fishbone`, `Arsitektur Hibrida`, `Pipeline Data UU PDP`, `Roadmap 4 Checkpoint 24 Jam`), Kotak Identitas, 2 Persona Sintetis Inklusif, pemodelan TAM/SAM/SOM + BEP + Sensitivitas ROI, Risk Register R01 hingga R05, serta tepat 15 rujukan Daftar Pustaka pada 12pt spasi 1,5 dengan paritas sitasi 1-ke-1 tanpa sitasi yatim.
-  2. Membangun desain Cover Full-Bleed berbasis Gambar 5, Running Header (`18 mm`), Running Footer (`14 mm`) dengan *Signature Page Badge* (`1..10`, `L-1`, `L-2`) plus Chevron Kompas AR ARAHIN, Watermark `3,5%`, serta 2 halaman penuh Lampiran Wireframe yang mengadaptasi kualitas editorial `Proposal Overseas.pdf` secara patuh penuh terhadap aturan margin 1 inci Hackvidia 11.0.
+  1. Meningkatkan struktur proposal berdasarkan analisis benchmark `4 IT 1 ELEKTRO_NUSAQC_PROPOSAL.pdf`, `Proposal Overseas.pdf`, dan pola pemenang ARAHIN/nasional menjadi tepat **10 halaman teks inti** pada **Times New Roman 12pt spasi 1,5 asli** (`C:\Windows\Fonts\times*.ttf`, `0` kemunculan `LiberationSerif`, margin tepat `25,4 mm` empat sisi) lengkap dengan 8 tabel editorial ramping, 4 diagram SVG vektor inline (`Fishbone`, `Arsitektur Hibrida`, `Pipeline Data UU PDP`, `Roadmap 4 Checkpoint 24 Jam`), Kotak Identitas, 2 Persona Sintetis Inklusif, pemodelan TAM/SAM/SOM + BEP + Sensitivitas ROI, Risk Register R01 hingga R05, serta tepat 15 rujukan Daftar Pustaka pada 12pt spasi 1,5 dengan paritas sitasi 1-ke-1 tanpa sitasi yatim.
+  2. Membangun desain Cover Full-Bleed berbasis Gambar 5, Running Header (`18 mm`), Running Footer (`14 mm`) dengan *Signature Page Badge* (`1..10`, `L-1`, `L-2`) plus Chevron Kompas AR ARAHIN, Watermark `3,5%`, serta 2 halaman penuh Lampiran Wireframe yang mengadaptasi kualitas editorial `Proposal Overseas.pdf` secara patuh penuh terhadap aturan margin 1 inci ARAHIN 11.0.
   3. Menerapkan seluruh perbaikan audit QA independen: mengganti FCM pada alur nol-instalasi menjadi WebSocket/SSE sesi tab aktif plus tombol darurat luring agar kompatibel iOS Safari, menambahkan `DeviceOrientationEvent.requestPermission` dan `MediaRecorder` ke Gemini Audio, memperjelas keluaran Vision AI skala 0 hingga 1000 plus adjacency list untuk kelayakan CP1 6 jam, mengoreksi atribusi sitasi `Ashraf dkk. 2024`, menyinkronkan biaya variabel Starter (`+Rp20.000` cadangan monitoring = tepat `Rp95.000`) beserta kuota dasar Voice AI 1.000 sesi dan rentang penghematan `44 hingga 84 persen` lintas Proposal, Lean Canvas, Video Script, dan Konsep Produk.
 
 ---
@@ -615,7 +615,7 @@ Setiap kali ada perubahan file/folder atau keputusan baru, tambahkan entri terba
   - `~ AGENTS.md`, `docs/MEMORY.md`, `docs/HISTORY.md`
   - Reset inisialisasi `.git` lokal secara bersih dan sinkronisasi penuh ke remote baru `https://github.com/ITHACKITS/ARAHIN.git` pada branch `main`.
 - **Ringkasan & Alasan Objektif:**
-  Memisahkan proyek dokumentasi dan rancangan **ARAHIN** untuk Hackvidia Arkavidia 11.0 dari repositori lama `DIMANAI` yang sudah dipakai pengembangan proyek aplikasi mobile terpisah, agar riwayat commit bersih dari sisa catatan kuliah maupun kode pra-sesi.
+  Memisahkan proyek dokumentasi dan rancangan **ARAHIN** untuk ARAHIN dari repositori lama `DIMANAI` yang sudah dipakai pengembangan proyek aplikasi mobile terpisah, agar riwayat commit bersih dari sisa catatan kuliah maupun kode pra-sesi.
 
 ---
 
@@ -625,19 +625,19 @@ Setiap kali ada perubahan file/folder atau keputusan baru, tambahkan entri terba
   - `- docs/assets/dimanai-alur-dua-sisi.png`, `dimanai-arsitektur-sistem.png`, `dimanai-tampilan-layar-ar.png`
   - `~ README.md`, `AGENTS.md`, `docs/PROJECT_CONCEPT.md`, `docs/MEMORY.md`, `docs/HISTORY.md`
   - `~ docs/deliverables/LEAN_CANVAS.md`, `NamaTim_LeanCanvas.html`, `NamaTim_LeanCanvas.pdf`
-  - `~ docs/deliverables/PROPOSAL_HACKVIDIA.md`, `NamaTim_Proposal.html`, `NamaTim_Proposal.pdf`, `VIDEO_SCRIPT_AND_CHECKLIST.md`
+  - `~ docs/deliverables/PROPOSAL_ARAHIN.md`, `NamaTim_Proposal.html`, `NamaTim_Proposal.pdf`, `VIDEO_SCRIPT_AND_CHECKLIST.md`
 - **Ringkasan & Alasan Objektif:**
   Menetapkan perbaikan judul **Opsi 1** yaitu **ARAHIN: Sistem Navigasi Indoor Berbasis Computer Vision, Voice AI, dan Augmented Reality Guna Memudahkan Pengunjung Menemukan Lokasi Tujuan**, membersihkan seluruh 23 frasa pleonasme *ruang indoor*, mengganti ketiga infografis lama DIMANAI menjadi versi ARAHIN Mobile-First Web, mengekspor ulang kedua PDF submisi, serta mencatat rencana pemisahan repositori GitHub baru khusus ARAHIN dari repositori lama yang berisi kode aplikasi mobile.
 
 ---
 
-### [2026-12-05 13:55 WIB] — `[KONSEP/KEPUTUSAN]` & `[DOKUMENTASI]` Penetapan Identitas ARAHIN, Platform Mobile-First Web, 8 Desain Hi-Fi, Lean Canvas, & Proposal Hackvidia
+### [2026-12-05 13:55 WIB] — `[KONSEP/KEPUTUSAN]` & `[DOKUMENTASI]` Penetapan Identitas ARAHIN, Platform Mobile-First Web, 8 Desain Hi-Fi, Lean Canvas, & Proposal ARAHIN
 - **Perubahan File/Folder:**
   - `+ docs/assets/ui-hifi/01-buka-tautan-lokasi.png` s.d. `08-mode-pendukung-jalur-keluar.png` & `arahin-galeri-8-layar.png`
   - `+ docs/assets/wireframes/wireframe-01-alur-pengunjung.png` & `wireframe-02-pengelola-dan-darurat.png`
   - `+ docs/deliverables/LEAN_CANVAS.md`, `NamaTim_LeanCanvas.html`, `NamaTim_LeanCanvas.pdf`
   - `+ docs/deliverables/WIREFRAME_LOW_FI.md`
-  - `+ docs/deliverables/PROPOSAL_HACKVIDIA.md`, `NamaTim_Proposal.html`, `NamaTim_Proposal.pdf`
+  - `+ docs/deliverables/PROPOSAL_ARAHIN.md`, `NamaTim_Proposal.html`, `NamaTim_Proposal.pdf`
   - `+ docs/deliverables/VIDEO_SCRIPT_AND_CHECKLIST.md`
   - `~ docs/PROJECT_CONCEPT.md`, `README.md`, `AGENTS.md`, `CLAUDE.md`, `docs/MEMORY.md`, `docs/HISTORY.md`
 - **Keputusan Tim dan Alasan Objektif:**
@@ -652,7 +652,7 @@ Setiap kali ada perubahan file/folder atau keputusan baru, tambahkan entri terba
   - `~ docs/MEMORY.md`
   - `~ docs/HISTORY.md`
 - **Ringkasan & Alasan Objektif:**
-  Mencatat penyempurnaan konsep dari diskusi tim untuk meningkatkan skor Inovasi, Implementasi AI, dan Kelayakan Bisnis: adopsi ekstrusi poligon 2D menjadi dinding dan pintu 3D sederhana berbasis GeoJSON `MapLibre GL`, integrasi *Voice AI Concierge* pihak ketiga bersama *Computer Vision Floorplan Digitizer*, fitur berbagi tautan denah ruangan bagi tamu penting tanpa wajib instalasi awal, siaran darurat kebakaran dan gempa bumi, serta dashboard analitik kunjungan anonim patuh UU PDP Nomor 27 Tahun 2022 dalam kerangka resmi 9 blok Lean Canvas Hackvidia 11.0.
+  Mencatat penyempurnaan konsep dari diskusi tim untuk meningkatkan skor Inovasi, Implementasi AI, dan Kelayakan Bisnis: adopsi ekstrusi poligon 2D menjadi dinding dan pintu 3D sederhana berbasis GeoJSON `MapLibre GL`, integrasi *Voice AI Concierge* pihak ketiga bersama *Computer Vision Floorplan Digitizer*, fitur berbagi tautan denah ruangan bagi tamu penting tanpa wajib instalasi awal, siaran darurat kebakaran dan gempa bumi, serta dashboard analitik kunjungan anonim patuh UU PDP Nomor 27 Tahun 2022 dalam kerangka resmi 9 blok Lean Canvas ARAHIN 11.0.
 
 ---
 
@@ -663,22 +663,22 @@ Setiap kali ada perubahan file/folder atau keputusan baru, tambahkan entri terba
   - `~ docs/MEMORY.md`
   - `~ docs/HISTORY.md`
 - **Ringkasan & Alasan Objektif:**
-  Menyimpan aturan gaya komunikasi dan penulisan tim ke dalam instruksi otomatis agent yaitu objektif tanpa overclaim, tanpa simbol em dash, en dash, tanda kutip ganda/tunggal, tanda kurung prosa, simbol bagian, dan tanda dolar, serta kewajiban Conventional Commits tanpa atribusi Claude pada repositori `ITHACKITS/DIMANAI`. Mencatat hasil evaluasi jujur kesenjangan konsep `DIMANAI` saat ini terhadap kriteria Hackvidia 11.0, khususnya kebutuhan integrasi AI esensial, kepatuhan lisensi sumber data, model bisnis B2B2C Lean Canvas, dan kalibrasi lingkup prototipe 24 jam Hacking Day.
+  Menyimpan aturan gaya komunikasi dan penulisan tim ke dalam instruksi otomatis agent yaitu objektif tanpa overclaim, tanpa simbol em dash, en dash, tanda kutip ganda/tunggal, tanda kurung prosa, simbol bagian, dan tanda dolar, serta kewajiban Conventional Commits tanpa atribusi Claude pada repositori `ITHACKITS/DIMANAI`. Mencatat hasil evaluasi jujur kesenjangan konsep `DIMANAI` saat ini terhadap kriteria ARAHIN 11.0, khususnya kebutuhan integrasi AI esensial, kepatuhan lisensi sumber data, model bisnis B2B2C Lean Canvas, dan kalibrasi lingkup prototipe 24 jam Hacking Day.
 
 ---
 
-### [2026-12-04 17:18 WIB] — `[DOKUMENTASI]` & `[KONSEP/KEPUTUSAN]` Pembentukan Sistem Konteks Lintas-Agent & Analisis Guidebook Hackvidia 11.0
+### [2026-12-04 17:18 WIB] — `[DOKUMENTASI]` & `[KONSEP/KEPUTUSAN]` Pembentukan Sistem Konteks Lintas-Agent & Analisis Guidebook ARAHIN 11.0
 - **Perubahan File/Folder:**
-  - `+ docs/Guidebook Hackvidia Arkavidia 11.0.pdf` *(ditambahkan oleh tim sebagai acuan resmi lomba)*
-  - `- docs/materi-kuliah/` *(dihapus oleh tim karena repositori kini berfokus penuh ke kompetisi Hackvidia Arkavidia 11.0, bukan tugas kuliah)*
-  - `+ docs/HACKVIDIA_GUIDEBOOK.md` *(konversi lengkap 17 halaman PDF Guidebook beserta ekstraksi tautan resmi dan analisis objektif)*
+  - `+ docs/Guidebook ARAHIN.pdf` *(ditambahkan oleh tim sebagai acuan resmi lomba)*
+  - `- docs/materi-kuliah/` *(dihapus oleh tim karena repositori kini berfokus penuh ke kompetisi ARAHIN, bukan tugas kuliah)*
+  - `+ docs/ARAHIN_GUIDEBOOK.md` *(konversi lengkap 17 halaman PDF Guidebook beserta ekstraksi tautan resmi dan analisis objektif)*
   - `+ docs/MEMORY.md` *(penyimpanan state aktif proyek, struktur direktori, checklist deliverables, dan agenda terbuka tim)*
   - `+ docs/HISTORY.md` *(pencatatan kronologis riwayat proyek lintas sesi & lintas anggota tim)*
   - `+ AGENTS.md` *(instruksi konteks otomatis untuk Google Antigravity & AI coding agent standar)*
   - `+ CLAUDE.md` *(instruksi konteks otomatis khusus untuk rekan tim pengguna Claude Code)*
   - `~ README.md` *(pembaruan tabel dokumen pendukung agar memuat tautan ke Guidebook, Memory, History, dan aturan Agent)*
 - **Keputusan Tim yang Disepakati:**
-  1. Tim resmi mengikuti kompetisi **Hackvidia — Arkavidia 11.0 (HMIF ITB)** dan memutuskan untuk **mengembangkan lebih lanjut proyek `DIMANAI`** agar memenuhi seluruh kriteria Hackvidia (*Human-Centered Engineering in the AI Era*, peran AI esensial, *Lean Canvas*, *Proposal*, *Wireframe Low-Fi*, dan *Video*).
+  1. Tim resmi mengikuti kompetisi **ARAHIN — ARAHIN (HMIF ITB)** dan memutuskan untuk **mengembangkan lebih lanjut proyek `DIMANAI`** agar memenuhi seluruh kriteria ARAHIN (*Human-Centered Engineering in the AI Era*, peran AI esensial, *Lean Canvas*, *Proposal*, *Wireframe Low-Fi*, dan *Video*).
   2. Kolaborasi tim menggunakan dua lingkungan AI Agent utama: **Antigravity** dan **Claude Code**, sehingga keduanya disinkronkan melalui `AGENTS.md`, `CLAUDE.md`, `docs/MEMORY.md`, dan `docs/HISTORY.md`.
   3. Seluruh konteks atau batasan tugas kuliah lama dinyatakan **diabaikan untuk lomba**.
   4. Hasil audit objektif atas Guidebook mengidentifikasi fokus prioritas terdekat tim sebelum tenggat **6 Desember 2026 (23.59 WIB)**: merumuskan arsitektur **Implementasi AI Esensial & Rencana Data** pada `DIMANAI` (bobot 20%), menyusun **Lean Canvas 1 halaman**, membuat **Wireframe Low-Fidelity**, menulis **Proposal (maks. 10 halaman teks)**, merekam **Video Unlisted (maks. 5 menit)**, dan menyiapkan **Surat Orisinalitas bermaterai**.
@@ -710,5 +710,5 @@ Setiap kali ada perubahan file/folder atau keputusan baru, tambahkan entri terba
   Membangun fondasi bukti ilmiah navigasi dalam gedung di Indonesia rentang 2022–2026 (~46 rujukan ber-DOI & regulasi nasional), mengaudit ketersediaan sensor ponsel Android populer di pasar Indonesia (78,68% pangsa Android, ketiadaan barometer pada mayoritas seri menengah/terjangkau, keterbatasan sertifikasi ARCore), mengevaluasi keunggulan peta dasar 2D per lantai dibanding mesh 3D penuh, serta merumuskan konsep awal aplikasi **DIMANAI**.
 
 ## 2026-12-06 Revisi Mutu Proposal terhadap Rubrik Juri
-- Berkas: deliverables/NamaTim_Proposal.html, PROPOSAL_HACKVIDIA.md, build_deliverables.py, LEAN_CANVAS.md, NamaTim_LeanCanvas.html, VIDEO_SCRIPT_AND_CHECKLIST.md, README.md, PROJECT_CONCEPT.md, MEMORY.md.
+- Berkas: deliverables/NamaTim_Proposal.html, PROPOSAL_ARAHIN.md, build_deliverables.py, LEAN_CANVAS.md, NamaTim_LeanCanvas.html, VIDEO_SCRIPT_AND_CHECKLIST.md, README.md, PROJECT_CONCEPT.md, MEMORY.md.
 - Alasan: Gemini 2.5 Flash berstatus legasi sehingga diganti Gemini Flash seri 3.x lewat adaptor; judul Ashraf dkk. 2024 dikoreksi; angka kota dan harga Mappedin diberi sumber; atribusi galat GPS 10 hingga 30 meter dilepas dari Kim dkk.; ditambah model posisi dan batas akurasi, validator graf, persetujuan suara dan transfer data UU PDP, UU 8 2016, Permen PUPR 14 2017; BEP video disinkronkan; judul bab 12pt; build memiliki ALLOW_LIBERATION untuk pratinjau.

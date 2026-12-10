@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """
 ARAHIN Editorial 300 DPI GSM Band Generator (Overseas Architecture x Official ARAHIN GSM)
-Kompetisi : Hackvidia Arkavidia 11.0 HMIF ITB
+Kompetisi : ARAHIN
 Subtema   : AI for Inclusive Access
 
 Arsitektur presisi cm/pt pada kanvas A4 (21.00 x 29.70 cm) dengan kurva Catmull-Rom
@@ -1012,10 +1012,10 @@ def build_cover_bg_svg() -> str:
             wy += 0.34
     s.append("</g>")
 
-    # 13. Bottom-Right Clean White Organiser Pill (ITB | HMIF ITB | Hackvidia 11.0 Crane)
+    # 13. Bottom-Right Clean White Organiser Pill (ITB | HMIF ITB | ARAHIN 11.0 Crane)
     itb_im = Image.open(LOGOS_DIR / "logo-itb.png")
     hmif_im = Image.open(LOGOS_DIR / "logo-hmif-itb.png")
-    crane_im = Image.open(LOGOS_DIR / "logo-hackvidia-crane.png")
+    crane_im = Image.open(LOGOS_DIR / "logo-arahin-crane.png")
     itb_h = 1.24
     itb_w = itb_h * itb_im.width / itb_im.height
     hmif_h = 1.06
@@ -1042,7 +1042,7 @@ def build_cover_bg_svg() -> str:
     x_cur += hmif_w + gap
     s.append(f'<rect x="{x_cur:.3f}" y="{py0 + 0.42:.3f}" width="{div_w:.3f}" height="{ph - 0.84:.3f}" fill="#D5DDE6"/>')
     x_cur += div_w + gap
-    s.append(f'<image href="{b64_file(LOGOS_DIR / "logo-hackvidia-crane.png")}" x="{x_cur:.3f}" y="{py0 + (ph - crane_h) / 2.0:.3f}" width="{crane_w:.3f}" height="{crane_h:.3f}"/>')
+    s.append(f'<image href="{b64_file(LOGOS_DIR / "logo-arahin-crane.png")}" x="{x_cur:.3f}" y="{py0 + (ph - crane_h) / 2.0:.3f}" width="{crane_w:.3f}" height="{crane_h:.3f}"/>')
 
     s.append("</g></svg>")
     return "\n".join(s)
@@ -1052,7 +1052,7 @@ def build_cover_bg_svg() -> str:
 # 2. CRISP FLAT-BASELINE ARCHITECTURAL 3D RUNNING HEADER (21.00 x 1.90 cm @ 300 DPI)
 #    Beloved 3D miniature colorful buildings standing FLUSH on a single continuous
 #    straight solid horizontal baseline (y = 1.64 cm — ZERO sudden curve bump,
-#    ZERO dashed line!) + angled dark-blue block + pure transparent PNG Hackvidia Crane!
+#    ZERO dashed line!) + angled dark-blue block + pure transparent PNG ARAHIN Crane!
 # =============================================================================
 HW, HH = 21.0, 1.90
 
@@ -1163,10 +1163,10 @@ def build_header_band_svg(stage_label: str = "PRELIMINARY PROPOSAL") -> str:
         f'font-family="Atkinson Hyperlegible Mono, monospace" font-size="{5.65 * PT:.4f}" '
         f'font-weight="700" letter-spacing="{0.40 * PT:.4f}" fill="{WHITE}">{stage_esc}</text>',
 
-        # HACKVIDIA CRANE INSIDE CIRCULAR BADGE: right outer edge = 19.49 + 0.56 = 20.05 cm (exact 0.95 cm from right edge!)
+        # ARAHIN CRANE INSIDE CIRCULAR BADGE: right outer edge = 19.49 + 0.56 = 20.05 cm (exact 0.95 cm from right edge!)
         '<g filter="url(#hcrane_glow)">',
         f'<circle cx="19.49" cy="{mid_y:.2f}" r="0.56" fill="#FDFBF7" stroke="{KUNYIT}" stroke-width="0.040"/>',
-        f'<image href="{b64_file(LOGOS_DIR / "logo-hackvidia-crane.png")}" x="19.06" y="{mid_y - 0.43:.2f}" width="0.86" height="0.86"/>',
+        f'<image href="{b64_file(LOGOS_DIR / "logo-arahin-crane.png")}" x="19.06" y="{mid_y - 0.43:.2f}" width="0.86" height="0.86"/>',
         '</g>',
 
         "</g></svg>",
@@ -1405,7 +1405,7 @@ def build_footer_band_svg(team_name: str = "MBOYZ", mock_page: str | None = None
         # Centered Label locked over deep Biru 900 skyline
         f'<text x="12.75" y="{cy + 0.08:.3f}" text-anchor="middle" dominant-baseline="central" '
         f'font-family="Atkinson Hyperlegible Mono, monospace" font-size="{6.2 * PT:.4f}" '
-        f'font-weight="700" letter-spacing="{0.86 * PT:.4f}" fill="{WHITE}">ARAHIN · HACKVIDIA 11.0</text>',
+        f'font-weight="700" letter-spacing="{0.86 * PT:.4f}" fill="{WHITE}">ARAHIN · ARAHIN 11.0</text>',
 
         # Suspension cables & woven Kertas/Kunyit Basket (unique colored 3D balloon envelope stamped per page!)
         _footer_basket_base(18.45),
