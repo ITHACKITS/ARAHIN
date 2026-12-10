@@ -1,6 +1,6 @@
 # ARAHIN: Sistem Navigasi Indoor Berbasis Computer Vision, Voice AI, dan Augmented Reality Guna Memudahkan Pengunjung Menemukan Lokasi Tujuan
 
-**ARAHIN** adalah sistem navigasi ruang dalam berbasis **Mobile-First Website** yang dikembangkan untuk kompetisi **Hackvidia Arkavidia 11.0 HMIF ITB** pada subtema **AI for Inclusive Access**. Pengunjung cukup membuka satu tautan peramban ponsel tanpa menginstal aplikasi untuk menemukan ruangan, layanan, atau gerai spesifik hingga tiba di depan pintu tujuan.
+**ARAHIN** adalah sistem navigasi ruang dalam berbasis **Mobile-First Website** yang dikembangkan sebagai solusi **AI for Inclusive Access**. Pengunjung cukup membuka satu tautan peramban ponsel tanpa menginstal aplikasi untuk menemukan ruangan, layanan, atau gerai spesifik hingga tiba di depan pintu tujuan.
 
 ---
 
@@ -81,11 +81,9 @@ flowchart LR
 | Dokumen / Berkas | Isi Utama |
 | :--- | :--- |
 | [MBOYZ_LeanCanvas.pdf](docs/deliverables/MBOYZ_LeanCanvas.pdf) dan [LEAN_CANVAS.md](docs/deliverables/LEAN_CANVAS.md) | Lean Canvas resmi 9 blok Ash Maurya tepat 1 halaman tanpa placeholder beserta sumber edit HTML |
-| [MBOYZ_Proposal.pdf](docs/deliverables/MBOYZ_Proposal.pdf) dan [PROPOSAL_HACKVIDIA.md](docs/deliverables/PROPOSAL_HACKVIDIA.md) | Proposal resmi Hackvidia Tim MBOYZ tepat 10 halaman teks A4 Times New Roman 12pt spasi 1,5 margin 1 inci plus Sampul 4-Arc 3D Paper-Cut Cityscape, Running Header/Footer 3D Paper-Cut, dan 2 halaman Lampiran Wireframe penuh |
 | [WIREFRAME_LOW_FI.md](docs/deliverables/WIREFRAME_LOW_FI.md) | Sketsa *wireframe low-fidelity* hitam-putih khusus lampiran Proposal dan materi video |
 | [VIDEO_SCRIPT_AND_CHECKLIST.md](docs/deliverables/VIDEO_SCRIPT_AND_CHECKLIST.md) | Panduan naskah video YouTube Unlisted 4,5 menit dan daftar periksa pengumpulan |
 | [PROJECT_CONCEPT.md](docs/PROJECT_CONCEPT.md) | Konsep produk lengkap ARAHIN beserta sitasi ilmiah inti |
-| [HACKVIDIA_GUIDEBOOK.md](docs/HACKVIDIA_GUIDEBOOK.md) | Konversi utuh 17 halaman Guidebook Hackvidia Arkavidia 11.0 beserta tautan resmi dan analisis |
 | [AGENTS.md](AGENTS.md) dan [CLAUDE.md](CLAUDE.md) | Protokol konteks otomatis lintas percakapan untuk Google Antigravity dan Claude Code |
 | [MEMORY.md](docs/MEMORY.md) dan [HISTORY.md](docs/HISTORY.md) | Status terkini proyek, peta direktori aktif, dan log perubahan kronologis tim |
 | [01-riset-lapangan-navigasi-indoor.md](docs/riset-masalah/01-riset-lapangan-navigasi-indoor.md) | Basis riset lapangan navigasi indoor Indonesia 2022 hingga 2026 dengan 46 rujukan ber-DOI |
